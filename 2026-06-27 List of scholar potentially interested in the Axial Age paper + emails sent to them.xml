@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="tei_conversation.xslt"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Conversation Transcript: Academic Pitching for the "Axial Age" Paper</title>
+        <author>User and Assistant</author>
+      </titleStmt>
+      <publicationStmt>
+        <date>2026-06-28</date>
+        <pubPlace>Bengaluru, India</pubPlace>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Extracted from an interactive LLM chat session.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+
+      <div type="cycle" n="1">
+        <note type="metadata">
+          <date when="2026-06-28T11:03:00+05:30">2026-06-28 11:03:00 IST</date>
+          <measure type="responseTime" unit="seconds" quantity="6.2">6.2s</measure>
+          <measure type="wordCount" quantity="483">483 words</measure>
+          <note type="aiLevel">Gemini</note>
+          <note type="thinkingLevel">Standard</note>
+        </note>
+        <div type="question">
+          <p>Who are the emerging philosophers in Academia today who might be interested in co-authoring this paper and/or publishing it in a journal they are the editor of? I am not talking about the top celebrities but solid 30-40ish up and coming personalities</p>
+        </div>
+        <div type="answer">
+          <p>Given the fiercely interdisciplinary nature of your paper—which weaves together René Girard’s mimetic theory, Karl Jaspers' Axial Age historiography, Greco-Buddhist comparative philosophy, and the epistemology of skeptical fideism—you have a unique opportunity to target emerging and mid-career scholars.</p>
+          <p>These academics (roughly in their 30s to mid-40s, typically at the Assistant or Associate Professor level) are past the frantic "publish or perish" scramble of their post-doc years, have solid footing in their specific niches, and often serve on editorial boards, but they are not so inaccessible that they wouldn't welcome a bold, cross-disciplinary collaboration.</p>
+          <p>Here is a curated list of solid, up-and-coming academics who fit your profile perfectly, categorized by the specific "pillar" of your paper that aligns with their expertise.</p>
+
+          <head>1. The Greco-Indic Skepticism &amp; Buddhist Psychology Angle</head>
+          <p><hi rend="italic">If you want to strengthen the sections deconstructing <hi rend="italic" xml:lang="sa">saṃsāra</hi> and its comparison to Hellenistic skepticism (Pyrrhonism) and Socrates’s "leaky jar."</hi></p>
+          <list type="unordered">
+            <item><hi rend="bold">Dr. Ethan Mills</hi> (Associate Professor of Philosophy, University of Tennessee at Chattanooga)
+              <list type="unordered">
+                <item><hi rend="bold">Why him:</hi> Mills is one of the premier emerging voices in cross-cultural skepticism. He is the author of <title>Three Pillars of Skepticism in Classical India</title> (2018) and writes extensively on how classical Indian thinkers parallel ancient Greek Pyrrhonism. He directly challenges the "hubristic" epistemologies of ancient philosophy and argues that skepticism was historically used as a <hi rend="italic">therapeutic</hi> tool for mental tranquility—which aligns perfectly with your thesis.</item>
+                <item><hi rend="bold">Journal Connection:</hi> He frequently guest-edits for the <title>International Journal for the Study of Skepticism</title> and is heavily involved with <title>Comparative Philosophy</title> and <title>Philosophy East and West</title>.</item>
+              </list>
+            </item>
+            <item><hi rend="bold">Dr. Oren Hanner</hi> (Assistant Professor of Philosophy, Duke Kunshan University)
+              <list type="unordered">
+                <item><hi rend="bold">Why him:</hi> He is the editor of the recent volume <title>Buddhism and Scepticism: Historical, Philosophical, and Comparative Perspectives</title> (2020). His research focuses on cross-cultural philosophy, ethics, and the history of Buddhist philosophy. He would be highly receptive to your framing of <hi rend="italic" xml:lang="sa">saṃsāra</hi> as an epistemological/psychological disease comparable to Hellenistic diagnoses.</item>
+              </list>
+            </item>
+          </list>
+
+          <head>2. Skeptical Fideism, Epistemology, &amp; Wittgenstein</head>
+          <p><hi rend="italic">If you want to focus on your concluding arguments regarding Pauline/Protestant skeptical fideism, Thomas Kuhn, and Wittgenstein as the ultimate cures to the Axial cognitive crisis.</hi></p>
+          <list type="unordered">
+            <item><hi rend="bold">Dr. Thomas D. Carroll</hi> (Associate Professor of Philosophy, Chinese University of Hong Kong, Shenzhen)
+              <list type="unordered">
+                <item><hi rend="bold">Why him:</hi> He operates exactly where the climax of your paper lands. He is the author of the foundational article "The Traditions of Fideism" and the upcoming book <title>Rethinking Philosophy of Religion with Wittgenstein</title> (2025). Your connection from Pauline fideism to Wittgenstein's <title>On Certainty</title> as an antidote to modern "gnosticism" maps flawlessly onto his current research trajectory.</item>
+              </list>
+            </item>
+            <item><hi rend="bold">Dr. Tyler Dalton McNabb</hi> (Associate Professor of Philosophy, Redeemer University)
+              <list type="unordered">
+                <item><hi rend="bold">Why him:</hi> A highly prolific philosopher of religion in his 30s. He co-edited the recent <title>Cambridge Handbook of Religious Epistemology</title> (2023). He explicitly works on the intersections of skepticism, rationality, and faith, having co-authored the chapter "Skepticism, Fideism, and Religious Epistemology." Your argument that fideism structurally dismantles the Girardian mimetic triangle by equalizing mankind under a transcendent God is a brilliant theological-philosophical synthesis that he would likely appreciate.</item>
+              </list>
+            </item>
+          </list>
+
+          <head>3. René Girard (Mimetic Theory) &amp; Theology</head>
+          <p><hi rend="italic">If you want to lean into the Girardian diagnostics, the translation of Girardian phases into polytheistic globalization, and the "broken cisterns" argument.</hi></p>
+          <list type="unordered">
+            <item><hi rend="bold">Dr. Chelsea J. King</hi> (Assistant Professor of Catholic Studies, Sacred Heart University)
+              <list type="unordered">
+                <item><hi rend="bold">Why her:</hi> Dr. King (PhD 2020) is a rising star in the <hi rend="italic">Colloquium on Violence and Religion</hi> (COV&amp;R), the primary academic society for Girardian studies. Her doctoral and current work focuses heavily on applying René Girard’s mimetic theory to contemporary theology and historical understandings of sacrifice. She would be an excellent collaborator for refining the Girardian geometry in the first half of the paper.</item>
+                <item><hi rend="bold">Journal Connection:</hi> She is highly active in the Girardian academic network, serves as a managing editor for the <title>Journal of Poverty and Public Policy</title>, and coordinates COV&amp;R sessions at the American Academy of Religion (AAR).</item>
+              </list>
+            </item>
+            <item><hi rend="bold">Dr. Joel Hodge</hi> (Senior Lecturer in Systematic Theology, Australian Catholic University)
+              <list type="unordered">
+                <item><hi rend="bold">Why him:</hi> He is a prominent mid-career voice in contemporary Girardian studies and a co-editor of the <title>Violence, Desire, and the Sacred</title> book series (Bloomsbury). He operates exactly at the intersection of Girardian mimetic theory and the socio-political realities of religion. Reaching out to him could facilitate publication in <title>Contagion</title> (see below).</item>
+              </list>
+            </item>
+          </list>
+
+          <head>4. Axial Age Historiography (The Empirical Critique)</head>
+          <p><hi rend="italic">For Section 1 and your critique of Karl Jaspers' teleological global paradigm.</hi></p>
+          <list type="unordered">
+            <item><hi rend="bold">Dr. Daniel A. Mullins</hi> (Researcher / Anthropologist, University of Oxford / Seshat: Global History Databank)
+              <list type="unordered">
+                <item><hi rend="bold">Why him:</hi> You actually cite his 2018 <title>American Sociological Review</title> paper in your text! While he is an anthropologist/historian rather than a philosopher, he is at the absolute forefront of the new, data-driven vanguard dismantling Karl Jaspers' mystical assumptions about the Axial Age. Because your paper attempts to ground the Axial Age in the localized geopolitical reality of the Achaemenid Empire rather than a global miracle, pinging him with this manuscript could yield an incredibly fruitful interdisciplinary alliance.</item>
+              </list>
+            </item>
+          </list>
+
+          <head>Suggested Pitching Strategy &amp; Target Journals</head>
+          <p>If you reach out to any of these scholars for co-authorship or peer-review backing, <hi rend="bold">do not send the whole manuscript blindly</hi>. Send a tailored, 2-paragraph email highlighting the specific intersection relevant to them (e.g., tell Ethan Mills you are applying a Girardian structural framework to the Greco-Indic skepticism he studies; tell Chelsea King you are mapping Girard's "Dostoevskian phase" onto the cosmopolitan marketplace of the mid-first-millennium BCE).</p>
+          <p>If you are looking to pitch this paper directly to journals where these scholars serve as editors, reviewers, or active contributors, the most natural homes are:</p>
+          <list type="ordered">
+            <item><hi rend="bold"><title>Contagion: Journal of Violence, Mimesis, and Culture</title></hi> (Michigan State University Press) – The absolute best fit for the Girardian framework. It is the official journal of COV&amp;R. They actively look for novel applications of Girard to ancient history, religion, and philosophy.</item>
+            <item><hi rend="bold"><title>Comparative Philosophy</title></hi> (San Jose State University) – An open-access, highly respected, peer-reviewed journal dedicated to cross-tradition engagement. They frequently publish deep dives into Buddhist vs. Hellenistic epistemology.</item>
+            <item><hi rend="bold"><title>International Journal for the Study of Skepticism</title></hi> (Brill) – Highly receptive to papers linking historical skepticism to fideism or Eastern philosophy.</item>
+          </list>
+        </div>
+      </div>
+
+      <div type="cycle" n="2">
+        <note type="metadata">
+          <date when="2026-06-28T11:03:15+05:30">2026-06-28 11:03:15 IST</date>
+          <measure type="responseTime" unit="seconds" quantity="9.5">9.5s</measure>
+          <measure type="wordCount" quantity="1121">1121 words</measure>
+          <note type="aiLevel">Gemini</note>
+          <note type="thinkingLevel">Standard</note>
+        </note>
+        <div type="question">
+          <p>Wite a suggestion of such a "tailored, 2-paragraph email" summarising the paper for each of the above-mentioned scholars.</p>
+        </div>
+        <div type="answer">
+          <p>Here are tailored, two-paragraph email drafts for each of the scholars. They are designed to quickly establish your credibility, highlight how your research intersects directly with their specific niche, and respectfully invite their engagement—whether that be feedback, co-authorship, or guidance toward a journal they work with.</p>
+
+          <p>***</p>
+
+          <head>1. For Dr. Ethan Mills (Focus: Greco-Indic Skepticism as Therapy)</head>
+          <p><hi rend="bold">Subject:</hi> Cross-cultural skepticism, therapy, and a structural re-reading of the Axial Age</p>
+          <p>Dear Dr. Mills,</p>
+          <p>I am an associate researcher at Karnataka Samskrit University (KSU) and PPSM in Bengaluru, reaching out because your work on cross-cultural epistemology and the therapeutic function of classical skepticism deeply informs a manuscript I am finalizing. In "The Axial Age Revisited," I argue that early Indic concepts like <hi rend="italic" xml:lang="sa">saṃsāra</hi> and Hellenistic diagnoses like Socrates’s "leaky jar" were not just abstract metaphysical leaps, but parallel, therapeutic responses to a severe psychological crisis caused by the sudden cosmopolitan intermingling of the Achaemenid era. By applying René Girard’s theory of mimetic desire, I reframe the era's chaotic philosophical pluralism not as a triumphant cognitive evolution, but as an agonizing "Dostoevskian phase" of unstructured metaphysical desire, which early thinkers desperately tried to cure.</p>
+          <p>Because you have written so extensively on how ancient skepticism functioned to dismantle hubristic epistemologies and restore mental tranquility, I believe the conclusion of my paper—which argues that the most viable historical cure to emerge from this crucible was the epistemological humility of skeptical fideism—aligns closely with your research interests. I am currently looking for an academic co-author to help refine the cross-cultural philosophical architecture of the paper and shepherd it toward publication, perhaps in a venue like <title>Comparative Philosophy</title>. Would you be open to reading a draft to see if this is a project you might be interested in collaborating on?</p>
+
+          <p>***</p>
+
+          <head>2. For Dr. Oren Hanner (Focus: Buddhist Epistemology &amp; Psychology)</head>
+          <p><hi rend="bold">Subject:</hi> Reframing <hi rend="italic" xml:lang="sa">saṃsāra</hi> as mimetic psychology / Potential collaboration</p>
+          <p>Dear Dr. Hanner,</p>
+          <p>Given your foundational editorial work on <title>Buddhism and Scepticism</title>, I am reaching out regarding a cross-disciplinary manuscript I am preparing that re-examines the Axial Age through the lens of early Buddhist psychology and René Girard’s mimetic theory. The paper argues against Karl Jaspers's teleological model, proposing instead that the newly cosmopolitan Achaemenid-era urban centers created a highly volatile marketplace of competing polytheistic and ideological mediators. Within this framework, I propose that the earliest formulations of <hi rend="italic" xml:lang="sa">saṃsāra</hi> (and <hi rend="italic" xml:lang="sa">taṇhā</hi>) were not literal metaphysical doctrines of physical rebirth, but incredibly precise psychological metaphors diagnosing a frantic, mimetic cycle of desire, disappointment, and existential exhaustion—a direct Eastern parallel to the Hellenistic diagnosis of the "leaky jar."</p>
+          <p>I argue that the ensuing explosion of esoteric philosophical schools was symptomatic of a failure to definitively cure this psychological fragmentation, a failure that was ultimately only structurally resolved by the epistemological humility of skeptical fideism (which neutralizes <hi rend="italic" xml:lang="sa">svabhāva-tṛṣṇā</hi>). Because your research bridges the history of Buddhist philosophy and comparative skepticism, your insights would be invaluable in strengthening the Indological and Buddhist diagnostic sections of this thesis. I am seeking a co-author who might be interested in developing this manuscript further; would you be open to reading the draft to see if our research interests align?</p>
+
+          <p>***</p>
+
+          <head>3. For Dr. Thomas D. Carroll (Focus: Skeptical Fideism &amp; Wittgenstein)</head>
+          <p><hi rend="bold">Subject:</hi> Skeptical fideism, Wittgenstein, and a structural critique of the Axial Age</p>
+          <p>Dear Dr. Carroll,</p>
+          <p>I am an associate researcher based in Bengaluru (KSU/PPSM), reaching out because your research on the traditions of fideism and Wittgensteinian epistemology serves as the conceptual anchor for the concluding arguments of a paper I am currently finalizing. The manuscript applies René Girard’s mimetic theory to the Axial Age, arguing that the sudden intermingling of ancient polytheistic cults triggered a frantic, unstructured marketplace of metaphysical desire. While modern historiography praises the resulting explosion of diverse rational and gnostic schools as a triumph of human diversity, my paper argues that this was experienced historically as an agonizing psychological affliction, generating a "thicket of views" that failed to cure the underlying human obsession with acquiring the ontological essence of the "other."</p>
+          <p>The climax of the paper directly intersects with your work: I argue that the only genuinely successful structural remedy to emerge from this civilizational crisis was skeptical fideism. Tracing the lineage from Pauline theology to the Reformers, and ultimately to Wittgenstein’s <title>On Certainty</title> and Kuhn’s scientific paradigms, I contend that a foundational, unmediated trust—born of rigorous epistemological doubt—is the only mechanism that successfully dismantles the mimetic triangle and neutralizes modern "gnostic" hubris. I am currently looking for a co-author to help refine the epistemological and fideistic dimensions of this paper for journal submission, and I would be honored if you would be willing to review the manuscript to see if it sparks your interest.</p>
+
+          <p>***</p>
+
+          <head>4. For Dr. Tyler Dalton McNabb (Focus: Religious Epistemology &amp; Fideism)</head>
+          <p><hi rend="bold">Subject:</hi> Religious epistemology, mimetic theory, and the structural triumph of fideism</p>
+          <p>Dear Dr. McNabb,</p>
+          <p>I have been following your impressive work in religious epistemology and your writings on skepticism and fideism, which prompted me to reach out regarding a new manuscript I am preparing. The paper, "The Axial Age Revisited," utilizes René Girard’s theory of mimetic desire to argue that the philosophical explosion of the mid-first millennium BCE was not a joyous awakening of rational diversity, but a desperate response to a deep psychological crisis caused by cosmopolitan globalization. I map how both Eastern (<hi rend="italic" xml:lang="sa">saṃsāra</hi>) and Western (prophetic critiques of idolatry) traditions correctly diagnosed the disease of unstructured metaphysical desire, but largely failed to cure it, descending instead into elite, over-intellectualized gnostic architectures.</p>
+          <p>Where the paper intersects directly with your expertise is in its conclusion: I argue that skeptical fideism was the ultimate, most viable decantation of the Axial Age. By crushing all horizontal mediators of desire under an equally transcendent God and permanently closing the door to absolute metaphysical knowledge, skeptical fideism effectively starved the Girardian mechanism of its fuel. Given your expertise in the epistemic warrant of religious belief and the boundaries of rationality and faith, I would love to get your feedback on this synthesis. I am currently seeking an academic co-author to help elevate the paper for a top-tier philosophy of religion journal, and I wonder if you might be open to reading a draft?</p>
+
+          <p>***</p>
+
+          <head>5. For Dr. Chelsea J. King (Focus: Girardian Theory applied to Theology)</head>
+          <p><hi rend="bold">Subject:</hi> Applying Girardian mimetic theory to the Axial Age / Potential collaboration</p>
+          <p>Dear Dr. King,</p>
+          <p>Given your excellent work at the intersection of Girardian mimetic theory and theology, I am writing to share a manuscript that applies Girard’s structural framework to macro-historical religion. The paper dismantles Karl Jaspers's "Axial Age" paradigm, arguing instead that the mid-first millennium BCE Achaemenid Empire inadvertently destroyed the stable, localized mimetic ecosystems of ancient polytheism ("the world of the red"). I map traditional Hindu <hi rend="italic" xml:lang="sa">pūjā</hi> and ancient temple worship to Girard's geometry of triangular desire, demonstrating how the sudden juxtaposition of these cults in cosmopolitan hubs plunged ancient populations into a civilizational "Dostoevskian phase" of frantic, unceasing metaphysical desire.</p>
+          <p>Furthermore, the paper argues that early Indic concepts of <hi rend="italic" xml:lang="sa">saṃsāra</hi> and the prophetic critiques of idolatry (Jeremiah’s "broken cisterns") were parallel diagnostic responses to this specific mimetic crisis, which was ultimately only cured by the radical epistemological humility of Pauline skeptical fideism. I am hoping to submit this paper to a venue like <title>Contagion: Journal of Violence, Mimesis, and Culture</title>, and I am looking for a co-author embedded in Girardian studies to help refine the theological and mimetic architecture of the argument. Would you be open to taking a look at the manuscript to see if this is a project you might want to collaborate on?</p>
+
+          <p>***</p>
+
+          <head>6. For Dr. Joel Hodge (Focus: Girardian Studies &amp; Socio-Politics of Religion)</head>
+          <p><hi rend="bold">Subject:</hi> A Girardian reframing of the "Axial Age" / Article collaboration</p>
+          <p>Dear Dr. Hodge,</p>
+          <p>I am reaching out to you due to your prominent role in advancing René Girard’s mimetic theory within historical and socio-political contexts. I am currently working on a manuscript that strictly applies Girard’s concepts of metaphysical desire to fundamentally re-read the "Axial Age." The paper argues that the explosion of philosophical and religious diversity in the mid-first millennium BCE was not a triumphant cognitive leap, but an agonizing psychological crisis. I argue that the cosmopolitanism of the Achaemenid Empire forced the ancient world out of stable, localized polytheistic systems into a highly competitive marketplace of mediators, plunging populations into an exhausting, civilizational "Dostoevskian phase."</p>
+          <p>I trace how Eastern and Western traditions diagnosed this mimetic exhaustion—through concepts like <hi rend="italic" xml:lang="sa">saṃsāra</hi> and the prophetic denunciation of "spiritual adultery" (<hi rend="italic" xml:lang="grc">porneia</hi>)—and conclude that the only structural solution that effectively dismantled the mimetic triangle was the rise of skeptical fideism. Given your deep involvement with the <title>Violence, Desire, and the Sacred</title> series and COV&amp;R, your expertise would be incredibly valuable in tightening the Girardian mechanics of the text. I am currently seeking an academic co-author and advocate to help shepherd this paper toward publication, and I would be honored if you were open to reviewing the draft.</p>
+
+          <p>***</p>
+
+          <head>7. For Dr. Daniel A. Mullins (Focus: Historical/Empirical critique of Jaspers)</head>
+          <p><hi rend="bold">Subject:</hi> Expanding the empirical critique of the Axial Age into mimetic psychology</p>
+          <p>Dear Dr. Mullins,</p>
+          <p>I am writing to you because your 2018 <title>American Sociological Review</title> paper systematically dismantling the "Axial Age" paradigm serves as a foundational citation in a manuscript I have recently drafted. Building on your empirical critique of Jaspers’s vague, teleological global boundaries, my paper strictly limits the "Axial" phenomenon to the socio-political reality of the mid-first-millennium Achaemenid Empire. However, I introduce a novel psychological lens: applying René Girard’s theory of mimetic desire to argue that the deep commercial and administrative networks of the Persian state disrupted stable local polytheisms, creating an unstructured, highly volatile marketplace of metaphysical desire.</p>
+          <p>The paper argues that the resulting "thicket of views" was not a celebration of rational diversity, but an agonizing symptom of psychological fragmentation—diagnosed simultaneously as <hi rend="italic" xml:lang="sa">saṃsāra</hi> in the East and idolatry/leaky vessels in the West. Because my paper attempts to bridge the data-driven sociological realities you study with historical epistemology and psychology, I am looking for an interdisciplinary co-author to ensure the historiographical grounding remains rigorous against modern datasets. Would you be open to reading the manuscript to see if our research interests align for a potential collaboration?</p>
+
+          <p><hi rend="italic">(Note: When you send these, remember to attach a clean PDF compiled from your Typst code, and include a formal signature block with your name and institutional affiliations).</hi></p>
+        </div>
+      </div>
+
+    </body>
+  </text>
+</TEI>

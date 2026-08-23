@@ -1,0 +1,172 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kullaba / E-Anna 05 — The Indo-European Royal Synthesis</title>
+        <title type="sub">From the Kuru-Panchala State and Rome's Legendary Kings to the Puritanical Rejection of the E-Anna</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Generated as Sheet 5 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary political, anthropological, and philological scholarship.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="5" xml:id="Sheet_05_Formalization_And_Republican_Rupture">
+        <head>5. The Indo-European Royal Synthesis</head>
+        
+        <div type="section" n="1">
+          <head>5.1 The Indic Royal Synthesis: Kuru-Panchala</head>
+          <p>As established in the preceding analysis of <hi>Proto-Indo-European</hi> dynamics, the nomadic phase of <hi>Indo-Aryan</hi> expansion was characterized by the violent, outward-facing centrifugal energy of the <hi rend="italic" xml:lang="sa">vrātya</hi>-like warbands (or <hi xml:lang="de" rend="italic">Männerbund</hi>). However, the transition to territorial, sedentary statehood—epitomized by the emergence of the <hi>Kuru-Panchala</hi> kingdom in the Iron Age—necessitated the profound domestication of this pure martial contagion. Within this newly consolidated realm, the martial sovereign transitioned from the feral chieftain into the formalized institution of Hindu kingship.</p>
+          
+          <p>In the Indic sphere, this structural morphing was operationalized through highly complex orthopraxic rituals, most notably the <term xml:lang="sa" key="Rajasuya" rend="italic">rājasūya</term> (royal consecration) and <term xml:lang="sa" key="Ashvamedha" rend="italic">aśvamedha</term> (horse sacrifice). During these rites, the king was systematically stripped of his arbitrary warlord persona and structurally subordinated to the <hi>Brahmin</hi> priesthood. The king retained his martial monopoly (the <hi>E-Anna</hi> fist, represented by his identification with <hi>Indra</hi>), but his capacity to wield it was explicitly circumscribed by the overarching dictates of <hi rend="italic" xml:lang="sa">dharma</hi>, administered exclusively by the <hi>Kullaba</hi>-aligned priests. As <name key="HEESTERMAN-J_C" type="Prophet">J. C. Heesterman</name> has demonstrated, the Indian synthesis achieved stability through deliberate ritual separation; the king is left mimetically powerful but ritually impure, permanently dependent on the Brahmin for cosmic legitimation.<note place="foot">See <bibl><author key="HEESTERMAN-J_C">J. C. Heesterman</author>, <title level="m" rend="italic">The Inner Conflict of Tradition: Essays in Indian Ritual, Kingship, and Society</title> (<pubPlace>Chicago</pubPlace>: <publisher>University of Chicago Press</publisher>, <date when="1985">1985</date>), pp. <citedRange unit="page">108-115</citedRange>.</bibl></note></p>
+
+          <cit>
+            <quote>The emergence of the Kuru realm is of extraordinary importance as its civilization has influenced later Indian ritual, society and political formations, frequently even until today.</quote>
+            <bibl>
+              <author key="WITZEL-Michael">Michael Witzel</author>, 
+              <title level="a">Early Sanskritization: Origins and Development of the Kuru State</title>, in 
+              <title level="m" rend="italic">Electronic Journal of Vedic Studies</title> 
+              (<pubPlace>Kyoto</pubPlace>: <publisher>EJVS</publisher>, <date when="1995">1995</date>), p. <citedRange unit="page">2</citedRange>.
+            </bibl>
+          </cit>
+        </div>
+        
+        <div type="section" n="2">
+          <head>5.2 The Celtic Banais Ríghi</head>
+          <p>At the extreme western periphery of the <hi>Indo-European</hi> expansion, in <name key="Ireland" type="place">Ireland</name>, the structural morphing of trifunctionality into royal ideology preserved an astonishingly overt manifestation of the <hi>Ishtarian</hi> engine. The inauguration of the <name key="Celts" type="people">Celtic</name> king was explicitly conceptualized as a sacred marriage, the <term xml:lang="sga" key="Banais Righi" rend="italic">banais ríghi</term> (royal wedding). In this framework, the prospective sovereign was required to symbolically mate with the territorial goddess of sovereignty—frequently manifesting as terrifying, martial-erotic figures such as <name key="Medb" type="deity">Medb</name> or the <name key="Morrigan" type="deity">Mórrígan</name>.</p>
+          
+          <p>This iteration is a practically unmodified survival of the <hi rend="italic" xml:lang="grc">hieros gamos</hi> dynamic observed in ancient <hi>Babylon</hi>. The goddess confers the raw, physical fitness to rule, effectively transferring the E-Anna’s charismatic surplus to the monarch. However, the <hi>druid</hi> First Function maintained regulatory control by strictly evaluating the king’s adherence to <term xml:lang="sga" key="Fir Flathemon" rend="italic">fír flathemon</term> (the ruler's truth). If the king’s martial-erotic engine was not properly balanced by this Kullaba-style righteous justice, the land itself would ostensibly reject him, turning barren.</p>
+
+          <cit>
+            <quote>The sacral king is the spouse of his kingdom and his inauguration ceremony is known as banais righi, 'wedding-feast of kingship'; in other words he is then ritually united with the sovereignty of the territory over which he rules... The sexual element is almost always present...</quote>
+            <bibl>
+              <author key="MAC_CANA-Proinsias">Proinsias Mac Cana</author>, 
+              <title level="m" rend="italic">Celtic Mythology</title> 
+              (<pubPlace>London</pubPlace>: <publisher>Hamlyn</publisher>, <date when="1970">1970</date>), p. <citedRange unit="page">117</citedRange>.
+            </bibl>
+          </cit>
+          <p>To what extent the Druidic royal synthesis was comparable to the Brahmanical one is difficult to determine, given the dissimilarity of our sources. The medieval monks who wrote about the <hi xml:lang="sga" rend="italic">banais ríghi</hi> did not particularly care for the intricacies of Druidic rituals, and they certainly did not want to foreground the role of their direct predecessors in the First Function.<note place="foot">For a comprehensive analysis of how pre-Christian Celtic mythology and Druidic traditions were transmitted, sanitized, and systematically altered by medieval Christian clerics, see <bibl><author key="MCCONE-Kim">Kim McCone</author>, <title level="m" rend="italic">Pagan Past and Christian Present in Early Irish Literature</title> (<pubPlace>Maynooth</pubPlace>: <publisher>An Sagart</publisher>, <date when="1990">1990</date>).</bibl></note> Be that as it may, it is clear that the trifunctional structure was strictly isomorphic.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>5.3 The Anatolian Synthesis: Hittite Kingship</head>
+          <p>In <hi>Anatolia</hi>, the <name key="Hittites" type="people">Hittite</name> kingdom successfully established a highly durable territorial state. The Hittite monarch (<term xml:lang="hit" key="Tabarna" rend="italic">tabarna</term>) operated explicitly as the chief priest and supreme judicial administrator of the realm, channeling the paternal order of the Storm God <name key="Tarhunna" type="deity">Tarḫunna</name> and the <name key="Sun Goddess of Arinna" type="deity">Sun Goddess of Arinna</name>. This authority was structurally mediated by the <term xml:lang="hit" key="Panku" rend="italic">panku</term>—the assembly of nobles which functioned as a Kullaba-esque regulating body, alongside the powerful <term xml:lang="hit" key="Tawananna" rend="italic">tawananna</term> (Great Queen).</p>
+          
+          <p>Yet, during periods of acute dynastic crisis, the latent E-Anna engine was abruptly reactivated to secure charismatic legitimacy. This is spectacularly evident in the usurpation of <name key="Hattusili III" type="ruler">Hattusili III</name> and his queen, <name key="Puduhepa" type="ruler">Puduhepa</name>. Lacking the legal, Kullaba-based dynastic right to the throne, Hattusili violently seized power and explicitly justified his illegal coup by invoking the overwhelming, personal favor of <name key="Sauska" type="deity">Šauška</name> of <name key="Samuha" type="place">Šamuḫa</name> (the Hurro-Hittite iteration of <hi>Ishtar</hi>). Like <hi>Sargon of Akkad</hi> before him, the usurper utilized the terrifying, unmediated martial-erotic prestige of the goddess to bypass established legal constraints.<note place="foot">For Hattusili III's usurpation justified by divine martial favor, see <bibl><author key="BRYCE-Trevor">Trevor Bryce</author>, <title level="m" rend="italic">The Kingdom of the Hittites</title> (<pubPlace>Oxford</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="2005">2005</date>), pp. <citedRange unit="page">250-254</citedRange>.</bibl></note></p>
+        </div>
+
+        <div type="section" n="4">
+          <head>5.4 The Early Roman Monarchy</head>
+          <p>The structural ideology of the early Roman monarchy represents one of the most pristine historical distillations of the Indo-European tripartite system morphing into an institutionalized state, a dynamic famously decoded by <hi>Georges Dumézil</hi>. The first three legendary kings of <hi>Rome</hi> are not mere historical figures, but anthropomorphized embodiments of the thermodynamic engine of sovereignty:</p>
+          
+          <cit>
+            <quote>The first function, sovereignty, has two sides, one frenetic and magical, the other juridical and regulated... represented by the first two kings, Romulus and Numa respectively. The second function, military force, is represented by the third king, Tullus.</quote>
+            <bibl>
+              <author key="DUMEZIL-Georges">Georges Dumézil</author>, 
+              <title level="m" rend="italic">Jupiter, Mars, Quirinus: Essai sur la conception indo-européenne de la société et sur les origines de Rome</title> 
+              (<pubPlace>Paris</pubPlace>: <publisher>Gallimard</publisher>, <date when="1941">1941</date>), pp. <citedRange unit="page">79-82</citedRange>.
+            </bibl>
+          </cit>
+          
+          <list>
+            <item><hi rend="bold"><name key="Romulus" type="ruler">Romulus</name> and <name key="Numa Pompilius" type="ruler">Numa Pompilius</name> (First Function/Kullaba)</hi>: Romulus embodies the terrifying, magical aspect of pure sovereignty (aligned with <name key="Jupiter" type="deity">Jupiter</name>, or the Indic <hi>Varuna</hi>), while Numa represents its juridical, priestly, and stabilizing counterpart (aligned with <name key="Fides" type="deity">Fides</name>, or the Indic <hi>Mitra</hi>). Together, they establish the paternal laws and linguistic trust of the state.</item>
+            <item><hi rend="bold"><name key="Tullus Hostilius" type="ruler">Tullus Hostilius</name> (Second Function/E-Anna)</hi>: A pure manifestation of raw martial violence (aligned with <name key="Mars" type="deity">Mars</name>). His reign is entirely consumed by aggressive military expansion (including the destruction of <name key="Alba Longa" type="place">Alba Longa</name>) and the terrifying, unbridled contagion of the warband, ultimately ending in his literal incineration by a lightning bolt when he fails to properly execute the Kullaba's rituals. This story is evidently narrated by a Kullaba-aligned voice, reminding us that the Ishtarian energy must be contained.</item>
+            <item><hi rend="bold"><name key="Ancus Marcius" type="ruler">Ancus Marcius</name> (Third Function)</hi>: The synthesizer who focuses on plebeian prosperity, infrastructure, and the demographic mass (aligned with <name key="Quirinus" type="deity">Quirinus</name>, or the Indic <hi>Nasatya</hi>) required to permanently ground the energies of the preceding kings.</item>
+          </list>
+        </div>
+
+        <div type="section" n="5">
+          <head>5.5 The Republican Rupture: A Zoroastrian Echo in Rome</head>
+          <p>The delicate trifunctional balance of the early Roman monarchy ultimately collapsed under the <name key="Etruscans" type="people">Etruscan</name> dynasty, culminating in the reign of <name key="Tarquinius Superbus" type="ruler">Tarquinius Superbus</name>. Tarquin governed as a pure, unalloyed E-Anna tyrant—a martial sovereign who bypassed the Kullaba-aligned Senate and relied entirely on coercive terror and centralized charismatic excess. The subsequent revolution that expelled the kings and birthed the <name key="Roman Republic" type="event">Roman Republic</name> was not merely a political coup; it was a profound theological rupture that structurally mirrors the monotheizing reforms of <hi>Zarathustra</hi>.</p>
+          
+          <p>Just as Zarathustra permanently rejected the martial-erotic <hi rend="italic" xml:lang="ae">*daiva</hi> to construct a "super-coalition of the meek" based on pure cosmic truth, the Roman <name key="Patricians" type="people">patricians</name> violently rejected the Ishtarian engine of kingship. The mythological catalyst for this revolution—the <name key="Rape of Lucretia" type="event">rape of Lucretia</name>—is highly diagnostic. It represents the ultimate structural repudiation of the E-Anna's transgressive sexual prestige. The tyrant's son, <name key="Sextus Tarquinius" type="ruler">Sextus Tarquinius</name>, violating the pristine domesticity of the Third Function (<name key="Lucretia" type="ruler">Lucretia</name>) proves that the martial-erotic contagion had become an existential threat to societal order.</p>
+
+          <cit>
+            <quote>Sextus Tarquin... pressed his left hand on the woman's breast and said, 'Be still, Lucretia! I am Sextus Tarquin. My sword is in my hand. Utter a sound, and you die!' [...] When he saw that she was resolute and not to be moved even by the fear of death, he threatened to disgrace her memory... by this terrifying prospect his lust became victorious.</quote>
+            <bibl>
+              <author key="LIVIUS-Titus">Titus Livius</author>,
+              <title level="m" rend="italic">Ab Urbe Condita</title>
+              (<pubPlace>Cambridge</pubPlace>: <publisher>Harvard University Press</publisher>, <date when="1919">1919</date>), p. <citedRange unit="page">201</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>The ideological purge effected by the republican transition is corroborated by the archaeological record. Following the revolution, the archaic <name key="Sant'Omobono Temples" type="artifact">Sant'Omobono temples</name>—dedicated to <name key="Fortuna" type="deity">Fortuna</name> and <name key="Mater Matuta" type="deity">Mater Matuta</name>, goddesses deeply associated with Etruscan royal fertility, female charismatic power, and the legacy of the king <name key="Servius Tullius" type="ruler">Servius Tullius</name> (who heavily syncretized them with <name key="Astarte" type="deity">Astarte</name>)—were deliberately and violently destroyed.</p>
+
+          <cit>
+            <quote>The abandonment of the site at Sant'Omobono contributes to the general impression of an oligarchic coup against a populist tyranny.</quote>
+            <bibl>
+              <author key="CORNELL-Tim_J">Tim J. Cornell</author>, 
+              <title level="m" rend="italic">The Beginnings of Rome: Italy and Rome from the Bronze Age to the Punic Wars</title> 
+              (<pubPlace>London</pubPlace>: <publisher>Routledge</publisher>, <date when="1995">1995</date>), p. <citedRange unit="page">240</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>In place of the charismatic warlord, the Romans engineered a pure, puritanical Kullaba state. Power was aggressively decentralized into the hands of the Senate and annually elected magistrates. The Republic’s ideological foundation was exclusively grounded in <term xml:lang="la" key="Mos Maiorum" rend="italic">mos maiorum</term> (the custom of the ancestors) and <term xml:lang="la" key="Pietas" rend="italic">pietas</term> (strict, bloodless devotion to duty, family, and the gods). This pure Apollonian system successfully banished the martial-erotic sovereign from the Roman psyche for half a millennium, until the massive influx of wealth and standing armies during the late Republic caused the E-Anna contagion to irresistibly resurface in the persons of <hi>Julius Caesar</hi> and <hi>Mark Antony</hi>.</p>
+        </div>
+
+        <div type="section" n="6">
+          <head>5.6 Possible Objections and answers</head>
+          <p>The objections and responses below were synthesized from a simulated debate conducted by Google Gemini AI with four prominent scholars of Indo-European myth and ancient history: <hi>J. C. Heesterman</hi>, <hi>Trevor Bryce</hi>, <hi>Tim J. Cornell</hi>, and <name key="LINCOLN-Bruce" type="Prophet">Bruce Lincoln</name>.</p>
+
+          <div type="objection" n="1">
+            <head>Objection 1: The Ritual Impurity of the Indian King</head>
+            <sp who="#HEESTERMAN-J_C">
+              <speaker>J. C. Heesterman</speaker>
+              <p>Your framework insists that successful kingship "synthesizes" the Kullaba and the E-Anna. But in the Indian context, there is no true synthesis. The orthodox Brahminical system forces a radical separation. The king is permanently stained by the violence of the Second Function; he is ritually impure and structurally excluded from the ultimate spiritual authority. It is an architecture of segregation, not synthesis.</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>The radical segregation you accurately describe is precisely the mechanism of the synthesis in the Indian context. Synthesis does not necessitate a perfect, harmonious blending of traits within a single physical body (like what <hi>Hammurabi</hi> successfully established). The Brahmin elite recognized that the raw Ishtarian violence of the king (the <hi rend="italic" xml:lang="sa">vrātya</hi> legacy) was utterly toxic to the paternal-legalistic purity of the Kullaba. Therefore, their specific "fire extinguisher" strategy was rigid compartmentalization. They permitted the king to operate the martial E-Anna engine—conquering, taxing, and fighting—but structurally emasculated his metaphysical authority by declaring him eternally dependent on the Brahmin for purification. This is a highly resilient form of thermodynamic regulation; it keeps the explosive engine running while enclosing it in a lead box of ritual impurity. Hammurabi's synthesis was based on a hypocritical compromise while the Brahmanical one was more overtly first-function centric. However, both functioned very similarly. In practice, the Brahmanical <term xml:lang="sa" key="Purohita" rend="italic">purohita</term>, although theoretically superior to the king, functioned as his vizier-high priest subordinate.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="2">
+            <head>Objection 2: The Pragmatism of Hittite Administration</head>
+            <sp who="#BRYCE-Trevor">
+              <speaker>Trevor Bryce</speaker>
+              <p>Portraying Hittite kingship through the lens of Ishtarian martial-erotic contagion misrepresents the fundamentally pragmatic, legalistic nature of the Hittite state. The Hittite kings were supreme bureaucrats, generals, and diplomats. While the usurping King Hattusili III did elevate the Hurro-Hittite Ishtar, Šauška, to legitimize his illegal coup, this was a specific, anomalous political calculation by one ruler, not the exposure of a systemic "E-Anna engine" underpinning all Anatolian sovereignty.</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>The Hittite state was heavily influenced by Mesopotamian precedents, including that of <hi>Hammurabi</hi>, into which IE patterns became somewhat diluted. It is only during crises that these patterns had a chance to re-emerge. The fact that the Hittite state was overwhelmingly pragmatic and legalistic (a highly successful Kullaba) perfectly sets the stage for Hattusili's actions. When a system is fully stabilized by bureaucratic order, a usurper possessing no legal capital has only one remaining thermodynamic pathway to power: the activation of the E-Anna contagion. Hattusili III is the Anatolian equivalent of <hi>Sargon of Akkad</hi>. He did not invent the martial-erotic prestige of Šauška; he tapped into an ancient, latent ideological reservoir that had been deliberately suppressed by the orthodox administration. The fact that a supreme bureaucrat was forced to instantly pivot to the Ishtarian narrative of divine, transgressive favor the moment he stepped outside the law proves that the dual engine remained the absolute, fundamental architecture of Near Eastern power mechanics.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="3">
+            <head>Objection 3: The Destruction of Sant'Omobono as Political, not Theological</head>
+            <sp who="#CORNELL-Tim_J">
+              <speaker>Tim J. Cornell</speaker>
+              <p>The destruction of the temples at Sant'Omobono is an archaeological fact, but interpreting it as a "Zoroastrian" theological purge of an Ishtarian fertility cult is highly speculative myth-making. The transition from the monarchy to the Republic was an aristocratic coup driven by <hi>patrician</hi> families seeking to monopolize political power against a populist king. They destroyed the temples because they were the physical monuments of the Tarquin dynasty, not because they were engaging in an ideological war against female charismatic contagion.</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>In antiquity, there is no distinction between a political coup and a theological revolution. The physical monuments of the dynasty were destroyed precisely because those monuments (the temples of Fortuna and Mater Matuta) housed the ideological engine of the king's power. Populist kings in early Uruk, Rome, and Greece (like <hi>Peisistratos</hi>, see sheet 8) consistently utilized the direct, unmediated charismatic favor of female deities to bypass the councils of nobles (the Senate/Kullaba elders) and appeal directly to the mob and the army. By destroying the temples, the patricians were not just smashing bricks; they were systematically dismantling the socio-religious technology that allowed a single man to command mass mimetic devotion. The imposition of <hi rend="italic" xml:lang="la">mos maiorum</hi> and the hyper-masculine, emotionless <hi rend="italic" xml:lang="la">pietas</hi> was the deliberate installation of a sterile Kullaba designed specifically to ensure that the intoxicating, Ishtarian fever of kingship could never again infect the Roman populace. This structural imperative to suppress charismatic contagion was spectacularly reaffirmed centuries later during the <name key="Bacchanalia" type="event">Bacchanalia</name> crisis of 186 BCE. When the ecstatic, boundary-dissolving worship of <name key="Bacchus" type="deity">Bacchus</name> (the <hi>Dionysian</hi>/<hi>Ishtarian</hi> counterpart to the Senate's Kulla) began to proliferate among the Roman populace, generating secretive networks that bypassed traditional patriarchal authority, the Senate perceived it not merely as a moral failing, but as an existential threat to the Republic. Through the <term xml:lang="la" key="Senatus Consultum de Bacchanalibus" rend="italic">senatus consultum de Bacchanalibus</term>, the patrician <hi>Kullaba</hi> apparatus reacted with draconian violence, mobilizing the full coercive power of the state to systematically dismantle the cult and execute thousands of adherents, thereby physically quarantining the ecstatic mimetic contagion to preserve the pure, emotionless authority of the state<note place="foot">For a detailed historical and political analysis of the Senate's violent suppression of the Bacchic cults as a defense of traditional patrician authority against unregulated, ecstatic religious networks, see 
+                <bibl>
+                  <author key="GRUEN-Erich_S">Erich S. Gruen</author>, 
+                  <title level="m" rend="italic">Studies in Greek Culture and Roman Policy</title> 
+                  (<pubPlace>Leiden</pubPlace>: <publisher>Brill</publisher>, <date when="1990">1990</date>), pp. <citedRange unit="page">34-78</citedRange>.
+                </bibl>
+              </note>.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="4">
+            <head>Objection 4: Ignoring Indo-European Class Conflict</head>
+            <sp who="#LINCOLN-Bruce">
+              <speaker>Bruce Lincoln</speaker>
+              <p>Your comparison of the Roman Republican transition to Zarathustra’s Gathic revolution ignores the reality of class conflict. In both cases, you elevate a violent power grab by a priestly/aristocratic elite (the patricians, the <hi rend="italic" xml:lang="sa">*kavi</hi>s) into a grand, noble "puritanical" defense of cosmic order against tyranny. In reality, the First Function routinely weaponizes the language of "order" and "truth" merely to justify the systemic oppression and economic exploitation of the Third Function plebeians.</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>I am sorry but, like we said before, Marx is dead and so is the idea of class warfare. Projecting that notion back onto a 5th century BCE situation is hopelessly anachronistic. The dual sovereignty legitimation framework does not claim that the Kullaba's actions are morally "noble" in a modern democratic sense; it identifies them as thermodynamically stabilizing. The patricians and the kavis certainly acted out of elite self-preservation instincts to secure their own socio-economic monopolies. However, their specific method of self-preservation—the weaponization of cosmic order, linguistic arbitration, and the establishment of a "coalition of the meek"—succeeds because it provides the broader populace with a highly desired commodity: predictability and safety from arbitrary violence. An oligarchic Republic or a Zoroastrian priesthood may be deeply "oppressive" (assuming this word means anything in that context), but it fundamentally runs much "colder" than the erratic, hyper-violent, and sexually transgressive terror of an unalloyed E-Anna warlord. The Third Function accepts the heavy yoke of the First Function's laws precisely because it fears the burning sword of the Second Function more.</p>
+            </sp>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
