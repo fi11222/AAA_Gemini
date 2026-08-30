@@ -3,7 +3,7 @@
     <fileDesc>
       <titleStmt>
         <title>Kullaba / E-Anna 99 — Lexicon</title>
-        <title type="sub">Terms and Names</title>
+        <title type="sub">Terms, Artifacts, Deities, and Events</title>
       </titleStmt>
       <publicationStmt>
         <p>Generated as a reference glossary of terms and proper names for the Dual Sovereignty Justification framework.</p>
@@ -53,6 +53,12 @@
             <form type="lemma"><orth>augustalis</orth></form>
             <sense n="1"><def>A magnificent gold coin minted by Frederick II expressly depicting himself as a classical Roman emperor to visually bypass the papal narrative.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="Banais_Righi" xml:lang="sga">
+            <form type="lemma"><orth>banais ríghi</orth></form>
+            <sense n="1"><def>The archaic Celtic "wedding of kingship" to the sovereignty goddess, acting as a structural parallel to the Babylonian Akitu or the coronation at Reims.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
           
           <entry xml:id="Bellator" xml:lang="la">
@@ -385,6 +391,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
           </entry>
 
+          <entry xml:id="Nationalism" xml:lang="en">
+            <form type="lemma"><orth>Nationalism</orth></form>
+            <sense n="1"><def>The modern, industrialized, mass-mimetic E-Anna engine that replaced the traditional Catholic Kullaba in the 19th and 20th centuries.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="Neoplatonism" xml:lang="en">
             <form type="lemma"><orth>Neoplatonism</orth></form>
             <sense n="1"><def>A resurgent philosophical tradition merged with Occitan poetry by Frederick II to engineer a competing, secular E-Anna bureaucracy independent of the Church.</def></sense>
@@ -407,6 +419,12 @@
             <form type="lemma"><orth>Oriental despotism</orth></form>
             <sense n="1"><def>A system of rule where the monarch is mimetically elevated by divine passion to a semi-divine status, theoretically placing him out of reach from ordinary mortals.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Pharaoh" xml:lang="egy">
+            <form type="lemma"><orth>Pharaoh</orth></form>
+            <sense n="1"><def>An Egyptian term translating literally to "Great House" or palace, becoming the ultimate metonymy for the living god-king and his E-Anna precinct.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
           </entry>
 
           <entry xml:id="Pharisaic_Judaism" xml:lang="en">
@@ -731,6 +749,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
           </entry>
 
+          <entry xml:id="Parlement_of_Paris" xml:lang="en">
+            <form type="lemma"><orth>Parlement of Paris</orth></form>
+            <sense n="1"><def>A major French judicial body that, alongside the high nobility, initiated the chaotic Fronde civil war, demonstrating the failure of the Medieval Compromise.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="Roman_Senate" xml:lang="en">
             <form type="lemma"><orth>Roman Senate</orth></form>
             <sense n="1"><def>The Roman oligarchic council of Patricians that mirrored the Greek evolution of warriors into a law-giving Kullaba.</def></sense>
@@ -1023,6 +1047,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Marianne" xml:lang="en">
+            <form type="lemma"><orth>Marianne</orth></form>
+            <sense n="1"><def>The secular, allegorical symbol of the French Republic that quickly replaced Joan of Arc as the national avatar following the Allied victory in WWII.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="Mitra" xml:lang="en">
             <form type="lemma"><orth>Mitra</orth></form>
             <sense n="1"><def>An existing Indo-Iranian god of oaths and contracts paired with Varuna to reinforce the Kullaba apparatus.</def></sense>
@@ -1159,6 +1189,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
 
+          <entry xml:id="Agincourt" xml:lang="en">
+            <form type="lemma"><orth>Agincourt</orth></form>
+            <sense n="1"><def>The devastating 1415 military defeat that effectively disinherited Charles VII and left the Valois monarchy in a state of terminal, thermodynamic collapse.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="Akitu" xml:lang="en">
             <form type="lemma"><orth>Akitu</orth></form>
             <sense n="1"><def>The Babylonian New Year festival during which the king's fitness to rule was ritually confirmed by the goddess Ishtar.</def></sense>
@@ -1183,6 +1219,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
           </entry>
 
+          <entry xml:id="Boulangism" xml:lang="en">
+            <form type="lemma"><orth>Boulangism</orth></form>
+            <sense n="1"><def>A late 19th-century French populist political movement whose fall left royalists and Catholic supporters politically marginalized.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="Condemnations_of_1277" xml:lang="en">
             <form type="lemma"><orth>Condemnations of 1277</orth></form>
             <sense n="1"><def>Ecclesiastical condemnations issued in Paris illustrating the Church's attempt to police ideological boundaries and psychological mimesis, despite lacking legal architecture.</def></sense>
@@ -1201,10 +1243,34 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
           </entry>
 
+          <entry xml:id="French_Revolution" xml:lang="en">
+            <form type="lemma"><orth>French Revolution</orth></form>
+            <sense n="1"><def>The 1789 catastrophic thermodynamic explosion resulting from the inability to reform the concentrated E-Anna of Versailles, leading to a failed rationalist Kullaba.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
+          <entry xml:id="Fronde" xml:lang="en">
+            <form type="lemma"><orth>Fronde</orth></form>
+            <sense n="1"><def>A highly destructive civil war in France (1648–1653) whose trauma drove Louis XIV to decisively construct the E-Anna engine at Versailles to neutralize the nobility.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
+          <entry xml:id="Glorious_Revolution" xml:lang="en">
+            <form type="lemma"><orth>Glorious Revolution</orth></form>
+            <sense n="1"><def>The 1688 event in England that peacefully subordinated the charismatic monarch to the constitutional Kullaba of Parliament.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="Great_Rebellion" xml:lang="en">
             <form type="lemma"><orth>Great Rebellion</orth></form>
             <sense n="1"><def>A massive revolt by the ancient Sumerian core city-states against Naram-Sin's central authority.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="Hundred_Years_War" xml:lang="en">
+            <form type="lemma"><orth>Hundred Years' War</orth></form>
+            <sense n="1"><def>The protracted conflict between England and France whose momentum was abruptly reversed by the mimetic contagion of Joan of Arc.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="Jemdet_Nasr" xml:lang="en">
@@ -1255,6 +1321,18 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
           </entry>
 
+          <entry xml:id="Siege_of_Orleans" xml:lang="en">
+            <form type="lemma"><orth>Siege of Orléans</orth></form>
+            <sense n="1"><def>A pivotal military engagement where the E-Anna engine generated by Joan of Arc galvanized the French warband to break the English siege.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
+          <entry xml:id="Treaty_of_Troyes" xml:lang="en">
+            <form type="lemma"><orth>Treaty of Troyes</orth></form>
+            <sense n="1"><def>The 1420 agreement that, following Agincourt, disinherited Charles VII and ceded French Kullaba control to the Anglo-Burgundian alliance.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="Truce_of_God" xml:lang="en">
             <form type="lemma"><orth>Truce of God</orth></form>
             <sense n="1"><def>A movement parallel to the Peace of God, utilizing the demographic mass of the peasantry to collectively demand thermodynamic regulation of rogue knights.</def></sense>
@@ -1267,7 +1345,7 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
         </div>
-        
+
         <div type="category" n="names_people">
           <head>Names: People</head>
           
@@ -1287,6 +1365,12 @@
             <form type="lemma"><orth>Babylonians</orth></form>
             <sense n="1"><def>The ancient people whose classical synthesis institutionalized the stable Anu/Ishtar dual model of sovereignty.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Brahmins" xml:lang="en">
+            <form type="lemma"><orth>Brahmins</orth></form>
+            <sense n="1"><def>The orthodox Hindu priestly caste managing dharma and providing the Kullaba administrative and cosmic glove for the martial kingship.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Carolingians" xml:lang="en">
@@ -1337,6 +1421,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
+          <entry xml:id="Kshatriya" xml:lang="sa">
+            <form type="lemma"><orth>Kshatriya</orth></form>
+            <sense n="1"><def>The traditional Hindu warrior and ruling caste, possessing the BDMB kinetic energy that must be culturally domesticated by Brahminical orthopraxy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Levantines" xml:lang="en">
             <form type="lemma"><orth>Levantines</orth></form>
             <sense n="1"><def>Near Eastern seers, prophets, and craftsmen who catalyzed the structural evolution of archaic Greece during the Orientalizing Period.</def></sense>
@@ -1353,6 +1443,12 @@
             <form type="lemma"><orth>Medes</orth></form>
             <sense n="1"><def>An ancient Iranian people whose martial coalition with Babylonians destroyed the Neo-Assyrian Empire.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Merovingians" xml:lang="en">
+            <form type="lemma"><orth>Merovingians</orth></form>
+            <sense n="1"><def>The early Frankish dynasty whose royal court maintained a lupanarium, denoting the superficial Christianization of the pagan martial warband.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
           <entry xml:id="Monophysites" xml:lang="en">
@@ -1785,6 +1881,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
           </entry>
 
+          <entry xml:id="Palatine_Hill" xml:lang="en">
+            <form type="lemma"><orth>Palatine Hill</orth></form>
+            <sense n="1"><def>The site of Augustus's imperial residence in Rome, from which the word 'palace' is etymologically derived, serving as the ultimate physical symbol of BDMB rule.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="Palermo" xml:lang="en">
             <form type="lemma"><orth>Palermo</orth></form>
             <sense n="1"><def>The capital of Frederick II's court in Sicily, noted for its open harem, exotic menageries, and pure charismatic excess.</def></sense>
@@ -1801,6 +1903,12 @@
             <form type="lemma"><orth>Ptolemaic Egypt</orth></form>
             <sense n="1"><def>The Hellenistic kingdom in Egypt synthesizing the ruthless Greek tax bureaucracy with the theatrical luxury of living Isis-Aphrodite goddesses.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Reims" xml:lang="en">
+            <form type="lemma"><orth>Reims</orth></form>
+            <sense n="1"><def>The traditional French coronation site where Joan of Arc's presence transformed the Christian sacrament into a structural parallel of the Akitu festival.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="Rome" xml:lang="en">
@@ -1885,10 +1993,22 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
+          <entry xml:id="ALLMAND-Christopher" xml:lang="en">
+            <form type="lemma"><orth>ALLMAND-Christopher</orth></form>
+            <sense n="1"><def>A historian specializing in the Hundred Years' War whose focus on logistics and artillery was challenged by the necessity of thermodynamic mimetic ignition.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="ANATOLI-Jacob" xml:lang="en">
             <form type="lemma"><orth>ANATOLI-Jacob</orth></form>
             <sense n="1"><def>A prominent Jewish scholar at Frederick II's court who translated scientific texts from Arabic and Hebrew into Latin.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="APOSTOLIDES-Jean_Marie" xml:lang="en">
+            <form type="lemma"><orth>APOSTOLIDES-Jean_Marie</orth></form>
+            <sense n="1"><def>An author providing definitive analysis of Louis XIV's deliberate deployment of court spectacle and ballet to centralize charismatic authority.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
           </entry>
 
           <entry xml:id="ARISTOTLE-Aristotle" xml:lang="en">
@@ -1907,6 +2027,12 @@
             <form type="lemma"><orth>BEARD-Mary</orth></form>
             <sense n="1"><def>A modern scholar of Roman religion who analyzed the physical integration of the Venus Victrix shrine into the Theater of Pompey.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="BEAUNE-Colette" xml:lang="en">
+            <form type="lemma"><orth>BEAUNE-Colette</orth></form>
+            <sense n="1"><def>A historian detailing the ideology of the Anglo-Burgundian regime and the Vatican's later diplomatic attempt to co-opt Joan of Arc.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="BERNAL-Martin" xml:lang="en">
@@ -1939,10 +2065,28 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
           </entry>
 
+          <entry xml:id="BLOCH-Marc" xml:lang="en">
+            <form type="lemma"><orth>BLOCH-Marc</orth></form>
+            <sense n="1"><def>A historian documenting how the psychological impact of Viking raids exposed the utter inability of the Carolingian central authority to defend its territories.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="BOSSUET-Jacques_Benigne" xml:lang="en">
+            <form type="lemma"><orth>BOSSUET-Jacques_Benigne</orth></form>
+            <sense n="1"><def>A formidable Archbishop who protested the overt immorality of Louis XIV's maîtresses-en-titre, representing the Catholic Kullaba's ongoing tension with the secular E-Anna.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="BOYCE-Mary" xml:lang="en">
             <form type="lemma"><orth>BOYCE-Mary</orth></form>
             <sense n="1"><def>A prominent scholar of Indo-Iranian studies emphasizing the profound spiritual and metaphysical reality of Zarathustra's revelation.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
+          </entry>
+
+          <entry xml:id="BURKE-Peter" xml:lang="en">
+            <form type="lemma"><orth>BURKE-Peter</orth></form>
+            <sense n="1"><def>A cultural historian debating the Apollonian iconography of Louis XIV's Sun King propaganda and the violent explosion of the French Revolution.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
           </entry>
 
           <entry xml:id="BURKERT-Walter" xml:lang="en">
@@ -1981,6 +2125,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
           </entry>
 
+          <entry xml:id="CAUCHON-Pierre" xml:lang="en">
+            <form type="lemma"><orth>CAUCHON-Pierre</orth></form>
+            <sense n="1"><def>The Bishop of Beauvais who orchestrated Joan of Arc's trial, representing the hostile Kullaba attempting to neutralize a rogue charismatic threat.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="Cervantes" xml:lang="en">
             <form type="lemma"><orth>Cervantes</orth></form>
             <sense n="1"><def>A great Western novelist characterized as a prophet of the modern Kullaba who unmasked the destructive mimetic rivalry hiding behind romantic passion.</def></sense>
@@ -1993,10 +2143,22 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 03 - Hamurabi.xml">Kullaba / E-Anna 03 — Hammurabi of Babylon</ref></xr>
           </entry>
 
+          <entry xml:id="Chretien_de_Troyes" xml:lang="en">
+            <form type="lemma"><orth>Chrétien de Troyes</orth></form>
+            <sense n="1"><def>A medieval author whose romances wove the Kullaba's protective ethics directly into the E-Anna's charismatic narrative.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
           <entry xml:id="CLEMENT_OF_ALEXANDRIA" xml:lang="en">
             <form type="lemma"><orth>CLEMENT_OF_ALEXANDRIA</orth></form>
             <sense n="1"><def>A Christian theologian and polymath who preserved Berossus's account of the Anahita statues.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="CLIN-Marie_Veronique" xml:lang="en">
+            <form type="lemma"><orth>CLIN-Marie_Veronique</orth></form>
+            <sense n="1"><def>A historian co-authoring an analysis of Joan of Arc's life and the trial records.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="COBURN-Thomas" xml:lang="en">
@@ -2047,6 +2209,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
+          <entry xml:id="DEVRIES-Kelly" xml:lang="en">
+            <form type="lemma"><orth>DEVRIES-Kelly</orth></form>
+            <sense n="1"><def>A military historian who emphasized that Joan of Arc's impact was primarily psychological and mimetic, reversing the momentum of the Hundred Years' War.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="DONNER-Fred_M." xml:lang="en">
             <form type="lemma"><orth>DONNER-Fred_M.</orth></form>
             <sense n="1"><def>A historian providing foundational analysis of the early Islamic conquests and their transition into a sedentary empire.</def></sense>
@@ -2077,6 +2245,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="ELIAS-Norbert" xml:lang="en">
+            <form type="lemma"><orth>ELIAS-Norbert</orth></form>
+            <sense n="1"><def>A sociologist who documented how Louis XIV weaponized court etiquette to monopolize prestige and permanently domesticate the warrior nobility.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="Elijah" xml:lang="en">
             <form type="lemma"><orth>Elijah</orth></form>
             <sense n="1"><def>A biblical Levantine prophet who exemplifies the charismatic, itinerant religious figures that influenced early Mediterranean cultures.</def></sense>
@@ -2087,6 +2261,12 @@
             <form type="lemma"><orth>Elisha</orth></form>
             <sense n="1"><def>A biblical prophet operating in the same itinerant Levantine tradition as Elijah.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
+          </entry>
+
+          <entry xml:id="EVANS-J_A_S" xml:lang="en">
+            <form type="lemma"><orth>EVANS-J_A_S</orth></form>
+            <sense n="1"><def>A historian interpreting the pragmatic and political necessities behind Justinian's scandalous marriage to Theodora.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
           </entry>
 
           <entry xml:id="EVANS-R_J_W" xml:lang="en">
@@ -2105,6 +2285,12 @@
             <form type="lemma"><orth>FOSTER-Benjamin_R.</orth></form>
             <sense n="1"><def>A scholar who highlighted the structural necessity of Sargon's ideological self-invention.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="FRAIOLI-Deborah_A" xml:lang="en">
+            <form type="lemma"><orth>FRAIOLI-Deborah_A</orth></form>
+            <sense n="1"><def>A historian analyzing the ideological necessity of the anointing at Reims and Joan's central role in confirming Charles's legitimacy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="FULLER-C_J" xml:lang="en">
@@ -2329,6 +2515,18 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
           </entry>
 
+          <entry xml:id="LE_ROY_LADURIE-Emmanuel" xml:lang="en">
+            <form type="lemma"><orth>LE_ROY_LADURIE-Emmanuel</orth></form>
+            <sense n="1"><def>A historian of the Ancien Régime debating the fiscal realities versus the mimetic theater of Versailles.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
+          <entry xml:id="LIGHTBODY-Charles_Wayland" xml:lang="en">
+            <form type="lemma"><orth>LIGHTBODY-Charles_Wayland</orth></form>
+            <sense n="1"><def>A historian analyzing the judgments against Joan of Arc and the role of Pierre Cauchon as a hostile Kullaba operative.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="LIVERANI-Mario" xml:lang="en">
             <form type="lemma"><orth>LIVERANI-Mario</orth></form>
             <sense n="1"><def>A modern scholar who analyzed the Akkadian imperial project through the lens of political economy and center-periphery dynamics.</def></sense>
@@ -2341,16 +2539,34 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
           </entry>
 
-          <entry xml:id="Magi" xml:lang="en">
-            <form type="lemma"><orth>Magi</orth></form>
-            <sense n="1"><def>Zoroastrian priests of the Sassanid Empire responsible for managing purity laws and the strict Apollonian theology of cosmic order.</def></sense>
-            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          <entry xml:id="LUCIE_SMITH-Edward" xml:lang="en">
+            <form type="lemma"><orth>LUCIE_SMITH-Edward</orth></form>
+            <sense n="1"><def>A historian proposing a demystifying perspective wherein Joan of Arc served primarily as an inspirational mascot manipulated by commanders.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
+          <entry xml:id="LULLY-Jean_Baptiste" xml:lang="en">
+            <form type="lemma"><orth>LULLY-Jean_Baptiste</orth></form>
+            <sense n="1"><def>The composer patronized by Louis XIV to orchestrate the relentless musical and balletic spectacle of Versailles's secular E-Anna.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
+          <entry xml:id="MACCANA-Proinsias" xml:lang="en">
+            <form type="lemma"><orth>MACCANA-Proinsias</orth></form>
+            <sense n="1"><def>A scholar of Celtic mythology explaining the symbolic mating of the king with the sovereignty goddess in the banais ríghi.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="MARX-Karl" xml:lang="en">
             <form type="lemma"><orth>MARX-Karl</orth></form>
             <sense n="1"><def>A 19th-century philosopher whose materialist base/superstructure dichotomy is rejected by the dual sovereignty framework.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="Maurras_Charles" xml:lang="en">
+            <form type="lemma"><orth>Maurras Charles</orth></form>
+            <sense n="1"><def>A French nationalist political figure who championed the secularized, nationalist co-optation of Joan of Arc's image.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="MCCALMAN-Iain" xml:lang="en">
@@ -2371,16 +2587,34 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
+          <entry xml:id="MEYER-Jean" xml:lang="en">
+            <form type="lemma"><orth>MEYER-Jean</orth></form>
+            <sense n="1"><def>A biographer of Archbishop Bossuet detailing his ecclesiastical protests against the overt immorality of Louis XIV's mistresses.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="MICHALOWSKI-Piotr" xml:lang="en">
             <form type="lemma"><orth>MICHALOWSKI-Piotr</orth></form>
             <sense n="1"><def>A scholar who analyzed Naram-Sin's self-deification and the historiographical nature of the Curse of Agade.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
 
+          <entry xml:id="MOLIERE-Jean_Baptiste_Poquelin" xml:lang="en">
+            <form type="lemma"><orth>MOLIERE-Jean_Baptiste_Poquelin</orth></form>
+            <sense n="1"><def>A theatrical genius patronized by Louis XIV to construct a largely virtual, extraordinarily visible version of the ancient E-Anna through secular entertainment.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="Monica" xml:lang="en">
             <form type="lemma"><orth>Monica</orth></form>
             <sense n="1"><def>The mother of Augustine, cited alongside Helena as an example of early Christian female agency actively utilizing the Kullaba structure.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="MOOTE-A_Lloyd" xml:lang="en">
+            <form type="lemma"><orth>MOOTE-A_Lloyd</orth></form>
+            <sense n="1"><def>A historian analyzing the devastating psychological and political impact of the Fronde on the young Louis XIV.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
           </entry>
 
           <entry xml:id="MOROZOV-Evgeny" xml:lang="en">
@@ -2443,16 +2677,16 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
           </entry>
 
-          <entry xml:id="PATERSON-Linda_M" xml:lang="en">
-            <form type="lemma"><orth>PATERSON-Linda_M</orth></form>
-            <sense n="1"><def>A scholar detailing the scandalous behavior and poetic oscillations of William IX.</def></sense>
-            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
-          </entry>
-
           <entry xml:id="PELIKAN-Jaroslav" xml:lang="en">
             <form type="lemma"><orth>PELIKAN-Jaroslav</orth></form>
             <sense n="1"><def>A historian who detailed the mutual borrowing between courtly love and escalating monastic theology surrounding the Virgin Mary.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="PERNOUD-Regine" xml:lang="en">
+            <form type="lemma"><orth>PERNOUD-Regine</orth></form>
+            <sense n="1"><def>A historian providing foundational context on the life and trial of Joan of Arc.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="PLATO" xml:lang="en">
@@ -2575,6 +2809,18 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
+          <entry xml:id="SCOTT-W_S" xml:lang="en">
+            <form type="lemma"><orth>SCOTT-W_S</orth></form>
+            <sense n="1"><def>A translator who documented the Inquisition's attempt to force Joan's charismatic behavior into standard categories of heresy and witchcraft.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
+          <entry xml:id="SEAR-Frank" xml:lang="en">
+            <form type="lemma"><orth>SEAR-Frank</orth></form>
+            <sense n="1"><def>A historian of Roman architecture documenting the transition of the Palatine Hill into a singular, monumental manifestation of the Emperor.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="SERGENT-Bernard" xml:lang="en">
             <form type="lemma"><orth>SERGENT-Bernard</orth></form>
             <sense n="1"><def>A comparative Indo-European mythologist who highlighted the archaic PIE interdependence of the three functions versus the heavy-handed Christian subordination of the medieval model.</def></sense>
@@ -2591,6 +2837,12 @@
             <form type="lemma"><orth>SETEL-Drorah</orth></form>
             <sense n="1"><def>A feminist biblical scholar who argued that prophetic metaphors weaponize shame to construct female sexuality as inherently deviant.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="SHAW-Ian" xml:lang="en">
+            <form type="lemma"><orth>SHAW-Ian</orth></form>
+            <sense n="1"><def>A historian providing context on the etymological shift of 'Pharaoh' from 'Great House' to a metonymy for the god-king.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
           </entry>
 
           <entry xml:id="SIN_LEQI_UNNINNI-Sin_leqi_unninni" xml:lang="en">
@@ -2629,6 +2881,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
           </entry>
 
+          <entry xml:id="TAYLOR-Craig" xml:lang="en">
+            <form type="lemma"><orth>TAYLOR-Craig</orth></form>
+            <sense n="1"><def>A medievalist emphasizing Joan of Arc's autonomous agency over her role as a structural maneuver.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="THAPAR-Romila" xml:lang="en">
             <form type="lemma"><orth>THAPAR-Romila</orth></form>
             <sense n="1"><def>A prominent Indian historian who traced the administrative and bureaucratic architecture of the Mauryan state to Achaemenid precedents.</def></sense>
@@ -2641,6 +2899,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 07 - Gilgamesh.xml">Kullaba / E-Anna 07 — The Epic of Gilgamesh</ref></xr>
           </entry>
 
+          <entry xml:id="VALE-Malcolm_G_A" xml:lang="en">
+            <form type="lemma"><orth>VALE-Malcolm_G_A</orth></form>
+            <sense n="1"><def>A historian whose analysis details the Nullification Trial's systematic dismantling of the 1431 verdict to safely reconcile Joan's energy with Catholic orthodoxy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
+          </entry>
+
           <entry xml:id="VAN_DE_MIEROOP-Marc" xml:lang="en">
             <form type="lemma"><orth>VAN_DE_MIEROOP-Marc</orth></form>
             <sense n="1"><def>A modern scholar of the Ancient Near East who notes the textual marginalization of Ishtar in favor of patriarchal deities on Hammurabi's Stele.</def></sense>
@@ -2651,6 +2915,12 @@
             <form type="lemma"><orth>VANDER_STICHELE-Caroline</orth></form>
             <sense n="1"><def>A feminist scholar who identified the Whore of Babylon as the ultimate incarnation of the Monstrous Feminine, reflecting male castration anxiety.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="WARNER-Marina" xml:lang="en">
+            <form type="lemma"><orth>WARNER-Marina</orth></form>
+            <sense n="1"><def>A scholar analyzing how Joan of Arc's martyrdom permanently transformed her from a vulnerable pawn into an untouchable, eternal mythic symbol.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="WEST-M_L" xml:lang="en">
@@ -2669,6 +2939,12 @@
             <form type="lemma"><orth>WIESEHOFER-Josef</orth></form>
             <sense n="1"><def>A modern historian providing comprehensive historical overviews of the Sassanid institutional synthesis.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="WILLIAMS-Stephen" xml:lang="en">
+            <form type="lemma"><orth>WILLIAMS-Stephen</orth></form>
+            <sense n="1"><def>A historian detailing Diocletian's radical transformation of Roman imperial ideology toward Sassanian-style autocracy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
           </entry>
 
           <entry xml:id="WILSON-Colin" xml:lang="en">
@@ -2823,6 +3099,12 @@
             <form type="lemma"><orth>Caliph</orth></form>
             <sense n="1"><def>The successor to the Prophet and supreme ruler of the Islamic empire, structurally operating as a BDMB despite the theological fig-leaf of being God's deputy.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Callixtus_III" xml:lang="en">
+            <form type="lemma"><orth>Callixtus III</orth></form>
+            <sense n="1"><def>The Pope who authorized the Nullification Trial of Joan of Arc, structurally synthesizing her charismatic energy into orthodox Catholic interpretation.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="Cato_the_Younger" xml:lang="en">
@@ -3065,6 +3347,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="MAINTENON-Madame_de" xml:lang="en">
+            <form type="lemma"><orth>MAINTENON-Madame_de</orth></form>
+            <sense n="1"><def>The pious mistress and eventual morganatic wife of Louis XIV, through whom the BDMB reflexes were repurposed for Catholic orthodoxy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="Malatesta_Sigismondo" xml:lang="en">
             <form type="lemma"><orth>Malatesta Sigismondo</orth></form>
             <sense n="1"><def>A Renaissance Lord of Rimini who blended Neoplatonic paganism with the deification of his mistress, acting as a rogue BDMB.</def></sense>
@@ -3107,6 +3395,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="MONTESPAN-Madame_de" xml:lang="en">
+            <form type="lemma"><orth>MONTESPAN-Madame_de</orth></form>
+            <sense n="1"><def>The reigning favorite of Louis XIV whose overt immorality provoked protests from the Catholic Kullaba.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="Nabopolassar" xml:lang="en">
             <form type="lemma"><orth>Nabopolassar</orth></form>
             <sense n="1"><def>The resurgent Babylonian king who formed a coalition with the Medes to annihilate the Neo-Assyrian Empire.</def></sense>
@@ -3135,6 +3429,12 @@
             <form type="lemma"><orth>Peisistratos</orth></form>
             <sense n="1"><def>An Athenian tyrant who seized power by parading a living woman dressed as Athena to simulate direct divine martial-erotic endorsement.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Petain_Philippe" xml:lang="en">
+            <form type="lemma"><orth>Petain Philippe</orth></form>
+            <sense n="1"><def>The leader of Vichy France who temporarily utilized the Joan of Arc narrative before she was replaced by Marianne after WWII.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 22-23 -Joan.xml">Kullaba / E-Anna 22-23 — Joan of Arc and the Nullification Trial</ref></xr>
           </entry>
 
           <entry xml:id="Pompey" xml:lang="en">
@@ -3221,6 +3521,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
 
+          <entry xml:id="SOREL-Agnes" xml:lang="en">
+            <form type="lemma"><orth>SOREL-Agnes</orth></form>
+            <sense n="1"><def>The first officially recognized maîtresse-en-titre of Charles VII, formalizing the E-Anna dynamic into a public office of state.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 24 - Versailles.xml">Kullaba / E-Anna 24 — Louis XIV and Versailles</ref></xr>
+          </entry>
+
           <entry xml:id="Sulla" xml:lang="en">
             <form type="lemma"><orth>Sulla</orth></form>
             <sense n="1"><def>The Roman warlord who violently marched on Rome to purge the Marians, utilizing an Ishtarian warband mechanism to artificially reconstruct Senatorial Kullaba supremacy.</def></sense>
@@ -3275,7 +3581,7 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 03 - Hamurabi.xml">Kullaba / E-Anna 03 — Hammurabi of Babylon</ref></xr>
           </entry>
         </div>
-        
+
         <div type="category" n="names_source">
           <head>Names: Sources</head>
           
