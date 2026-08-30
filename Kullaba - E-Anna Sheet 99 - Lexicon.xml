@@ -48,6 +48,12 @@
             <sense n="1"><def>The Zoroastrian concept of cosmic order, truth, and purity, managed by the Apollonian priesthood.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
+
+          <entry xml:id="Augustalis" xml:lang="la">
+            <form type="lemma"><orth>augustalis</orth></form>
+            <sense n="1"><def>A magnificent gold coin minted by Frederick II expressly depicting himself as a classical Roman emperor to visually bypass the papal narrative.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
           
           <entry xml:id="Bellator" xml:lang="la">
             <form type="lemma"><orth>bellator</orth></form>
@@ -67,10 +73,40 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Bucellarii" xml:lang="la">
+            <form type="lemma"><orth>bucellarii</orth></form>
+            <sense n="1"><def>Diverse, multi-ethnic mercenary armies employed by the Byzantine Empire whose loyalty was bound mimetically to charismatic leaders rather than the state bureaucracy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Caliphal_Model" xml:lang="en">
+            <form type="lemma"><orth>Caliphal model</orth></form>
+            <sense n="1"><def>The structural adaptation of the dual sovereignty engine by Islamic empires, transferring the Sassanian martial-erotic E-Anna into the covert, black sphere.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Catharism" xml:lang="en">
+            <form type="lemma"><orth>Catharism</orth></form>
+            <sense n="1"><def>A dualistic, flesh-rejecting theology in Languedoc whose elitist, rebellious spirit was absorbed into the stealth religion of the troubadours.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Chakravartin" xml:lang="sa">
+            <form type="lemma"><orth>Chakravartin</orth></form>
+            <sense n="1"><def>A Universal Emperor in Indian political theology, requiring the full integration of the local goddess into the orthodox Kullaba cosmology to scale power beyond a localized warlord.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Daiva" xml:lang="ae">
             <form type="lemma"><orth>daiva</orth></form>
             <sense n="1"><def>Malignant demonic entities of the Lie (druj) in Zoroastrian theology, representing the rejected martial E-Anna gods.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
+          </entry>
+
+          <entry xml:id="Dashavatara" xml:lang="sa">
+            <form type="lemma"><orth>Dashavatara</orth></form>
+            <sense n="1"><def>The ten primary avatars of Vishnu, into which the orthodox Brahminical establishment co-opted the martial threat of Parashurama as a mythological deterrent.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
           
           <entry xml:id="Deus_Otiosus" xml:lang="la">
@@ -90,6 +126,12 @@
             <sense n="1"><def>A drive or ideological persona associated with chaos, ecstasy, primal instinct, and unchecked E-Anna energy.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
+
+          <entry xml:id="Divi_Filius" xml:lang="la">
+            <form type="lemma"><orth>Divi Filius</orth></form>
+            <sense n="1"><def>The title "Son of the God" used by Augustus, securing absolute military control through implicit Venusian charisma without flaunting overt Hellenistic excess.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
           
           <entry xml:id="Druid" xml:lang="en">
             <form type="lemma"><orth>druid</orth></form>
@@ -101,6 +143,12 @@
             <form type="lemma"><orth>druj</orth></form>
             <sense n="1"><def>The Lie or Chaos in Zoroastrian theology, intrinsically associated with the rejected martial gods of the E-Anna.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
+          </entry>
+
+          <entry xml:id="Dualistic_Gnosticism" xml:lang="en">
+            <form type="lemma"><orth>Dualistic Gnosticism</orth></form>
+            <sense n="1"><def>An esoteric theological framework, such as Catharism, sharing profound structural homologies with Neoplatonism by bypassing orthodox, incarnational theology.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
           
           <entry xml:id="En" xml:lang="sux">
@@ -114,11 +162,35 @@
             <sense n="1"><def>A governor-administrator of early Mesopotamian cities, associated with temple accounting and the paternal authority of the Kullaba precinct.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
+
+          <entry xml:id="Eranshahr" xml:lang="peo">
+            <form type="lemma"><orth>Ērānšahr</orth></form>
+            <sense n="1"><def>The integrated Zoroastrian concept of the Iranian realm, representing a holistic vision where king and priest theoretically maintained cosmic balance.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
           
           <entry xml:id="Ex_Nihilo" xml:lang="la">
             <form type="lemma"><orth>ex nihilo</orth></form>
             <sense n="1"><def>Latin for "out of nothing," used to describe the retroactive literary invention of a myth.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="FCNSW" xml:lang="en">
+            <form type="lemma"><orth>FCNSW</orth></form>
+            <sense n="1"><def>Female-Centric Nietzschean Self-Worship; an ideological framework analyzed as a disguised mimetic desire for the hyper-masculine BDMB archetype.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Female_Agency" xml:lang="en">
+            <form type="lemma"><orth>Female Agency</orth></form>
+            <sense n="1"><def>A feminist critical concept describing the autonomy supposedly stripped away by prophetic unmasking, critically reinterpreted here as the systemic mimetic allure of the martial warband.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Female_Body" xml:lang="en">
+            <form type="lemma"><orth>Female Body</orth></form>
+            <sense n="1"><def>Identified in feminist critique as the metaphorical canvas for prophetic punishment, recontextualized as the rhetorical demystification of the state's military-erotic apparatus.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
           </entry>
 
           <entry xml:id="Fin_amor" xml:lang="pro">
@@ -132,11 +204,35 @@
             <sense n="1"><def>A Roman first-function priest associated with the Apollonian order of sovereignty and law.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
+
+          <entry xml:id="Haram" xml:lang="ar">
+            <form type="lemma"><orth>ḥaram</orth></form>
+            <sense n="1"><def>The Arabic term for what is strictly forbidden or illicit, sharing an archaic spatial concept of separation with the etymological root of "harem."</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Harem" xml:lang="en">
+            <form type="lemma"><orth>harem</orth></form>
+            <sense n="1"><def>The physically sequestered, walled-off precinct of the Islamic palace operating as the covert E-Anna, generating mimetic awe and fueling the sovereign's power.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
           
           <entry xml:id="Hieros_Gamos" xml:lang="grc">
             <form type="lemma"><orth>hieros gamos</orth></form>
             <sense n="1"><def>A sacred marriage ceremony between a ruler and a deity (such as Inanna-Ishtar) used to confirm martial-erotic fitness to rule.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Hijab" xml:lang="ar">
+            <form type="lemma"><orth>hijab</orth></form>
+            <sense n="1"><def>Modest dress and physical veiling utilized structurally within the Islamic state to hide rather than dismantle the psychological footprint of the E-Anna.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Islam" xml:lang="en">
+            <form type="lemma"><orth>Islam</orth></form>
+            <sense n="1"><def>The strictly monotheizing religion that conquered Sassanid Persia and permanently forced the E-Anna engine into the covert, black sphere.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
           </entry>
           
           <entry xml:id="Islamic_Kingship" xml:lang="en">
@@ -157,6 +253,18 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
           </entry>
 
+          <entry xml:id="Jivanmukti" xml:lang="sa">
+            <form type="lemma"><orth>jivanmukti</orth></form>
+            <sense n="1"><def>Bodily immortality or liberation in this life, representing the soteriological goal of esoteric Tantric ascetics.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Juventas" xml:lang="la">
+            <form type="lemma"><orth>juventas</orth></form>
+            <sense n="1"><def>The martial warband of youth, fueled by excess testosterone, territorial aggression, and mimetic frenzy, structurally opposed to the senex.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="Karum" xml:lang="akk">
             <form type="lemma"><orth>kārum</orth></form>
             <sense n="1"><def>A commercial colony or trade outpost operated by Assyrian merchant families, such as the one at Kanesh.</def></sense>
@@ -174,6 +282,12 @@
             <sense n="1"><def>The royal glory or divine mandate bestowed directly to the Sassanid Shah by a deity such as the martial-water goddess Anahita.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
+
+          <entry xml:id="Kshatriya" xml:lang="sa">
+            <form type="lemma"><orth>Kshatriya</orth></form>
+            <sense n="1"><def>The traditional Hindu warrior and ruling caste, possessing the BDMB kinetic energy that must be culturally domesticated by Brahminical orthopraxy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
           
           <entry xml:id="Kullaba_E-Anna_Model" xml:lang="en">
             <form type="lemma"><orth>Kullaba/E-Anna model</orth></form>
@@ -181,10 +295,22 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Laboratores" xml:lang="la">
+            <form type="lemma"><orth>laboratores</orth></form>
+            <sense n="1"><def>"Those who work"; the peasant producing class in the medieval trifunctional schema, federated by the clergy to demand thermodynamic regulation of the warlords.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
           <entry xml:id="Lestes" xml:lang="grc">
             <form type="lemma"><orth>lestes</orth></form>
             <sense n="1"><def>A bandit or insurgent in first-century Judea representing an "alpha wannabe" fueled by violent messianic desires.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Liberal_State" xml:lang="en">
+            <form type="lemma"><orth>Liberal State</orth></form>
+            <sense n="1"><def>The secularized modern state governing through constitutional law, rational commerce, and individual rights, representing the ultimate triumph of the Kullaba.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
           </entry>
           
           <entry xml:id="Lugal" xml:lang="sux">
@@ -205,6 +331,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Male_Gaze" xml:lang="en">
+            <form type="lemma"><orth>Male Gaze</orth></form>
+            <sense n="1"><def>A cinematic and feminist theory positing a punitive, voyeuristic positioning of the reader, re-examined here as the cathartic witnessing of imperial destruction.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="Mannerbund" xml:lang="de">
             <form type="lemma"><orth>Männerbund</orth></form>
             <sense n="1"><def>An Indo-European warband of young males characterized by martial rage, sexual transgression, and the raw surplus power of the second function.</def></sense>
@@ -216,6 +348,12 @@
             <sense n="1"><def>Itinerant charismatic craftsmen and purificatory priests from the Near East who helped catalyze the structural evolution of Archaic Greek religion.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
+
+          <entry xml:id="MCNSW" xml:lang="en">
+            <form type="lemma"><orth>MCNSW</orth></form>
+            <sense n="1"><def>Male-Centric Nietzschean Self-Worship; the original reception of the Übermensch ideal in Western culture, resulting in catastrophic 20th-century violence.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
           
           <entry xml:id="Medieval_Compromise" xml:lang="en">
             <form type="lemma"><orth>Medieval compromise</orth></form>
@@ -223,10 +361,40 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="midons" xml:lang="pro">
+            <form type="lemma"><orth>midons</orth></form>
+            <sense n="1"><def>The inaccessible lady in later Troubadour poetry who acts as an object of intense, unconsummated mimetic desire.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
           <entry xml:id="Mimetic_Triangle" xml:lang="en">
             <form type="lemma"><orth>mimetic triangle</orth></form>
             <sense n="1"><def>A Girardian relational structure where a mediator's desire for an object infects the broader populace, generating a highly contagious engine of mass devotion.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Monstrous_Feminine" xml:lang="en">
+            <form type="lemma"><orth>Monstrous Feminine</orth></form>
+            <sense n="1"><def>A feminist reading of the Whore of Babylon as a grotesque caricature reflecting male castration anxiety, critically decoded here as the terrifying Roman imperial state.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Mos_Maiorum" xml:lang="la">
+            <form type="lemma"><orth>mos maiorum</orth></form>
+            <sense n="1"><def>The unwritten ancestral customs and traditional Roman morality representing the uncompromising, patriarchal facade of the Republic's Kullaba order.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Neoplatonism" xml:lang="en">
+            <form type="lemma"><orth>Neoplatonism</orth></form>
+            <sense n="1"><def>A resurgent philosophical tradition merged with Occitan poetry by Frederick II to engineer a competing, secular E-Anna bureaucracy independent of the Church.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="Optimates" xml:lang="la">
+            <form type="lemma"><orth>optimates</orth></form>
+            <sense n="1"><def>The aristocratic, pro-Senate faction ("the best men") in the late Roman Republic that fiercely defended the old Kullaba order against populist warlords.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
           </entry>
 
           <entry xml:id="Orator" xml:lang="la">
@@ -241,6 +409,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Pharisaic_Judaism" xml:lang="en">
+            <form type="lemma"><orth>Pharisaic Judaism</orth></form>
+            <sense n="1"><def>The tradition of Talmudic Judaism which, like Islamic jurisprudence, manages societal friction through external behavioral boundaries and physical segregation rather than internal metaphysical deconstruction.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Pharmakos" xml:lang="grc">
             <form type="lemma"><orth>pharmakos</orth></form>
             <sense n="1"><def>A scapegoat or expelled victim utilized for cathartic psychological release to resolve an internal metaphysical crisis, a concept explicitly rejected by the author as the basis of the ver sacrum.</def></sense>
@@ -253,10 +427,22 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Populares" xml:lang="la">
+            <form type="lemma"><orth>populares</orth></form>
+            <sense n="1"><def>The Roman political faction that bypassed Senatorial authority to appeal directly to the plebeian masses, paving the way for charismatic BDMB warlords.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
           <entry xml:id="Porneia" xml:lang="grc">
             <form type="lemma"><orth>porneia</orth></form>
             <sense n="1"><def>Illicit sexual behavior or sacred prostitution, representing the covert, demonic, and intoxicating ideology of Ishtarianism exposed in prophetic texts.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Preambulus_Antichristi" xml:lang="la">
+            <form type="lemma"><orth>preambulus Antichristi</orth></form>
+            <sense n="1"><def>"The forerunner of the Antichrist"; the apocalyptic designation weaponized by Pope Gregory IX against Frederick II's rival E-Anna sovereignty engine.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="Priest-King" xml:lang="en">
@@ -289,10 +475,52 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
           </entry>
 
+          <entry xml:id="Purohita" xml:lang="sa">
+            <form type="lemma"><orth>purohita</orth></form>
+            <sense n="1"><def>The orthodox Brahmin preceptor to whom the Hindu king must ideologically submit, paying the thermodynamic cost of the exoteric synthesis.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Raggamu" xml:lang="akk">
             <form type="lemma"><orth>raggamu</orth></form>
             <sense n="1"><def>Ecstatic female prophets of the goddess Ishtar of Arbela who provided fierce martial intimacy and legitimacy in the Neo-Assyrian Empire.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Religionsgeschichtliche_Schule" xml:lang="de">
+            <form type="lemma"><orth>Religionsgeschichtliche Schule</orth></form>
+            <sense n="1"><def>The German History of Religions school which successfully mapped the apocalyptic beasts and Whore imagery of Revelation to archaic Mesopotamian chaos-combat myths.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Sacer" xml:lang="la">
+            <form type="lemma"><orth>sacer</orth></form>
+            <sense n="1"><def>The Latin concept meaning "set apart from the profane" or sacred, functioning structurally identically to the archaic etymological root of the harem.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Sargonitis" xml:lang="en">
+            <form type="lemma"><orth>Sargonitis</orth></form>
+            <sense n="1"><def>The virulent, irrepressible urge of the BDMB warlord to explicitly and publicly ground his sovereignty in raw martial-erotic conquest, defiantly bypassing the Kullaba.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Secular_Entertainment" xml:lang="en">
+            <form type="lemma"><orth>secular entertainment</orth></form>
+            <sense n="1"><def>A massive juridical loophole and framing device invented by the medieval aristocracy to cordon off their covert E-Anna worship from Catholic prosecution.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Senex" xml:lang="la">
+            <form type="lemma"><orth>senex</orth></form>
+            <sense n="1"><def>The elder council, representing law, deliberation, and linguistic trust (the Kullaba), structurally pitted against the violent juventas warband.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Shahanshah" xml:lang="peo">
+            <form type="lemma"><orth>Šāhānšāh</orth></form>
+            <sense n="1"><def>The title "King of Kings" used by Sassanid monarchs, representing the BDMB martial-erotic energy sustained by the E-Anna mechanism.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
           </entry>
 
           <entry xml:id="Shakti" xml:lang="sa">
@@ -319,10 +547,28 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Stealth_Religion" xml:lang="en">
+            <form type="lemma"><orth>stealth religion</orth></form>
+            <sense n="1"><def>A psychological, semi-conscious trick allowing individuals to claim orthodox Kullaba identity while covertly indulging in transgressive E-Anna mimetic theology.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Sufism" xml:lang="en">
+            <form type="lemma"><orth>Sufism</orth></form>
+            <sense n="1"><def>Islamic mysticism that historically functions as the spiritualized, sublimated E-Anna outlet for ecstatic mimetic connection marginalized by orthodox legalism.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Tamkarum" xml:lang="akk">
             <form type="lemma"><orth>tamkārum</orth></form>
             <sense n="1"><def>The archetypal Mesopotamian merchant and creditor, representing a rising economic class reliant on predictable Kullaba jurisprudence.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 03 - Hamurabi.xml">Kullaba / E-Anna 03 — Hammurabi of Babylon</ref></xr>
+          </entry>
+
+          <entry xml:id="Taqwa" xml:lang="ar">
+            <form type="lemma"><orth>taqwa</orth></form>
+            <sense n="1"><def>The Islamic concept of inner piety and god-consciousness, representing the internal spiritual ideal juxtaposed against the state's external, juridical containment.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
           </entry>
 
           <entry xml:id="The_Black" xml:lang="en">
@@ -337,6 +583,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
           
+          <entry xml:id="Trobairitz" xml:lang="pro">
+            <form type="lemma"><orth>trobairitz</orth></form>
+            <sense n="1"><def>Female troubadours, such as Garsenda of Forcalquier, who leveraged the stealth religion of the E-Anna to generate immense political capital and dynastic success.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
           <entry xml:id="Troubadour" xml:lang="en">
             <form type="lemma"><orth>troubadour</orth></form>
             <sense n="1"><def>A medieval lyric poet who engaged in open defiance of the Church through overt carnal displays or moderated E-Anna desires through courtly ideals.</def></sense>
@@ -391,6 +643,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
           </entry>
 
+          <entry xml:id="Weaponization_of_Shame" xml:lang="en">
+            <form type="lemma"><orth>Weaponization of Shame</orth></form>
+            <sense n="1"><def>A feminist critical concept asserting that prophetic texts use female prostitution imagery to degrade female sexuality, contested here as a misdiagnosis of anti-imperial polemic.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="Zoroastrianism" xml:lang="en">
             <form type="lemma"><orth>Zoroastrianism</orth></form>
             <sense n="1"><def>History's first recorded monotheizing religion, emerging from Zarathustra's radical rejection of the martial E-Anna gods.</def></sense>
@@ -419,6 +677,18 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
 
+          <entry xml:id="Behistun_Inscription" xml:lang="en">
+            <form type="lemma"><orth>Behistun Inscription</orth></form>
+            <sense n="1"><def>A monumental rock relief where Darius the Great employed the theological concept of the Lie to delegitimize his rival Smerdis.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Capua_Gate" xml:lang="en">
+            <form type="lemma"><orth>Capua Gate</orth></form>
+            <sense n="1"><def>A monumental structure erected by Frederick II deliberately reviving ancient imperial Roman architectural iconography to project unmediated, terrestrial supremacy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
           <entry xml:id="E-Anna" xml:lang="en">
             <form type="lemma"><orth>E-Anna</orth></form>
             <sense n="1"><def>The sacred precinct in Uruk serving as the cultic center for the martial-erotic goddess Inanna, acting as the dynamic engine of sovereignty.</def></sense>
@@ -431,6 +701,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
 
+          <entry xml:id="Hagia_Sophia" xml:lang="en">
+            <form type="lemma"><orth>Hagia Sophia</orth></form>
+            <sense n="1"><def>The monumental church constructed by Justinian projecting an awe-inspiring, Apollonian aura of absolute theological and architectural order.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
           <entry xml:id="Kullaba" xml:lang="en">
             <form type="lemma"><orth>Kullaba</orth></form>
             <sense n="1"><def>The sacred precinct in Late Chalcolithic Uruk dedicated to Anu, archetype of righteous, protective male deities and structural paternal authority.</def></sense>
@@ -441,6 +717,12 @@
             <form type="lemma"><orth>Mouseion</orth></form>
             <sense n="1"><def>The research institution and library in Ptolemaic Alexandria associated with the engineered hybrid god Serapis and ruthless Greek bureaucracy.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Naqsh-e_Rustam" xml:lang="en">
+            <form type="lemma"><orth>Naqsh-e Rustam</orth></form>
+            <sense n="1"><def>A site of monumental Sassanid rock reliefs depicting the king receiving the royal glory from both Ahura Mazda and Anahita.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
           </entry>
 
           <entry xml:id="Narmer_Palette" xml:lang="en">
@@ -467,10 +749,28 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
           </entry>
 
+          <entry xml:id="Taq-e_Bostan" xml:lang="en">
+            <form type="lemma"><orth>Taq-e Bostan</orth></form>
+            <sense n="1"><def>Another key site of Sassanid rock reliefs illustrating the bifurcated receipt of the divine mandate from paternal and martial-erotic deities.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
           <entry xml:id="Temple_of_Apollo_Palatinus" xml:lang="en">
             <form type="lemma"><orth>Temple of Apollo Palatinus</orth></form>
             <sense n="1"><def>A temple in Rome symbolizing Augustus's restoration of republican order and Apollonian righteousness.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Theater_of_Pompey" xml:lang="en">
+            <form type="lemma"><orth>Theater of Pompey</orth></form>
+            <sense n="1"><def>The colossal structure in Rome built by Pompey that prominently masked a shrine to the martial-erotic goddess Venus Victrix.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="University_of_Naples" xml:lang="en">
+            <form type="lemma"><orth>University of Naples</orth></form>
+            <sense n="1"><def>History's first state university created entirely independent of the Church, established by Frederick II to build a secular factory for his E-Anna administrators.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="Uruk_Lion_Hunt_Stele" xml:lang="en">
@@ -499,6 +799,12 @@
             <form type="lemma"><orth>Agni</orth></form>
             <sense n="1"><def>The Vedic god of the sacrificial fire elevated by the First Function priesthood to serve as their primary cultic and logistical anchor.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
+          </entry>
+
+          <entry xml:id="Ahriman" xml:lang="en">
+            <form type="lemma"><orth>Ahriman</orth></form>
+            <sense n="1"><def>The Zoroastrian entity of cosmic evil and the Lie (druj), opposed by both the Magi's ritual purity and the Shah's martial violence.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
           </entry>
 
           <entry xml:id="Ahura_Mazda" xml:lang="en">
@@ -555,6 +861,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Bhima" xml:lang="en">
+            <form type="lemma"><orth>Bhima</orth></form>
+            <sense n="1"><def>A terrifying warrior of the Mahabharata whose transgressive behavior constantly leaks the suppressed E-Anna mimetic energy despite the epic's Kullaba containment.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Bull_of_Heaven" xml:lang="en">
             <form type="lemma"><orth>Bull of Heaven</orth></form>
             <sense n="1"><def>A mythical beast in Sumerian lore that the martial goddess Inanna intimidated Anu into yielding to her.</def></sense>
@@ -567,6 +879,18 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
 
+          <entry xml:id="Chamundeshwari" xml:lang="en">
+            <form type="lemma"><orth>Chamundeshwari</orth></form>
+            <sense n="1"><def>The local manifestation of the fierce goddess Durga in Mysore whose martial blessing is invoked during the royal Navaratri festival.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Dea_Roma" xml:lang="la">
+            <form type="lemma"><orth>Dea Roma</orth></form>
+            <sense n="1"><def>The female personification of the Roman state, functioning alongside Venus Victrix as a target of the structural critique in the Book of Revelation.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="Devi" xml:lang="en">
             <form type="lemma"><orth>Devi</orth></form>
             <sense n="1"><def>The supreme goddess in orthodox Indian kingship, publicly worshipped by the king to grant territorial sovereignty.</def></sense>
@@ -575,7 +899,7 @@
 
           <entry xml:id="Dionysus" xml:lang="en">
             <form type="lemma"><orth>Dionysus</orth></form>
-            <sense n="1"><def>The Greek god of chaos, ecstasy, and primal instinct, often contrasted with Apollo in philosophical and sovereignty models.</def></sense>
+            <sense n="1"><def>The Greek god of chaos, ecstasy, primal instinct, and unchecked E-Anna energy.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
@@ -627,6 +951,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 07 - Gilgamesh.xml">Kullaba / E-Anna 07 — The Epic of Gilgamesh</ref></xr>
           </entry>
 
+          <entry xml:id="Indar" xml:lang="en">
+            <form type="lemma"><orth>Indar</orth></form>
+            <sense n="1"><def>The Zoroastrian arch-demon who was explicitly demoted from his previous status as Indra, the paramount warrior god of the Vedic pantheon.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
           <entry xml:id="Inanna" xml:lang="en">
             <form type="lemma"><orth>Inanna</orth></form>
             <sense n="1"><def>The Sumerian martial-erotic goddess of the E-Anna precinct and predecessor to the Akkadian Ishtar, embodying chaotic mimetic passion.</def></sense>
@@ -669,6 +999,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Jupiter_Optimus_Maximus" xml:lang="en">
+            <form type="lemma"><orth>Jupiter Optimus Maximus</orth></form>
+            <sense n="1"><def>The supreme paternal god of the Roman state around whom the Republic established its austere Kullaba civic duty.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
           <entry xml:id="Ki" xml:lang="en">
             <form type="lemma"><orth>Ki</orth></form>
             <sense n="1"><def>The Sumerian earth goddess who mated with An in early cosmogony.</def></sense>
@@ -709,6 +1045,12 @@
             <form type="lemma"><orth>Paraclete</orth></form>
             <sense n="1"><def>The Holy Spirit in Christian theology that exposes the guilt of the mob and the absolute innocence of the victim in the scapegoat mechanism.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Parashurama" xml:lang="en">
+            <form type="lemma"><orth>Parashurama</orth></form>
+            <sense n="1"><def>The warrior-Brahmin avatar of Vishnu whose mythology preserves the orthodox temptation to establish a pure Kullaba state by systematically annihilating the martial Kshatriyas.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Parjanya" xml:lang="en">
@@ -783,6 +1125,18 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Venus_Victrix" xml:lang="en">
+            <form type="lemma"><orth>Venus Victrix</orth></form>
+            <sense n="1"><def>Venus the Victorious, the specific aspect of the goddess patronized by Pompey to generate martial-erotic awe among his troops.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Virgin_Mary" xml:lang="en">
+            <form type="lemma"><orth>Virgin Mary</orth></form>
+            <sense n="1"><def>The chaste patroness of Chivalry whose cult was massively expanded by the Church in a desperate attempt to co-opt and sanitize the thermodynamic threat of Courtly Love.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
           <entry xml:id="Vishnu" xml:lang="en">
             <form type="lemma"><orth>Vishnu</orth></form>
             <sense n="1"><def>The stabilizing, world-preserving avatar representing the ultimate Hindu synthesis of the Kullaba's First Function.</def></sense>
@@ -811,6 +1165,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Albigensian_Crusade" xml:lang="en">
+            <form type="lemma"><orth>Albigensian Crusade</orth></form>
+            <sense n="1"><def>The brutal military campaign that crushed overt religious heterodoxy in the South of France, driving the Cathar spirit into the stealth religion of the troubadours.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
           <entry xml:id="Battle_of_Actium" xml:lang="en">
             <form type="lemma"><orth>Battle of Actium</orth></form>
             <sense n="1"><def>The decisive final civil war clash representing the tension between Octavian's Kullaba system and Antony's E-Anna system.</def></sense>
@@ -821,6 +1181,12 @@
             <form type="lemma"><orth>Battle of the Ten Kings</orth></form>
             <sense n="1"><def>An event documented in the Rigveda vividly attesting to the terrifying centrality of the E-Anna warband in early Indo-Aryan political structures.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
+          </entry>
+
+          <entry xml:id="Condemnations_of_1277" xml:lang="en">
+            <form type="lemma"><orth>Condemnations of 1277</orth></form>
+            <sense n="1"><def>Ecclesiastical condemnations issued in Paris illustrating the Church's attempt to police ideological boundaries and psychological mimesis, despite lacking legal architecture.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
           </entry>
 
           <entry xml:id="Enlightenment" xml:lang="en">
@@ -853,6 +1219,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Nika_Riots" xml:lang="en">
+            <form type="lemma"><orth>Nika Riots</orth></form>
+            <sense n="1"><def>A violent revolt by the circus factions against Justinian's bureaucratic legalism, quelled only by Theodora channeling the unyielding resolve of the BDMB archetype.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
           <entry xml:id="Nullification_Trial" xml:lang="en">
             <form type="lemma"><orth>Nullification Trial</orth></form>
             <sense n="1"><def>The retroactive legal trial that safely sanitized and integrated Joan of Arc's dangerous charismatic energy into the victorious French state.</def></sense>
@@ -863,6 +1235,30 @@
             <form type="lemma"><orth>Old Assyrian Period</orth></form>
             <sense n="1"><def>The early second millennium BCE era characterized by an austere, non-violent mercantile Kullaba equilibrium in Assur.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Peace_of_God" xml:lang="en">
+            <form type="lemma"><orth>Peace of God</orth></form>
+            <sense n="1"><def>A High Middle Ages movement where bishops marshaled massive crowds of commoners to force warlords to swear oaths of non-violence, acting as a Kullaba containment strategy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="Punic_Wars" xml:lang="en">
+            <form type="lemma"><orth>Punic Wars</orth></form>
+            <sense n="1"><def>A series of conflicts that left the Roman Republic's structural equilibrium rigidly stagnant, paving the way for the Populares.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Sassanid-Roman_wars" xml:lang="en">
+            <form type="lemma"><orth>Sassanid-Roman wars</orth></form>
+            <sense n="1"><def>The protracted geopolitical conflicts that necessitated the overt operation of the Sassanid E-Anna martial engine.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Truce_of_God" xml:lang="en">
+            <form type="lemma"><orth>Truce of God</orth></form>
+            <sense n="1"><def>A movement parallel to the Peace of God, utilizing the demographic mass of the peasantry to collectively demand thermodynamic regulation of rogue knights.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
           </entry>
 
           <entry xml:id="Ur_III" xml:lang="en">
@@ -891,6 +1287,12 @@
             <form type="lemma"><orth>Babylonians</orth></form>
             <sense n="1"><def>The ancient people whose classical synthesis institutionalized the stable Anu/Ishtar dual model of sovereignty.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Carolingians" xml:lang="en">
+            <form type="lemma"><orth>Carolingians</orth></form>
+            <sense n="1"><def>The Frankish dynasty that achieved the maturation of the Medieval Compromise under Charlemagne before fracturing into decentralized feudal warlordism.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
           </entry>
 
           <entry xml:id="Franks" xml:lang="en">
@@ -923,16 +1325,46 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
           </entry>
 
+          <entry xml:id="Irish" xml:lang="en">
+            <form type="lemma"><orth>Irish</orth></form>
+            <sense n="1"><def>An un-Romanized insular people whose monastic networks played a profound role in transmitting archaic, pre-Christian Celtic and Indo-European tripartite social structures to Frankish theologians.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="Kapalikas" xml:lang="en">
+            <form type="lemma"><orth>Kapalikas</orth></form>
+            <sense n="1"><def>Antinomian, non-Brahmin Tantric ascetics who engaged in left-hand practices to generate siddhi, often patronized by kings.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Levantines" xml:lang="en">
             <form type="lemma"><orth>Levantines</orth></form>
             <sense n="1"><def>Near Eastern seers, prophets, and craftsmen who catalyzed the structural evolution of archaic Greece during the Orientalizing Period.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
 
+          <entry xml:id="Madhvas" xml:lang="en">
+            <form type="lemma"><orth>Madhvas</orth></form>
+            <sense n="1"><def>An orthodox Vaishnavite Brahmin caste in Mysore that functioned as Kullaba administrators, officially managing the state's exoteric red synthesis.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Medes" xml:lang="en">
             <form type="lemma"><orth>Medes</orth></form>
             <sense n="1"><def>An ancient Iranian people whose martial coalition with Babylonians destroyed the Neo-Assyrian Empire.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Monophysites" xml:lang="en">
+            <form type="lemma"><orth>Monophysites</orth></form>
+            <sense n="1"><def>A heterodox Christian faction patronized by Theodora, aligning with the E-Anna's function of bypassing official Kullaba orthodoxy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Nath_Yogis" xml:lang="en">
+            <form type="lemma"><orth>Nath yogis</orth></form>
+            <sense n="1"><def>A tradition of esoteric yogis who utilized transgressive practices to cultivate magical capital, frequently associated with royal courts.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Patricians" xml:lang="en">
@@ -959,10 +1391,40 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Shakta" xml:lang="en">
+            <form type="lemma"><orth>Shakta</orth></form>
+            <sense n="1"><def>Followers of the goddess-centric traditions wherein the Devi is the absolute, supreme reality, though structurally mediated by the state's Kullaba.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Shri-Vaishnavas" xml:lang="en">
+            <form type="lemma"><orth>Shri-Vaishnavas</orth></form>
+            <sense n="1"><def>An orthodox Vaishnavite Brahmin caste sharing Kullaba administrative duties with the Madhvas in the princely state of Mysore.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Siddhas" xml:lang="en">
+            <form type="lemma"><orth>Siddhas</orth></form>
+            <sense n="1"><def>Esoteric ascetics focused on bodily immortality and alchemy who were drawn into the orbit of the court to provide the monarch with siddhi.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Smarta" xml:lang="en">
+            <form type="lemma"><orth>Smarta</orth></form>
+            <sense n="1"><def>An orthodox Brahminical tradition providing the literate, administrative apparatus necessary to scale a localized warlord's power into universal sovereignty.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Sumerians" xml:lang="en">
             <form type="lemma"><orth>Sumerians</orth></form>
             <sense n="1"><def>The earliest known civilization in southern Mesopotamia that originated the dual sacred precincts of Kullaba and E-Anna in Uruk.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Vikings" xml:lang="en">
+            <form type="lemma"><orth>Vikings</orth></form>
+            <sense n="1"><def>A highly decentralized, mobile menace whose devastating raids exposed the thermodynamic bankruptcy of the centralized Carolingian state.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
           </entry>
 
           <entry xml:id="Zoroastrians" xml:lang="en">
@@ -975,6 +1437,12 @@
         <div type="category" n="names_place">
           <head>Names: Places</head>
           
+          <entry xml:id="Achaemenid_Empire" xml:lang="en">
+            <form type="lemma"><orth>Achaemenid Empire</orth></form>
+            <sense n="1"><def>The Persian empire conquered by Alexander the Great, which successfully utilized a synthesized dual sovereignty model that the Hellenistic kings emulated.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 09 - Ptolemaic Egypt.xml">Kullaba / E-Anna 09 — Ptolemaic Egypt</ref></xr>
+          </entry>
+
           <entry xml:id="Agade" xml:lang="en">
             <form type="lemma"><orth>Agade</orth></form>
             <sense n="1"><def>The metropolitan core and capital of the Akkadian Empire, fueled by violent extraction from the periphery.</def></sense>
@@ -985,6 +1453,12 @@
             <form type="lemma"><orth>Akkad</orth></form>
             <sense n="1"><def>The early territorial empire forged by Sargon, representing the first unambiguously attested manifestation of a purely E-Anna state.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="Alexandria" xml:lang="en">
+            <form type="lemma"><orth>Alexandria</orth></form>
+            <sense n="1"><def>The capital of Ptolemaic Egypt and the centralized hub of its vast, Hellenistic tax bureaucracy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 09 - Ptolemaic Egypt.xml">Kullaba / E-Anna 09 — Ptolemaic Egypt</ref></xr>
           </entry>
 
           <entry xml:id="Amanus_Mountains" xml:lang="en">
@@ -1017,6 +1491,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Auxerre" xml:lang="en">
+            <form type="lemma"><orth>Auxerre</orth></form>
+            <sense n="1"><def>A location in Francia whose Abbey of Saint-Germain served as the intellectual milieu for Haimo and Heiric to conceptually re-invent the archaic Indo-European trifunctional structure.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
           <entry xml:id="Babylon" xml:lang="en">
             <form type="lemma"><orth>Babylon</orth></form>
             <sense n="1"><def>An ancient Mesopotamian city where Hammurabi first successfully synthesized the Kullaba and E-Anna systems into stable, institutionalized law.</def></sense>
@@ -1029,6 +1509,24 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
           </entry>
 
+          <entry xml:id="Baghdad" xml:lang="en">
+            <form type="lemma"><orth>Baghdad</orth></form>
+            <sense n="1"><def>The capital of the Abbasid Caliphate and the ultimate historical manifestation of the transfer of Sassanid kingship into the Islamic world.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Boston" xml:lang="en">
+            <form type="lemma"><orth>Boston</orth></form>
+            <sense n="1"><def>A 17th-century Puritan commonwealth in New England representing a radical Protestant attempt to build an E-Anna-free utopia.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Byzantine_Empire" xml:lang="en">
+            <form type="lemma"><orth>Byzantine Empire</orth></form>
+            <sense n="1"><def>The Eastern Roman Empire, operating structurally in the black, which utilized the Apollonian theology of Christ and the sanitized Theotokos while keeping E-Anna elements covert.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
           <entry xml:id="Byzantium" xml:lang="en">
             <form type="lemma"><orth>Byzantium</orth></form>
             <sense n="1"><def>The Eastern Roman Empire which formalized Orthodox Christian theology alongside the covert charismatic influence of imperial women.</def></sense>
@@ -1039,6 +1537,12 @@
             <form type="lemma"><orth>Calah</orth></form>
             <sense n="1"><def>An ancient Assyrian city mentioned in prophetic oracles as being under the protection of the martial goddess Ishtar.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Carthage" xml:lang="en">
+            <form type="lemma"><orth>Carthage</orth></form>
+            <sense n="1"><def>The North African city conquered by Belisarius during Justinian's E-Anna-fueled military reconquest of the Mediterranean.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
           </entry>
 
           <entry xml:id="Central_Asia" xml:lang="en">
@@ -1057,6 +1561,18 @@
             <form type="lemma"><orth>City of Assur</orth></form>
             <sense n="1"><def>The center of the Old Assyrian merchant republic and namesake of the national god.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Constantinople" xml:lang="en">
+            <form type="lemma"><orth>Constantinople</orth></form>
+            <sense n="1"><def>The capital of the Byzantine Empire, operating primarily as a massive bureaucratic Kullaba fortress where the E-Anna was relegated to the covert sphere.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Damascus" xml:lang="en">
+            <form type="lemma"><orth>Damascus</orth></form>
+            <sense n="1"><def>The capital of the Umayyad Dynasty where the Caliphate instinctively adopted the Sassanian BDMB structures to manage the empire.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Delphi" xml:lang="en">
@@ -1143,6 +1659,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
           </entry>
 
+          <entry xml:id="Italy" xml:lang="en">
+            <form type="lemma"><orth>Italy</orth></form>
+            <sense n="1"><def>The central Mediterranean region violently reconquered by Belisarius, driven by the unsustainable E-Anna thermodynamics of Justinian's court.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
           <entry xml:id="Judea" xml:lang="en">
             <form type="lemma"><orth>Judea</orth></form>
             <sense n="1"><def>The first-century Roman province gripped by violent messianic cravings and alpha-insurgent revolts that ultimately doomed the nation.</def></sense>
@@ -1159,6 +1681,12 @@
             <form type="lemma"><orth>Kish</orth></form>
             <sense n="1"><def>An ancient Sumerian city-state from which Sargon originated as a cupbearer to Ur-Zababa.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="Konkan_Coast" xml:lang="en">
+            <form type="lemma"><orth>Konkan coast</orth></form>
+            <sense n="1"><def>The geographic region mythologically created by Parashurama, encoding the historical memory of an isolated, Kshatriya-free Brahminical utopia.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Kuru-Panchala" xml:lang="en">
@@ -1191,6 +1719,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
           </entry>
 
+          <entry xml:id="Medina" xml:lang="en">
+            <form type="lemma"><orth>Medina</orth></form>
+            <sense n="1"><def>The original power center of the early Islamic community where the Rashidun operated before the shift to massive, territorial empire.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Mediterranean" xml:lang="en">
             <form type="lemma"><orth>Mediterranean</orth></form>
             <sense n="1"><def>The geographical basin where the Indo-European dual sovereignty model mutated as warlords settled into oligarchic councils.</def></sense>
@@ -1213,6 +1747,12 @@
             <form type="lemma"><orth>Mitanni</orth></form>
             <sense n="1"><def>An empire in the Late Bronze Age whose chariot-riding aristocracy was forged by detached westward-moving Indo-Aryan warbands.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
+          </entry>
+
+          <entry xml:id="Mysore" xml:lang="en">
+            <form type="lemma"><orth>Mysore</orth></form>
+            <sense n="1"><def>A princely state in India that durably maintained the exoteric red synthesis into the 20th century through the Wodeyar monarchs and Brahmin administrators.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Neo-Assyrian_Empire" xml:lang="en">
@@ -1239,10 +1779,22 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
           </entry>
 
+          <entry xml:id="North_Africa" xml:lang="en">
+            <form type="lemma"><orth>North Africa</orth></form>
+            <sense n="1"><def>A western Mediterranean region reconquered by Belisarius as part of Justinian's thermodynamically unsustainable E-Anna-driven expansion.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
           <entry xml:id="Palermo" xml:lang="en">
             <form type="lemma"><orth>Palermo</orth></form>
             <sense n="1"><def>The capital of Frederick II's court in Sicily, noted for its open harem, exotic menageries, and pure charismatic excess.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Parthian_Empire" xml:lang="en">
+            <form type="lemma"><orth>Parthian Empire</orth></form>
+            <sense n="1"><def>The major Iranian political and cultural power that succeeded the Seleucids and preceded the Sassanids, utilizing the dual sovereignty synthesis.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
           </entry>
 
           <entry xml:id="Ptolemaic_Egypt" xml:lang="en">
@@ -1269,6 +1821,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Srirangam" xml:lang="en">
+            <form type="lemma"><orth>Srirangam</orth></form>
+            <sense n="1"><def>A massive Vaishnava temple complex showcasing the orthodox Brahminical cosmology that integrates and subsumes the localized goddess.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Syria" xml:lang="en">
             <form type="lemma"><orth>Syria</orth></form>
             <sense n="1"><def>A region where Uruk established colonial outposts containing administrative tech but lacking overt Ishtarian iconography.</def></sense>
@@ -1279,6 +1837,18 @@
             <form type="lemma"><orth>Taurus Mountains</orth></form>
             <sense n="1"><def>A peripheral mountain range subjugated by Agade for resource extraction.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="Tirupati" xml:lang="en">
+            <form type="lemma"><orth>Tirupati</orth></form>
+            <sense n="1"><def>Another major Vaishnava temple center in the South demonstrating the orthodox containment of raw E-Anna energy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Udupi" xml:lang="en">
+            <form type="lemma"><orth>Udupi</orth></form>
+            <sense n="1"><def>A major South Indian temple city illustrating the structural dominance of the Vaishnava Kullaba over the fierce, marginal goddess.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Uruk" xml:lang="en">
@@ -1297,10 +1867,28 @@
         <div type="category" n="names_prophet">
           <head>Names: Prophets</head>
           
+          <entry xml:id="ABULAFIA-David" xml:lang="en">
+            <form type="lemma"><orth>ABULAFIA-David</orth></form>
+            <sense n="1"><def>A historian documenting Frederick II's strategic use of Saracen mercenaries and his intellectual patronage independent of Papal mediation.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
           <entry xml:id="ABUSCH-Tzvi" xml:lang="en">
             <form type="lemma"><orth>ABUSCH-Tzvi</orth></form>
             <sense n="1"><def>A scholar of Mesopotamian literature and religion who interprets the Gilgamesh epic's transition from magic to existential wisdom.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 07 - Gilgamesh.xml">Kullaba / E-Anna 07 — The Epic of Gilgamesh</ref></xr>
+          </entry>
+
+          <entry xml:id="ACTON-Harold" xml:lang="en">
+            <form type="lemma"><orth>ACTON-Harold</orth></form>
+            <sense n="1"><def>A historian documenting the controversial esoteric activities of Raimondo di Sangro.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="ANATOLI-Jacob" xml:lang="en">
+            <form type="lemma"><orth>ANATOLI-Jacob</orth></form>
+            <sense n="1"><def>A prominent Jewish scholar at Frederick II's court who translated scientific texts from Arabic and Hebrew into Latin.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="ARISTOTLE-Aristotle" xml:lang="en">
@@ -1309,10 +1897,46 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
 
+          <entry xml:id="BAKER-Matt" xml:lang="en">
+            <form type="lemma"><orth>BAKER-Matt</orth></form>
+            <sense n="1"><def>The host of UsefulCharts who mapped the massive "Matrilineal Dynasty" originating from Garsenda of Forcalquier.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="BEARD-Mary" xml:lang="en">
+            <form type="lemma"><orth>BEARD-Mary</orth></form>
+            <sense n="1"><def>A modern scholar of Roman religion who analyzed the physical integration of the Venus Victrix shrine into the Theater of Pompey.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
           <entry xml:id="BERNAL-Martin" xml:lang="en">
             <form type="lemma"><orth>BERNAL-Martin</orth></form>
             <sense n="1"><def>A modern historian whose work unmasked the 19th-century "Aryan Model" and its erasure of Near Eastern influences on Greece.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
+          </entry>
+
+          <entry xml:id="Bernard_of_Clairvaux" xml:lang="en">
+            <form type="lemma"><orth>Bernard of Clairvaux</orth></form>
+            <sense n="1"><def>A prominent monastic figure whose Marian theology intertwined with the secular veneration of the midons.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="BEROSSUS" xml:lang="en">
+            <form type="lemma"><orth>BEROSSUS</orth></form>
+            <sense n="1"><def>A Hellenistic-era Babylonian priest and astronomer whose history recorded Artaxerxes II's un-Zoroastrian erection of Anahita statues.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="BIARDEAU-Madeleine" xml:lang="en">
+            <form type="lemma"><orth>BIARDEAU-Madeleine</orth></form>
+            <sense n="1"><def>An Indologist whose comprehensive analysis of the Mahabharata highlights the king's orthodox subjugation to the Brahmin as a solemn sacrificer.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="BISSON-Thomas_N" xml:lang="en">
+            <form type="lemma"><orth>BISSON-Thomas_N</orth></form>
+            <sense n="1"><def>A medievalist who analyzed the "Feudal Revolution" and how high nobility and bishops orchestrated Peace councils as elite damage control.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
           </entry>
 
           <entry xml:id="BOYCE-Mary" xml:lang="en">
@@ -1327,10 +1951,40 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
 
+          <entry xml:id="Cagliostro" xml:lang="en">
+            <form type="lemma"><orth>Cagliostro</orth></form>
+            <sense n="1"><def>An occultist and founder of Egyptian Freemasonry who claimed immense esoteric power and challenged orthodox ecclesiastical authority.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="CALCIDIUS-Calcidius" xml:lang="en">
+            <form type="lemma"><orth>CALCIDIUS-Calcidius</orth></form>
+            <sense n="1"><def>A late antique philosopher whose Latin translation of Plato's Timaeus provided sparse textual echoes of trifunctionality to Frankish monks.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
           <entry xml:id="CALVIN-John" xml:lang="en">
             <form type="lemma"><orth>CALVIN-John</orth></form>
             <sense n="1"><def>A major Protestant reformer whose attempt to construct a pure Kullaba in Geneva resulted in the bureaucratization of mimetic violence.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="CAMERON-Averil" xml:lang="en">
+            <form type="lemma"><orth>CAMERON-Averil</orth></form>
+            <sense n="1"><def>A modern Byzantinist who debated the methodological reliance on Procopius's classical tropes regarding Theodora's theatrical power.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="CANEPA-Matthew_P." xml:lang="en">
+            <form type="lemma"><orth>CANEPA-Matthew_P.</orth></form>
+            <sense n="1"><def>An art historian who analyzed the visual representation of the khvarenah in Sassanid investiture reliefs.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Cervantes" xml:lang="en">
+            <form type="lemma"><orth>Cervantes</orth></form>
+            <sense n="1"><def>A great Western novelist characterized as a prophet of the modern Kullaba who unmasked the destructive mimetic rivalry hiding behind romantic passion.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
           </entry>
 
           <entry xml:id="CHARPIN-Dominique" xml:lang="en">
@@ -1339,10 +1993,76 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 03 - Hamurabi.xml">Kullaba / E-Anna 03 — Hammurabi of Babylon</ref></xr>
           </entry>
 
+          <entry xml:id="CLEMENT_OF_ALEXANDRIA" xml:lang="en">
+            <form type="lemma"><orth>CLEMENT_OF_ALEXANDRIA</orth></form>
+            <sense n="1"><def>A Christian theologian and polymath who preserved Berossus's account of the Anahita statues.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="COBURN-Thomas" xml:lang="en">
+            <form type="lemma"><orth>COBURN-Thomas</orth></form>
+            <sense n="1"><def>A scholar of Shakta literature analyzing texts like the Devimahatmya, where the goddess is depicted as the ultimate, unmediated supreme reality.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="COLUMBANUS-Saint" xml:lang="en">
             <form type="lemma"><orth>COLUMBANUS-Saint</orth></form>
             <sense n="1"><def>An Irish missionary who sternly denounced the overt Ishtarian impulses operating beneath the Christian veneer of the Merovingian royal court.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="COOPER-Jerrold" xml:lang="en">
+            <form type="lemma"><orth>COOPER-Jerrold</orth></form>
+            <sense n="1"><def>An Assyriologist who challenged the structural connection between the Whore of Babylon and sacred prostitution, focusing on the anthropological record rather than prophetic metaphor.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="CRONE-Patricia" xml:lang="en">
+            <form type="lemma"><orth>CRONE-Patricia</orth></form>
+            <sense n="1"><def>A historian of early Islam who debated the theological subordination of the Caliph to God's law.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Crowley_Aleister" xml:lang="en">
+            <form type="lemma"><orth>Crowley Aleister</orth></form>
+            <sense n="1"><def>The founder of Thelema who utilized explicit sex magic and esoteric 'gnosis' to create a modern, cultic E-Anna.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="DARYAEE-Touraj" xml:lang="en">
+            <form type="lemma"><orth>DARYAEE-Touraj</orth></form>
+            <sense n="1"><def>A modern historian who extensively analyzed the institutional synthesis of Zoroastrian orthodoxy with Sassanid imperial administration.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="DE_JONG-Albert" xml:lang="en">
+            <form type="lemma"><orth>DE_JONG-Albert</orth></form>
+            <sense n="1"><def>A modern scholar of Zoroastrianism who contributed to the analysis of the religion's dualism versus its functional role in the Sassanid state.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="DELIA-Anthony_F" xml:lang="en">
+            <form type="lemma"><orth>DELIA-Anthony_F</orth></form>
+            <sense n="1"><def>A historian documenting the pagan virtue and heretical cults associated with Sigismondo Malatesta.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="DONNER-Fred_M." xml:lang="en">
+            <form type="lemma"><orth>DONNER-Fred_M.</orth></form>
+            <sense n="1"><def>A historian providing foundational analysis of the early Islamic conquests and their transition into a sedentary empire.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="DUBY-Georges" xml:lang="en">
+            <form type="lemma"><orth>DUBY-Georges</orth></form>
+            <sense n="1"><def>A prominent medieval historian who definitively traced the earliest explicit medieval formulations of the trifunctional schema to the Abbey of Saint-Germain d'Auxerre.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="DUMEZIL-Bruno" xml:lang="en">
+            <form type="lemma"><orth>DUMEZIL-Bruno</orth></form>
+            <sense n="1"><def>An early medievalist debating the sophisticated administrative nature of the Merovingian and Carolingian states versus their portrayal as brittle failures.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
           </entry>
 
           <entry xml:id="DUMEZIL-Georges" xml:lang="en">
@@ -1369,10 +2089,52 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
 
+          <entry xml:id="EVANS-R_J_W" xml:lang="en">
+            <form type="lemma"><orth>EVANS-R_J_W</orth></form>
+            <sense n="1"><def>A historian detailing the intellectual history and occult pursuits of Emperor Rudolf II.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="Flaubert" xml:lang="en">
+            <form type="lemma"><orth>Flaubert</orth></form>
+            <sense n="1"><def>A great Western novelist who exposed 'secular entertainment' for what it truly is: an unacknowledged idolatry leading to psychological and social collapse.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
           <entry xml:id="FOSTER-Benjamin_R." xml:lang="en">
             <form type="lemma"><orth>FOSTER-Benjamin_R.</orth></form>
             <sense n="1"><def>A scholar who highlighted the structural necessity of Sargon's ideological self-invention.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="FULLER-C_J" xml:lang="en">
+            <form type="lemma"><orth>FULLER-C_J</orth></form>
+            <sense n="1"><def>An anthropologist who comprehensively analyzed the royal Navaratri festival in Mysore as a regeneration of sovereignty overseen by Brahmanic orthopraxy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="GALINSKY-Karl" xml:lang="en">
+            <form type="lemma"><orth>GALINSKY-Karl</orth></form>
+            <sense n="1"><def>A modern scholar who analyzed the cultural and political implications of the Divi Filius title under Augustus.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="GAUNT-Simon" xml:lang="en">
+            <form type="lemma"><orth>GAUNT-Simon</orth></form>
+            <sense n="1"><def>A medievalist who critiqued troubadour poetry as a profoundly homosocial space where the 'Lady' served as an empty signifier for male status negotiation.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="GEARY-Patrick" xml:lang="en">
+            <form type="lemma"><orth>GEARY-Patrick</orth></form>
+            <sense n="1"><def>An early medieval historian who debated the structural integration of Frankish kingship, monastic queens, and Catholic ritual.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Genovefa" xml:lang="en">
+            <form type="lemma"><orth>Genovefa</orth></form>
+            <sense n="1"><def>St. Genevieve, the Parisian saint who mobilized the city's defense against Attila and played a crucial role in shaping the early Catholic-Frankish synthesis alongside Clovis.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
           </entry>
 
           <entry xml:id="GEORGE-Andrew" xml:lang="en">
@@ -1387,10 +2149,40 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="GRAY-Francine_du_Plessix" xml:lang="en">
+            <form type="lemma"><orth>GRAY-Francine_du_Plessix</orth></form>
+            <sense n="1"><def>A biographer detailing the life and anti-theological philosophy of the Marquis de Sade.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
           <entry xml:id="GRAYSON-A_K" xml:lang="en">
             <form type="lemma"><orth>GRAYSON-A_K</orth></form>
             <sense n="1"><def>A modern scholar and translator of Assyrian and Babylonian chronicles.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="GREEN-Peter" xml:lang="en">
+            <form type="lemma"><orth>GREEN-Peter</orth></form>
+            <sense n="1"><def>A modern Hellenistic historian who emphasizes the Macedonian military origins of the Diadochi's kingship rather than Near Eastern blueprints.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 09 - Ptolemaic Egypt.xml">Kullaba / E-Anna 09 — Ptolemaic Egypt</ref></xr>
+          </entry>
+
+          <entry xml:id="GUNKEL-Hermann" xml:lang="en">
+            <form type="lemma"><orth>GUNKEL-Hermann</orth></form>
+            <sense n="1"><def>A leading scholar of the Religionsgeschichtliche Schule who mapped apocalyptic imagery in Revelation to archaic Mesopotamian chaos-combat myths.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="HAIMO_OF_AUXERRE-Haimo" xml:lang="en">
+            <form type="lemma"><orth>HAIMO_OF_AUXERRE-Haimo</orth></form>
+            <sense n="1"><def>A Frankish monk from Auxerre who, alongside his pupil Heiric, conceptually re-invented the archaic Indo-European trifunctional structure in response to the Carolingian collapse.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="HANSON-Victor_Davis" xml:lang="en">
+            <form type="lemma"><orth>HANSON-Victor_Davis</orth></form>
+            <sense n="1"><def>A modern military historian who identified George Patton as an archaic martial hero ("the American Ajax") fundamentally out of step with modern bureaucratic warfare.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
           </entry>
 
           <entry xml:id="HARRIS-Rivkah" xml:lang="en">
@@ -1399,10 +2191,70 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 07 - Gilgamesh.xml">Kullaba / E-Anna 07 — The Epic of Gilgamesh</ref></xr>
           </entry>
 
+          <entry xml:id="HASKINS-Charles_Homer" xml:lang="en">
+            <form type="lemma"><orth>HASKINS-Charles_Homer</orth></form>
+            <sense n="1"><def>A historian documenting the scientific translation efforts of Michael Scot.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="HEIRIC_OF_AUXERRE-Heiric" xml:lang="en">
+            <form type="lemma"><orth>HEIRIC_OF_AUXERRE-Heiric</orth></form>
+            <sense n="1"><def>A Frankish monk and pupil of Haimo who contributed to articulating the functional interdependence of the three orders (oratores, bellatores, laboratores).</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
           <entry xml:id="HERODOTUS-Herodotus" xml:lang="en">
             <form type="lemma"><orth>HERODOTUS-Herodotus</orth></form>
             <sense n="1"><def>An ancient Greek historian who recounted Peisistratos's Mock Athena procession with deep rationalist incomprehension.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
+          </entry>
+
+          <entry xml:id="HINTZE-Almut" xml:lang="en">
+            <form type="lemma"><orth>HINTZE-Almut</orth></form>
+            <sense n="1"><def>A scholar who analyzed the Avesta during the Parthian period and the reintegration of pre-Zoroastrian deities.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="HOLBL-Heinz" xml:lang="en">
+            <form type="lemma"><orth>HOLBL-Heinz</orth></form>
+            <sense n="1"><def>A modern historian specializing in the Ptolemaic Empire, analyzing the syncretic cult of Serapis and the assimilation of Egyptian royal incest.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 09 - Ptolemaic Egypt.xml">Kullaba / E-Anna 09 — Ptolemaic Egypt</ref></xr>
+          </entry>
+
+          <entry xml:id="HORSLEY-Richard" xml:lang="en">
+            <form type="lemma"><orth>HORSLEY-Richard</orth></form>
+            <sense n="1"><def>A biblical scholar whose Marxist-inspired paradigm interprets Revelation's Whore of Babylon primarily as a masterful propaganda attack against Roman imperial exploitation.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="HOWARD_JOHNSTON-James" xml:lang="en">
+            <form type="lemma"><orth>HOWARD_JOHNSTON-James</orth></form>
+            <sense n="1"><def>A historian who highlighted the geopolitical necessity of Sassanid martial prestige during their protracted conflicts with Rome.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="HOWELL-Margaret" xml:lang="en">
+            <form type="lemma"><orth>HOWELL-Margaret</orth></form>
+            <sense n="1"><def>A historian providing the account of the spectacular marital alliances of the four daughters of Ramon Berenguer V.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="IBN_FADLAN-Ahmad" xml:lang="en">
+            <form type="lemma"><orth>IBN_FADLAN-Ahmad</orth></form>
+            <sense n="1"><def>A 10th-century Arab traveler whose harrowing account of a Rus chieftain's funeral intrinsically links martial prestige with extreme, orgiastic sexual ritual.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="ISIDORE_OF_SEVILLE-Isidore" xml:lang="en">
+            <form type="lemma"><orth>ISIDORE_OF_SEVILLE-Isidore</orth></form>
+            <sense n="1"><def>A scholar whose encyclopedic works acted as a transmission vector for the Plinian social triplet into the medieval intellectual milieu.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="JAEGER-C_Stephen" xml:lang="en">
+            <form type="lemma"><orth>JAEGER-C_Stephen</orth></form>
+            <sense n="1"><def>A medievalist who demonstrated that courtly ideals were initially formulated by clerics and bishops to civilize the brutal bellatores.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
           </entry>
 
           <entry xml:id="Jesus" xml:lang="en">
@@ -1417,16 +2269,76 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="John_of_Patmos" xml:lang="en">
+            <form type="lemma"><orth>John of Patmos</orth></form>
+            <sense n="1"><def>The author of the Book of Revelation, whose apocalyptic imagery systematically unmasks the Roman imperial cult as the final manifestation of the Ishtarian E-Anna engine.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="KAB_AL_AHBAR-Kab_al_Ahbar" xml:lang="en">
+            <form type="lemma"><orth>KAB_AL_AHBAR-Kab_al_Ahbar</orth></form>
+            <sense n="1"><def>A semi-mythical Yemenite Jewish convert credited with introducing vast amounts of Talmudic lore and Isra'iliyyat into early Islamic exegesis.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="KACZYNSKI-Richard" xml:lang="en">
+            <form type="lemma"><orth>KACZYNSKI-Richard</orth></form>
+            <sense n="1"><def>A biographer documenting the transgressive life and magical practices of Aleister Crowley.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="KALDELLIS-Anthony" xml:lang="en">
+            <form type="lemma"><orth>KALDELLIS-Anthony</orth></form>
+            <sense n="1"><def>A modern Byzantinist who emphasized the legal acclamation and Roman constitutional traditions of the Byzantine state against the E-Anna narrative.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="KANTOROWICZ-Ernst" xml:lang="en">
+            <form type="lemma"><orth>KANTOROWICZ-Ernst</orth></form>
+            <sense n="1"><def>A historian who masterfully captured how Frederick II's court generated an aura of divine, intellectual absolutism around the Emperor.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="KENNEDY-Hugh" xml:lang="en">
+            <form type="lemma"><orth>KENNEDY-Hugh</orth></form>
+            <sense n="1"><def>A modern historian of the Caliphate who highlights the structural evolution of the early Islamic state from a nomadic movement to a bureaucratic empire.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="KENT-Roland_G." xml:lang="en">
+            <form type="lemma"><orth>KENT-Roland_G.</orth></form>
+            <sense n="1"><def>A linguist and scholar who translated Old Persian inscriptions, including Darius's Behistun Inscription.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="LAMPEDUSA-Giuseppe_Tomasi_di" xml:lang="en">
+            <form type="lemma"><orth>LAMPEDUSA-Giuseppe_Tomasi_di</orth></form>
+            <sense n="1"><def>The author of Il Gattopardo, whose axiom 'Everything has to change so that everything will be like before' perfectly captures the Caliphate's adoption of the BDMB.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="LARSEN-Mogens_Trolle" xml:lang="en">
             <form type="lemma"><orth>LARSEN-Mogens_Trolle</orth></form>
             <sense n="1"><def>A modern scholar specializing in the Old Assyrian city-state and its commercial colonies.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
           </entry>
 
+          <entry xml:id="LASSNER-Jacob" xml:lang="en">
+            <form type="lemma"><orth>LASSNER-Jacob</orth></form>
+            <sense n="1"><def>A scholar analyzing the ubiquitous authority of Jewish converts like Ka'b al-Ahbar in shaping early Islamic tradition.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="LIVERANI-Mario" xml:lang="en">
             <form type="lemma"><orth>LIVERANI-Mario</orth></form>
             <sense n="1"><def>A modern scholar who analyzed the Akkadian imperial project through the lens of political economy and center-periphery dynamics.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="LIVY-Titus" xml:lang="en">
+            <form type="lemma"><orth>LIVY-Titus</orth></form>
+            <sense n="1"><def>The classical Roman historian whose account documents the absolute supremacy of the Jupiterian state cult over localized shrines.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
           </entry>
 
           <entry xml:id="Magi" xml:lang="en">
@@ -1441,10 +2353,40 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
 
+          <entry xml:id="MCCALMAN-Iain" xml:lang="en">
+            <form type="lemma"><orth>MCCALMAN-Iain</orth></form>
+            <sense n="1"><def>A historian detailing the magical and scandalous career of Count Cagliostro.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="Melanias" xml:lang="en">
+            <form type="lemma"><orth>Melanias</orth></form>
+            <sense n="1"><def>Melania the Elder and Melania the Younger, extremely wealthy Roman aristocrats who utilized their resources to wield enormous theological and political influence for the ascetic Christian ideal.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="MENOCAL-Maria_Rosa" xml:lang="en">
+            <form type="lemma"><orth>MENOCAL-Maria_Rosa</orth></form>
+            <sense n="1"><def>A scholar highlighting the transmission of Arabic philosophical culture and its role in challenging orthodox Western epistemology.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
           <entry xml:id="MICHALOWSKI-Piotr" xml:lang="en">
             <form type="lemma"><orth>MICHALOWSKI-Piotr</orth></form>
             <sense n="1"><def>A scholar who analyzed Naram-Sin's self-deification and the historiographical nature of the Curse of Agade.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="Monica" xml:lang="en">
+            <form type="lemma"><orth>Monica</orth></form>
+            <sense n="1"><def>The mother of Augustine, cited alongside Helena as an example of early Christian female agency actively utilizing the Kullaba structure.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="MOROZOV-Evgeny" xml:lang="en">
+            <form type="lemma"><orth>MOROZOV-Evgeny</orth></form>
+            <sense n="1"><def>A writer who analyzed the 'Epstein Ideology' as a modern esoteric religion functioning as an ideological shield.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="Nahum" xml:lang="en">
@@ -1459,10 +2401,22 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="NORTH-John" xml:lang="en">
+            <form type="lemma"><orth>NORTH-John</orth></form>
+            <sense n="1"><def>A modern scholar of Roman religion who contributed to analyzing Pompey's circumvention of Senatorial bans via the Venus Victrix shrine.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
           <entry xml:id="OBER-Josiah" xml:lang="en">
             <form type="lemma"><orth>OBER-Josiah</orth></form>
             <sense n="1"><def>A modern political theorist who emphasizes the socioeconomic and class-warfare origins of Greek tyranny.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
+          </entry>
+
+          <entry xml:id="OBRIEN-Julia_M." xml:lang="en">
+            <form type="lemma"><orth>OBRIEN-Julia_M.</orth></form>
+            <sense n="1"><def>A feminist biblical scholar who applied cinema theory to argue the prophetic texts construct a punitive Male Gaze designed to humiliate the female form.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
           </entry>
 
           <entry xml:id="OPPENHEIM-A._Leo" xml:lang="en">
@@ -1477,10 +2431,28 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="PARPOLA-Asko" xml:lang="en">
+            <form type="lemma"><orth>PARPOLA-Asko</orth></form>
+            <sense n="1"><def>An Indologist who conclusively demonstrated the Mesopotamian, Ishtarian lineage of the Vedic goddess Vac.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="PARPOLA-Simo" xml:lang="en">
             <form type="lemma"><orth>PARPOLA-Simo</orth></form>
             <sense n="1"><def>A modern scholar and editor of Neo-Assyrian prophetic texts and oracles.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="PATERSON-Linda_M" xml:lang="en">
+            <form type="lemma"><orth>PATERSON-Linda_M</orth></form>
+            <sense n="1"><def>A scholar detailing the scandalous behavior and poetic oscillations of William IX.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="PELIKAN-Jaroslav" xml:lang="en">
+            <form type="lemma"><orth>PELIKAN-Jaroslav</orth></form>
+            <sense n="1"><def>A historian who detailed the mutual borrowing between courtly love and escalating monastic theology surrounding the Virgin Mary.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
           </entry>
 
           <entry xml:id="PLATO" xml:lang="en">
@@ -1489,16 +2461,100 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="PLINY-Pliny" xml:lang="en">
+            <form type="lemma"><orth>PLINY-Pliny</orth></form>
+            <sense n="1"><def>A Roman author whose social triplet (senatores, equites, plebs) transmitted a diluted echo of archaic Indo-European functions to the medieval West.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="PLUTARCH-Lucius_Mestrius" xml:lang="en">
+            <form type="lemma"><orth>PLUTARCH-Lucius_Mestrius</orth></form>
+            <sense n="1"><def>The Greek biographer and historian who vividly recorded the Hellenistic, Ishtarian theatricality of Cleopatra and Mark Antony.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="POMEROY-Sarah" xml:lang="en">
+            <form type="lemma"><orth>POMEROY-Sarah</orth></form>
+            <sense n="1"><def>A modern classicist and historian who emphasizes the autonomous political and economic agency of powerful Ptolemaic queens.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 09 - Ptolemaic Egypt.xml">Kullaba / E-Anna 09 — Ptolemaic Egypt</ref></xr>
+          </entry>
+
+          <entry xml:id="PRICE-Simon" xml:lang="en">
+            <form type="lemma"><orth>PRICE-Simon</orth></form>
+            <sense n="1"><def>A modern scholar of Roman religion who contributed to analyzing the intersection of elite political architecture and state cults.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="PROCOPIUS-Procopius" xml:lang="en">
+            <form type="lemma"><orth>PROCOPIUS-Procopius</orth></form>
+            <sense n="1"><def>The Byzantine historian whose Secret History inadvertently documented the terrifying charismatic dominance and E-Anna dynamic of Empress Theodora.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Proust" xml:lang="en">
+            <form type="lemma"><orth>Proust</orth></form>
+            <sense n="1"><def>A great Western novelist characterized as a prophet of the modern Kullaba who unmasked the destructive mimetic rivalry hiding behind romantic passion.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
           <entry xml:id="Pythia" xml:lang="en">
             <form type="lemma"><orth>Pythia</orth></form>
             <sense n="1"><def>The ecstatic priestess of Apollo at Delphi, demonstrating the inherently complex, originally Levantine modus operandi of the Apollonian cult.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
           </entry>
 
+          <entry xml:id="RAHMAN-Fazlur" xml:lang="en">
+            <form type="lemma"><orth>RAHMAN-Fazlur</orth></form>
+            <sense n="1"><def>A modernist Islamic scholar who emphasized the Quranic interiority of taqwa and the original liberatory ethos of early Islam.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="REES-Alwyn" xml:lang="en">
+            <form type="lemma"><orth>REES-Alwyn</orth></form>
+            <sense n="1"><def>A scholar of Celtic heritage documenting the endurance of pristine, archaic Indo-European tripartite social structures in Ireland.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="REES-Brinley" xml:lang="en">
+            <form type="lemma"><orth>REES-Brinley</orth></form>
+            <sense n="1"><def>A scholar of Celtic heritage documenting the endurance of pristine, archaic Indo-European tripartite social structures in Ireland.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="RICHE-Pierre" xml:lang="en">
+            <form type="lemma"><orth>RICHE-Pierre</orth></form>
+            <sense n="1"><def>A historian detailing the extensive intellectual networks and cultural influence of Irish and insular monks on the Carolingian continent.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="ROMER-Thomas" xml:lang="en">
+            <form type="lemma"><orth>ROMER-Thomas</orth></form>
+            <sense n="1"><def>A Hebrew Bible scholar who highlighted the original martial, BDMB-style tribal cult of early Yahwism before its Kullaba domestication.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="ROTH-Martha" xml:lang="en">
             <form type="lemma"><orth>ROTH-Martha</orth></form>
             <sense n="1"><def>A modern scholar who interprets the Code of Hammurabi as a monument of royal apologia and cosmic justice rather than statutory law.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 03 - Hamurabi.xml">Kullaba / E-Anna 03 — Hammurabi of Babylon</ref></xr>
+          </entry>
+
+          <entry xml:id="ROUGEMONT-Denis_de" xml:lang="en">
+            <form type="lemma"><orth>ROUGEMONT-Denis_de</orth></form>
+            <sense n="1"><def>A cultural theorist who famously argued that the 'Lady' of the troubadours was a coded representation of the Cathar Church of Love and a heretical death-drive.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Sade_Marquis" xml:lang="en">
+            <form type="lemma"><orth>Sade Marquis</orth></form>
+            <sense n="1"><def>A figure who weaponized extreme philosophical materialism to justify unrestrained sexual violence and formulate a dark anti-theology of the BDMB.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="Saint-Germain" xml:lang="en">
+            <form type="lemma"><orth>Saint-Germain</orth></form>
+            <sense n="1"><def>A mysterious alchemist and courtier who projected an aura of immortality and esoteric wisdom, bypassing conventional rationality.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="Samuel" xml:lang="en">
@@ -1513,16 +2569,70 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
 
+          <entry xml:id="SCOT-Michael" xml:lang="en">
+            <form type="lemma"><orth>SCOT-Michael</orth></form>
+            <sense n="1"><def>An astrologer to Frederick II who systematically translated Aristotle and Averroes from Arabic to build a secular intellectual apparatus.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="SERGENT-Bernard" xml:lang="en">
+            <form type="lemma"><orth>SERGENT-Bernard</orth></form>
+            <sense n="1"><def>A comparative Indo-European mythologist who highlighted the archaic PIE interdependence of the three functions versus the heavy-handed Christian subordination of the medieval model.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
           <entry xml:id="SERVETUS-Michael" xml:lang="en">
             <form type="lemma"><orth>SERVETUS-Michael</orth></form>
             <sense n="1"><def>A theologian whose execution by Calvin evidenced the mere bureaucratization of mimetic rivalry in puritanical Protestant societies.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="SETEL-Drorah" xml:lang="en">
+            <form type="lemma"><orth>SETEL-Drorah</orth></form>
+            <sense n="1"><def>A feminist biblical scholar who argued that prophetic metaphors weaponize shame to construct female sexuality as inherently deviant.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="SIN_LEQI_UNNINNI-Sin_leqi_unninni" xml:lang="en">
             <form type="lemma"><orth>SIN_LEQI_UNNINNI-Sin_leqi_unninni</orth></form>
             <sense n="1"><def>The traditional scribe who compiled and integrated the Standard Babylonian version of the Epic of Gilgamesh.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 07 - Gilgamesh.xml">Kullaba / E-Anna 07 — The Epic of Gilgamesh</ref></xr>
+          </entry>
+
+          <entry xml:id="SIRAT-Colette" xml:lang="en">
+            <form type="lemma"><orth>SIRAT-Colette</orth></form>
+            <sense n="1"><def>A historian of Jewish philosophy detailing the translation movement at Frederick's court.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="SKJAERVO-Prods_Oktor" xml:lang="en">
+            <form type="lemma"><orth>SKJAERVO-Prods_Oktor</orth></form>
+            <sense n="1"><def>A scholar of Iranian studies who traced the diachronic evolution of the Avestan texts and the return of archaic martial deities.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="STOCKTON-David" xml:lang="en">
+            <form type="lemma"><orth>STOCKTON-David</orth></form>
+            <sense n="1"><def>A modern historian who comprehensively analyzed the populist political maneuverings and violent demise of the Gracchi brothers.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="SUETONIUS-Gaius_Tranquillus" xml:lang="en">
+            <form type="lemma"><orth>SUETONIUS-Gaius_Tranquillus</orth></form>
+            <sense n="1"><def>The classical Roman biographer who recorded Julius Caesar's explicit weaponization of his divine descent from Venus Genetrix.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="SYME-Ronald" xml:lang="en">
+            <form type="lemma"><orth>SYME-Ronald</orth></form>
+            <sense n="1"><def>An eminent historian of the Roman Revolution who analyzed the structural transition of military loyalty from the Republic to the charismatic warlord.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="THAPAR-Romila" xml:lang="en">
+            <form type="lemma"><orth>THAPAR-Romila</orth></form>
+            <sense n="1"><def>A prominent Indian historian who traced the administrative and bureaucratic architecture of the Mauryan state to Achaemenid precedents.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Utnapishtim" xml:lang="en">
@@ -1537,10 +2647,34 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 03 - Hamurabi.xml">Kullaba / E-Anna 03 — Hammurabi of Babylon</ref></xr>
           </entry>
 
+          <entry xml:id="VANDER_STICHELE-Caroline" xml:lang="en">
+            <form type="lemma"><orth>VANDER_STICHELE-Caroline</orth></form>
+            <sense n="1"><def>A feminist scholar who identified the Whore of Babylon as the ultimate incarnation of the Monstrous Feminine, reflecting male castration anxiety.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="WEST-M_L" xml:lang="en">
             <form type="lemma"><orth>WEST-M_L</orth></form>
             <sense n="1"><def>A modern classicist who decisively demonstrated that archaic Greece actively metabolized the myths and paradigms of the Near East.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
+          </entry>
+
+          <entry xml:id="WHITE-David_Gordon" xml:lang="en">
+            <form type="lemma"><orth>WHITE-David_Gordon</orth></form>
+            <sense n="1"><def>A scholar documenting how transgressive, Tantric ascetic practices were patronized by medieval Indian kings to generate siddhi and martial invulnerability.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="WIESEHOFER-Josef" xml:lang="en">
+            <form type="lemma"><orth>WIESEHOFER-Josef</orth></form>
+            <sense n="1"><def>A modern historian providing comprehensive historical overviews of the Sassanid institutional synthesis.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="WILSON-Colin" xml:lang="en">
+            <form type="lemma"><orth>WILSON-Colin</orth></form>
+            <sense n="1"><def>A historian of the occult documenting the esoteric aura of the Comte de Saint-Germain.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="WITTGENSTEIN-Ludwig" xml:lang="en">
@@ -1555,6 +2689,24 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
           </entry>
 
+          <entry xml:id="WOOD-Ian" xml:lang="en">
+            <form type="lemma"><orth>WOOD-Ian</orth></form>
+            <sense n="1"><def>An early medieval historian who debated the structural viability of the Frankish and Carolingian states versus the Byzantine model.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="YEE-Gale_A." xml:lang="en">
+            <form type="lemma"><orth>YEE-Gale_A.</orth></form>
+            <sense n="1"><def>A feminist biblical scholar who analyzed the prophetic punishment of the Whore as a mechanism for ideological control of the female body.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="ZANKER-Paul" xml:lang="en">
+            <form type="lemma"><orth>ZANKER-Paul</orth></form>
+            <sense n="1"><def>An art historian who meticulously detailed how Augustus weaponized Apollonian iconography to distance himself from Hellenistic excesses.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
           <entry xml:id="Zarathustra" xml:lang="en">
             <form type="lemma"><orth>Zarathustra</orth></form>
             <sense n="1"><def>The prophet who birthed the Gathic theology by elevating Ahura Mazda and permanently rejecting the martial E-Anna gods.</def></sense>
@@ -1565,10 +2717,58 @@
         <div type="category" n="names_ruler">
           <head>Names: Rulers</head>
           
+          <entry xml:id="Abbasid_Dynasty" xml:lang="en">
+            <form type="lemma"><orth>Abbasid Dynasty</orth></form>
+            <sense n="1"><def>The Islamic dynasty based in Baghdad that fully institutionalized the sequestered harem and the Caliphal BDMB model.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Alexander_the_Great" xml:lang="en">
+            <form type="lemma"><orth>Alexander the Great</orth></form>
+            <sense n="1"><def>The Macedonian conqueror whose empire shattered the classical polis model and necessitated a return to dual sovereignty statecraft.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 09 - Ptolemaic Egypt.xml">Kullaba / E-Anna 09 — Ptolemaic Egypt</ref></xr>
+          </entry>
+
+          <entry xml:id="Alfonso_II_of_Provence" xml:lang="en">
+            <form type="lemma"><orth>Alfonso II of Provence</orth></form>
+            <sense n="1"><def>The brother-in-law of Frederick II and husband of Garsenda of Forcalquier.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="Alfonso_X" xml:lang="en">
+            <form type="lemma"><orth>Alfonso X</orth></form>
+            <sense n="1"><def>King of Castile who contested the Holy Roman Empire with Richard of Cornwall.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Ammiditana" xml:lang="en">
+            <form type="lemma"><orth>Ammiditana</orth></form>
+            <sense n="1"><def>A Babylonian king under whose reign a hymn explicitly conflated Ishtar's power over coupling with her absolute power of kingship.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="Antonina" xml:lang="en">
             <form type="lemma"><orth>Antonina</orth></form>
             <sense n="1"><def>A former circus performer and Byzantine figure who generated terrifying martial and mimetic authority alongside the Empress Theodora.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Arsinoe_II" xml:lang="en">
+            <form type="lemma"><orth>Arsinoe II</orth></form>
+            <sense n="1"><def>A powerful Ptolemaic queen who operated as the living, incarnate avatar of the Isis-Aphrodite charismatic engine.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 09 - Ptolemaic Egypt.xml">Kullaba / E-Anna 09 — Ptolemaic Egypt</ref></xr>
+          </entry>
+
+          <entry xml:id="Artaxerxes_II" xml:lang="en">
+            <form type="lemma"><orth>Artaxerxes II</orth></form>
+            <sense n="1"><def>An Achaemenid king who aggressively promoted the cult of Anahita, erecting statues to her across the empire in a highly Ishtarian practice.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Ashoka" xml:lang="en">
+            <form type="lemma"><orth>Ashoka</orth></form>
+            <sense n="1"><def>The Mauryan emperor who attempted to rule through Buddhist dharma, stripping the state of its E-Anna martial-erotic engine.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Ashurbanipal" xml:lang="en">
@@ -1589,6 +2789,24 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Bardiya" xml:lang="en">
+            <form type="lemma"><orth>Bardiya</orth></form>
+            <sense n="1"><def>The rival to Darius the Great (also known as Smerdis) whom Darius delegitimized using the theological concept of the Lie.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Beatrice_of_Provence" xml:lang="en">
+            <form type="lemma"><orth>Beatrice of Provence</orth></form>
+            <sense n="1"><def>Granddaughter of Garsenda who married Charles I of Anjou.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Belisarius" xml:lang="en">
+            <form type="lemma"><orth>Belisarius</orth></form>
+            <sense n="1"><def>Justinian's supreme military commander whose marriage to Antonina injected E-Anna charismatic allure into the imperial core.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
           <entry xml:id="Biryawaza" xml:lang="en">
             <form type="lemma"><orth>Biryawaza</orth></form>
             <sense n="1"><def>A Levantine ruler whose dynastic name incorporates the lexeme for booty, explicitly preserving the systemic centrality of the raiding ethos.</def></sense>
@@ -1599,6 +2817,30 @@
             <form type="lemma"><orth>Caiaphas</orth></form>
             <sense n="1"><def>The Jewish high priest representing a religious establishment wedded to the violent messianic craving that ultimately doomed the Judean nation.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Caliph" xml:lang="en">
+            <form type="lemma"><orth>Caliph</orth></form>
+            <sense n="1"><def>The successor to the Prophet and supreme ruler of the Islamic empire, structurally operating as a BDMB despite the theological fig-leaf of being God's deputy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Cato_the_Younger" xml:lang="en">
+            <form type="lemma"><orth>Cato the Younger</orth></form>
+            <sense n="1"><def>The uncompromising ideological embodiment of the mos maiorum and the doomed Republican Kullaba order.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Charlemagne" xml:lang="en">
+            <form type="lemma"><orth>Charlemagne</orth></form>
+            <sense n="1"><def>The Carolingian emperor who achieved the maturation of the Medieval Compromise before his empire fractured.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Charles_I_of_Anjou" xml:lang="en">
+            <form type="lemma"><orth>Charles I of Anjou</orth></form>
+            <sense n="1"><def>King of Sicily who married Beatrice of Provence.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
           </entry>
 
           <entry xml:id="Charles_VII" xml:lang="en">
@@ -1619,16 +2861,52 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Clothilde" xml:lang="en">
+            <form type="lemma"><orth>Clothilde</orth></form>
+            <sense n="1"><def>The Frankish queen whose monastic piety represented the Catholic Kullaba's attempt to domesticate the Merovingian BDMB.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="Clovis" xml:lang="en">
             <form type="lemma"><orth>Clovis</orth></form>
             <sense n="1"><def>The first King of the Franks whose baptism formalized the Medieval Compromise integrating the pagan martial warband into Christian structures.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Constance_of_Aragon" xml:lang="en">
+            <form type="lemma"><orth>Constance of Aragon</orth></form>
+            <sense n="1"><def>The wife of Frederick II whose dynastic links provided a direct conduit for the stealth religion of fin'amor into the Sicilian court.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
           <entry xml:id="Cyaxares" xml:lang="en">
             <form type="lemma"><orth>Cyaxares</orth></form>
             <sense n="1"><def>The leader of the Medes who allied with Nabopolassar to besiege and destroy Nineveh.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 06 - Assur.xml">Kullaba / E-Anna 06 — The Neo-Assyrian Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Darius_the_Great" xml:lang="en">
+            <form type="lemma"><orth>Darius the Great</orth></form>
+            <sense n="1"><def>The Achaemenid King of Kings who utilized the theological threat of the Lie (druj) against his rivals, as attested in the Behistun Inscription.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Diadochi" xml:lang="en">
+            <form type="lemma"><orth>Diadochi</orth></form>
+            <sense n="1"><def>Alexander's Macedonian generals and successors who reverted to the archaic dual sovereignty Hammurabi model to govern massive, sedentary empires.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 09 - Ptolemaic Egypt.xml">Kullaba / E-Anna 09 — Ptolemaic Egypt</ref></xr>
+          </entry>
+
+          <entry xml:id="Diocletian" xml:lang="en">
+            <form type="lemma"><orth>Diocletian</orth></form>
+            <sense n="1"><def>The Roman Emperor who adopted Eastern autocratic ceremonial, bringing the empire closer to the classic Hammurabi model.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Douglas_MacArthur" xml:lang="en">
+            <form type="lemma"><orth>Douglas MacArthur</orth></form>
+            <sense n="1"><def>An American general cited to contrast with Patton regarding the suppression of the E-Anna (and mistresses) in the modern Liberal state.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
           </entry>
 
           <entry xml:id="Draco" xml:lang="en">
@@ -1643,10 +2921,22 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Eleanor_of_Provence" xml:lang="en">
+            <form type="lemma"><orth>Eleanor of Provence</orth></form>
+            <sense n="1"><def>Granddaughter of Garsenda who married Henry III of England.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
           <entry xml:id="Enheduanna" xml:lang="en">
             <form type="lemma"><orth>Enheduanna</orth></form>
             <sense n="1"><def>An Akkadian high priestess and poet who acted as a propagandist for her warlord father's military conquests by rationalizing them as divine wrath.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Epstein_Jeffrey" xml:lang="en">
+            <form type="lemma"><orth>Epstein Jeffrey</orth></form>
+            <sense n="1"><def>A modern figure acting as the latest heir of the self-deification tradition, utilizing exclusive esoteric knowledge to legitimize a predatory E-Anna reality.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="Esarhaddon" xml:lang="en">
@@ -1661,10 +2951,34 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Garsenda_of_Forcalquier" xml:lang="en">
+            <form type="lemma"><orth>Garsenda of Forcalquier</orth></form>
+            <sense n="1"><def>A powerful patroness of the troubadours and a trobairitz who leveraged the stealth religion of the E-Anna to generate immense political capital and dynastic success.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="George_Patton" xml:lang="en">
+            <form type="lemma"><orth>George Patton</orth></form>
+            <sense n="1"><def>An American general identified as a potential BDMB whose open boasting of a mistress echoed the archaic martial-erotic archetype.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="Gilgamesh" xml:lang="en">
             <form type="lemma"><orth>Gilgamesh</orth></form>
             <sense n="1"><def>A legendary Sumerian king whose quest for Apollonian order and immortality led him to violently reject the erotic-martial proposal of Ishtar.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Gracchi" xml:lang="en">
+            <form type="lemma"><orth>Gracchi</orth></form>
+            <sense n="1"><def>The Roman brothers who initiated the Populares paradigm shift by bypassing Senatorial authority, only to be assassinated for lacking a martial apparatus.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
+          <entry xml:id="Gregory_IX" xml:lang="en">
+            <form type="lemma"><orth>Gregory IX</orth></form>
+            <sense n="1"><def>The Pope who engaged in open institutional conflict with Frederick II, explicitly designating him as the "preambulus Antichristi."</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="Gudea" xml:lang="en">
@@ -1673,16 +2987,40 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
           </entry>
 
+          <entry xml:id="Gupta_Empire" xml:lang="en">
+            <form type="lemma"><orth>Gupta Empire</orth></form>
+            <sense n="1"><def>The classical Indian empire under which the bifurcated, orthodox Hindu theology of kingship triumphed permanently.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Hammurabi" xml:lang="en">
             <form type="lemma"><orth>Hammurabi</orth></form>
             <sense n="1"><def>The Babylonian king who pioneered the stable institutional synthesis of Apollonian righteousness and Ishtarian martial-erotic fitness to rule.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Helena" xml:lang="en">
+            <form type="lemma"><orth>Helena</orth></form>
+            <sense n="1"><def>Constantine's mother, cited as an example of early Christian female agency supporting the Kullaba.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Henry_III" xml:lang="en">
+            <form type="lemma"><orth>Henry III</orth></form>
+            <sense n="1"><def>King of England who married Eleanor of Provence.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
           <entry xml:id="Hohenstaufen" xml:lang="en">
             <form type="lemma"><orth>Hohenstaufen</orth></form>
             <sense n="1"><def>The imperial dynasty of Frederick II which attempted to resurrect the overt Ishtarian model against the legitimate Kullaba institutions of the Papacy.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Innocent_IV" xml:lang="en">
+            <form type="lemma"><orth>Innocent IV</orth></form>
+            <sense n="1"><def>A successor to Pope Gregory IX who continued the total, apocalyptic warfare against Frederick II.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="Julian_Dynasty" xml:lang="en">
@@ -1697,10 +3035,28 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Justin_I" xml:lang="en">
+            <form type="lemma"><orth>Justin I</orth></form>
+            <sense n="1"><def>The uncle of Justinian, an upstart of peasant origins who established the dynasty but lacked established dynastic capital.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
           <entry xml:id="Justinian" xml:lang="en">
             <form type="lemma"><orth>Justinian</orth></form>
             <sense n="1"><def>The Byzantine Emperor whose ultimate codification of Roman law synthesized with the powerful, covert mimetic authority of his wife Theodora.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Kartir" xml:lang="en">
+            <form type="lemma"><orth>Kartir</orth></form>
+            <sense n="1"><def>A highly influential Sassanid high priest who accumulated exceptional ecclesiastical power but remained structurally subordinate to the monarch.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Louis_IX" xml:lang="en">
+            <form type="lemma"><orth>Louis IX</orth></form>
+            <sense n="1"><def>King of France who married Margaret of Provence, aligning his dynasty with the premier source of sublimated martial-erotic legitimacy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
           </entry>
 
           <entry xml:id="Louis_XIV" xml:lang="en">
@@ -1709,10 +3065,40 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Malatesta_Sigismondo" xml:lang="en">
+            <form type="lemma"><orth>Malatesta Sigismondo</orth></form>
+            <sense n="1"><def>A Renaissance Lord of Rimini who blended Neoplatonic paganism with the deification of his mistress, acting as a rogue BDMB.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="Margaret_of_Provence" xml:lang="en">
+            <form type="lemma"><orth>Margaret of Provence</orth></form>
+            <sense n="1"><def>Granddaughter of Garsenda who married Louis IX of France, carrying the Ishtarian prestige of her lineage into the royal house.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Marie_de_Champagne" xml:lang="en">
+            <form type="lemma"><orth>Marie de Champagne</orth></form>
+            <sense n="1"><def>Daughter of Eleanor of Aquitaine who patronized the sublimation of raw troubadour lust into the refined, sanitized ideology of Courtly Love.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Marius" xml:lang="en">
+            <form type="lemma"><orth>Marius</orth></form>
+            <sense n="1"><def>Gaius Marius, the Roman warlord who professionalized the army, effectively re-establishing the loyal, charismatic warband within the Republic.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
           <entry xml:id="Mark_Antony" xml:lang="en">
             <form type="lemma"><orth>Mark Antony</orth></form>
             <sense n="1"><def>The Roman politician who heavily emphasized Dionysian and hyper-Venusian connections in his failed final civil war against Octavian.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Mauryan_Empire" xml:lang="en">
+            <form type="lemma"><orth>Mauryan Empire</orth></form>
+            <sense n="1"><def>A vast subcontinental Indian empire that attempted a non-violent, First Function universalism but proved thermodynamically unsustainable.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Merovingians" xml:lang="en">
@@ -1751,10 +3137,58 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Pompey" xml:lang="en">
+            <form type="lemma"><orth>Pompey</orth></form>
+            <sense n="1"><def>The Roman general who ostensibly defended the Optimates but structurally required the mimetic contagion of Venus Victrix to maintain his prestige.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
+          </entry>
+
           <entry xml:id="Pontius_Pilate" xml:lang="en">
             <form type="lemma"><orth>Pontius Pilate</orth></form>
             <sense n="1"><def>The Roman governor whose hypocritical Apollonian state apparatus collaborated with religious elders in the execution of the Anti-Messiah.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Radegund" xml:lang="en">
+            <form type="lemma"><orth>Radegund</orth></form>
+            <sense n="1"><def>A Frankish queen who fled her husband's martial-erotic violence to establish a safe Kullaba sanctuary in a monastery.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Ramon_Berenguer_V" xml:lang="en">
+            <form type="lemma"><orth>Ramon Berenguer V</orth></form>
+            <sense n="1"><def>Count of Provence and son of Garsenda, whose four daughters married into the highest echelons of European royalty.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Rashidun_Caliphs" xml:lang="en">
+            <form type="lemma"><orth>Rashidun Caliphs</orth></form>
+            <sense n="1"><def>The first four 'Rightly Guided' Caliphs, representing a thermodynamically unstable, hyper-Kullaba transitional phase heavily reliant on kinetic conquest.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Richard_of_Cornwall" xml:lang="en">
+            <form type="lemma"><orth>Richard of Cornwall</orth></form>
+            <sense n="1"><def>King of Germany who contested the Holy Roman Empire and married Sanchia of Provence.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Rudolf_II" xml:lang="en">
+            <form type="lemma"><orth>Rudolf II</orth></form>
+            <sense n="1"><def>A Holy Roman Emperor who abandoned Kullaba administration for Neoplatonic occultism and a massive collection of art and concubines.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
+          </entry>
+
+          <entry xml:id="Sanchia_of_Provence" xml:lang="en">
+            <form type="lemma"><orth>Sanchia of Provence</orth></form>
+            <sense n="1"><def>Granddaughter of Garsenda who married Richard of Cornwall.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Sangro_Raimondo" xml:lang="en">
+            <form type="lemma"><orth>Sangro Raimondo</orth></form>
+            <sense n="1"><def>An 18th-century Neapolitan inventor, alchemist, and freemason whose esoteric powers provoked intense conflict with the Church.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 21 - Frederick II.xml">Kullaba / E-Anna 21 — Frederick II Hohenstaufen</ref></xr>
           </entry>
 
           <entry xml:id="Sargon_II" xml:lang="en">
@@ -1775,10 +3209,22 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
           </entry>
 
+          <entry xml:id="Smerdis" xml:lang="en">
+            <form type="lemma"><orth>Smerdis</orth></form>
+            <sense n="1"><def>The usurper (also called Bardiya) whom Darius the Great structurally branded as a practitioner of the Lie in the Behistun Inscription.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
           <entry xml:id="Solon" xml:lang="en">
             <form type="lemma"><orth>Solon</orth></form>
             <sense n="1"><def>An Athenian lawgiver whose legal reforms represented a pacified, lenient evolution of the city's Kullaba spirit.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 08 - Peisistratos.xml">Kullaba / E-Anna 08 — Peisistratos of Athens</ref></xr>
+          </entry>
+
+          <entry xml:id="Sulla" xml:lang="en">
+            <form type="lemma"><orth>Sulla</orth></form>
+            <sense n="1"><def>The Roman warlord who violently marched on Rome to purge the Marians, utilizing an Ishtarian warband mechanism to artificially reconstruct Senatorial Kullaba supremacy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 10-11 - Augustus.xml">Kullaba / E-Anna 10-11 — The Late Roman Republic and Augustan Empire</ref></xr>
           </entry>
 
           <entry xml:id="Theodora" xml:lang="en">
@@ -1793,6 +3239,12 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
           </entry>
 
+          <entry xml:id="Umayyad_Dynasty" xml:lang="en">
+            <form type="lemma"><orth>Umayyad Dynasty</orth></form>
+            <sense n="1"><def>The early Islamic dynasty based in Damascus that absorbed the Sassanian model of kingship to govern its massive territorial conquests.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Ur-shanabi" xml:lang="en">
             <form type="lemma"><orth>Ur-shanabi</orth></form>
             <sense n="1"><def>The ferryman whom Gilgamesh instructs to examine the enduring burnt-brick walls of Uruk at the conclusion of the epic.</def></sense>
@@ -1805,6 +3257,18 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
 
+          <entry xml:id="William_IX" xml:lang="en">
+            <form type="lemma"><orth>William IX</orth></form>
+            <sense n="1"><def>The Duke of Aquitaine and first historically attested troubadour, representing a virulent, localized outbreak of "Sargonitis" through overtly carnal and defiant poetry.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 19-20 - Fin'Amor.xml">Kullaba / E-Anna 19-20 — The Troubadours and Stealth Religion</ref></xr>
+          </entry>
+
+          <entry xml:id="Wodeyar" xml:lang="en">
+            <form type="lemma"><orth>Wodeyar</orth></form>
+            <sense n="1"><def>The dynasty of Mysore that orchestrated the state-sponsored Navaratri festival, exemplifying the overt red synthesis of Hindu kingship.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Zimri-Lim" xml:lang="en">
             <form type="lemma"><orth>Zimri-Lim</orth></form>
             <sense n="1"><def>The powerful ruler of Mari and former ally of Hammurabi who was overthrown through espionage and overwhelming martial force.</def></sense>
@@ -1815,10 +3279,34 @@
         <div type="category" n="names_source">
           <head>Names: Sources</head>
           
+          <entry xml:id="Aban_Yasht" xml:lang="en">
+            <form type="lemma"><orth>Aban Yasht</orth></form>
+            <sense n="1"><def>A hymn in the Younger Avesta dedicated to Anahita, demonstrating the structural return of the martial-water goddess to the Zoroastrian pantheon.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Avesta" xml:lang="en">
+            <form type="lemma"><orth>Avesta</orth></form>
+            <sense n="1"><def>The primary collection of religious texts of Zoroastrianism, whose diachronic layers reflect the initial purge and subsequent return of E-Anna deities.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
           <entry xml:id="Book_of_Revelation" xml:lang="en">
             <form type="lemma"><orth>Book of Revelation</orth></form>
             <sense n="1"><def>The prophetic biblical text that unmasks the covert, demonic ideology of Rome, explicitly identifying the Ishtarian engine as the Whore of Babylon.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Code_of_Hammurabi" xml:lang="en">
+            <form type="lemma"><orth>Code of Hammurabi</orth></form>
+            <sense n="1"><def>The Babylonian law code containing provisions protecting women from rape, demonstrating the Kullaba's suppression of sexual chaos.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Code_of_Ur-Nammu" xml:lang="en">
+            <form type="lemma"><orth>Code of Ur-Nammu</orth></form>
+            <sense n="1"><def>An early Mesopotamian law code demonstrating the patriarchal state apparatus seeking to suppress sexual violence.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
           </entry>
 
           <entry xml:id="Corpus_Juris_Civilis" xml:lang="en">
@@ -1833,10 +3321,34 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
 
+          <entry xml:id="Daniel" xml:lang="en">
+            <form type="lemma"><orth>Daniel</orth></form>
+            <sense n="1"><def>A Hellenistic Jewish apocalyptic text that influenced John of Patmos.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Devimahatmya" xml:lang="en">
+            <form type="lemma"><orth>Devimahatmya</orth></form>
+            <sense n="1"><def>A Shakta text depicting the Goddess as the ultimate, supreme reality, representing the unmediated, mythological extreme of the E-Anna.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Enoch" xml:lang="en">
+            <form type="lemma"><orth>Enoch</orth></form>
+            <sense n="1"><def>An ancient Jewish apocalyptic text.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
           <entry xml:id="Epic_of_Gilgamesh" xml:lang="en">
             <form type="lemma"><orth>Epic of Gilgamesh</orth></form>
             <sense n="1"><def>The definitive Mesopotamian mythological epic that structurally critiques the unchecked martial-erotic engine and affirms the Kullaba paradigm.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 07 - Gilgamesh.xml">Kullaba / E-Anna 07 — The Epic of Gilgamesh</ref></xr>
+          </entry>
+
+          <entry xml:id="Fifty_Shades_of_Grey" xml:lang="en">
+            <form type="lemma"><orth>Fifty Shades of Grey</orth></form>
+            <sense n="1"><def>A modern mass-market phenomenon analyzed as a decentralized mimetic pilgrimage honoring the FCNSW religion and its fantasy BDMB.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
           </entry>
 
           <entry xml:id="Gathas" xml:lang="en">
@@ -1851,16 +3363,34 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
           </entry>
 
+          <entry xml:id="Il_Gattopardo" xml:lang="en">
+            <form type="lemma"><orth>Il Gattopardo</orth></form>
+            <sense n="1"><def>The seminal novel by Giuseppe Tomasi di Lampedusa containing the axiom that describes the superficial iconographic changes masking the structural continuity of the Caliphate.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Inanna_and_Enki" xml:lang="en">
             <form type="lemma"><orth>Inanna and Enki</orth></form>
             <sense n="1"><def>A Sumerian myth recounting Inanna's appropriation of the divine decrees of civilization from Enki, validating Uruk's religious supremacy.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
           </entry>
 
+          <entry xml:id="Mahabharata" xml:lang="en">
+            <form type="lemma"><orth>Mahabharata</orth></form>
+            <sense n="1"><def>The classical Hindu epic redacted by orthodox Brahmins to culturally domesticate the martial Männerbund and synthesize their violence into dharma.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
           <entry xml:id="Old_Testament" xml:lang="en">
             <form type="lemma"><orth>Old Testament</orth></form>
             <sense n="1"><def>The foundational scriptures of the Abrahamic faiths containing the prophecies of the Messiah which were fulfilled by Jesus as a structural decoy.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Puranas" xml:lang="en">
+            <form type="lemma"><orth>Puranas</orth></form>
+            <sense n="1"><def>A vast body of Indian literature containing the mythology of Parashurama and the orthodox fantasy of a Kshatriya-free Kullaba state.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
           </entry>
 
           <entry xml:id="Rigveda" xml:lang="en">
@@ -1875,10 +3405,34 @@
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
           </entry>
 
+          <entry xml:id="Secret_History" xml:lang="en">
+            <form type="lemma"><orth>Secret History</orth></form>
+            <sense n="1"><def>Procopius's hostile account that inadvertently reveals the covert E-Anna intelligence and patronage network of Theodora.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Talmud" xml:lang="en">
+            <form type="lemma"><orth>Talmud</orth></form>
+            <sense n="1"><def>The central text of Rabbinic Judaism, exemplifying a Pharisaic structural approach to containing mimetic friction through external, behavioral boundaries.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Timaeus" xml:lang="en">
+            <form type="lemma"><orth>Timaeus</orth></form>
+            <sense n="1"><def>A dialogue by Plato translated into Latin by Calcidius, providing sparse textual echoes of trifunctionality to Frankish monks.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
           <entry xml:id="Vedas" xml:lang="en">
             <form type="lemma"><orth>Vedas</orth></form>
             <sense n="1"><def>The ancient Hindu scriptures containing the mathematical rituals and purity laws managed by the orthodox Brahminical priesthood.</def></sense>
             <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Vendidad" xml:lang="en">
+            <form type="lemma"><orth>Vendidad</orth></form>
+            <sense n="1"><def>A Zoroastrian ecclesiastical text that explicitly demotes ancient martial deities, such as Indra, to malignant demons.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
           </entry>
         </div>
       </div>

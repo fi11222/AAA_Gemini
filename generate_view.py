@@ -264,6 +264,15 @@ XSLT = '''\
           .cit-block .cit-translation {
             font-style: italic;
           }
+          .cit-block .cit-note {
+            margin-top: 0.6em;
+            padding-left: 0;
+            text-indent: 0;
+          }
+          .cit-block .cit-note p {
+            font-size: 0.85em;
+            font-style: normal;
+          }
           /* A quote-only citation block (no transliteration/translation)
              reads as a plain block quotation: no hanging indent, italic. */
           .cit-block.cit-quote-only > div {
@@ -643,7 +652,7 @@ XSLT = '''\
   </xsl:template>
 
   <!-- ── SCHOLARLY INLINE ELEMENTS ── -->
-  <xsl:template match="tei:foreign[@data-lang-italic='1']" priority="1">
+  <xsl:template match="tei:foreign[@data-lang-italic='1' or @rend='italic']" priority="1">
     <em class="foreign"><xsl:apply-templates/></em>
   </xsl:template>
   <xsl:template match="tei:foreign">
@@ -662,8 +671,9 @@ XSLT = '''\
     <span class="reason"><xsl:apply-templates/></span>
   </xsl:template>
   <!-- Bare <span xml:lang="..."> words (no @type): italicized only when
-       they qualify under the language rule above -->
-  <xsl:template match="tei:span[@data-lang-italic='1']" priority="1">
+       they qualify under the language rule above, or when explicitly
+       marked @rend="italic" -->
+  <xsl:template match="tei:span[@data-lang-italic='1' or @rend='italic']" priority="1">
     <em><xsl:apply-templates/></em>
   </xsl:template>
   <xsl:template match="tei:span">
@@ -674,7 +684,11 @@ XSLT = '''\
     <cite><xsl:apply-templates/></cite>
   </xsl:template>
 
-  <!-- Inline quotations: curly double quotes, no italics -->
+  <!-- Inline quotations: curly double quotes, italicized only when
+       explicitly marked @rend="italic" -->
+  <xsl:template match="tei:q[@rend='italic']" priority="1">
+    <xsl:text>&#8220;</xsl:text><em><xsl:apply-templates/></em><xsl:text>&#8221;</xsl:text>
+  </xsl:template>
   <xsl:template match="tei:q">
     <xsl:text>&#8220;</xsl:text><xsl:apply-templates/><xsl:text>&#8221;</xsl:text>
   </xsl:template>
@@ -720,14 +734,15 @@ XSLT = '''\
   <xsl:template match="tei:quote[not(*) and substring(., 1, 1) = '&#34;' and substring(., string-length(.), 1) = '&#34;' and string-length(.) &gt; 1]">
     <q><xsl:value-of select="substring(., 2, string-length(.) - 2)"/></q>
   </xsl:template>
-  <!-- Non-English roman-script quotes are italicized -->
-  <xsl:template match="tei:quote[not(*) and substring(., 1, 1) = '&#34;' and substring(., string-length(.), 1) = '&#34;' and string-length(.) &gt; 1 and @data-lang-italic='1']" priority="1">
+  <!-- Non-English roman-script quotes, or quotes explicitly marked
+       @rend="italic", are italicized -->
+  <xsl:template match="tei:quote[not(*) and substring(., 1, 1) = '&#34;' and substring(., string-length(.), 1) = '&#34;' and string-length(.) &gt; 1 and (@data-lang-italic='1' or @rend='italic')]" priority="1">
     <q><em><xsl:value-of select="substring(., 2, string-length(.) - 2)"/></em></q>
   </xsl:template>
   <xsl:template match="tei:quote">
     <q><xsl:apply-templates/></q>
   </xsl:template>
-  <xsl:template match="tei:quote[@data-lang-italic='1']" priority="1">
+  <xsl:template match="tei:quote[@data-lang-italic='1' or @rend='italic']" priority="1">
     <q><em><xsl:apply-templates/></em></q>
   </xsl:template>
 
@@ -745,7 +760,10 @@ XSLT = '''\
        When the <cit> holds only a <quote> (no transliteration/translation),
        it reads as a plain block quotation instead: no hanging indent,
        italicized (see .cit-block.cit-quote-only). A <cit-block> never
-       breaks across a page. -->
+       breaks across a page. Any trailing <p> (commentary on the quote, not
+       part of the original/transliteration/translation stack) renders
+       below everything else in a smaller, non-italicized font (see
+       .cit-block .cit-note). -->
   <xsl:template match="tei:cit">
     <div>
       <xsl:attribute name="class">
@@ -766,6 +784,11 @@ XSLT = '''\
       <xsl:if test="tei:note[@type='translation']">
         <div class="cit-translation">
           <xsl:apply-templates select="tei:note[@type='translation']" mode="cit"/>
+        </div>
+      </xsl:if>
+      <xsl:if test="tei:p">
+        <div class="cit-note">
+          <xsl:apply-templates select="tei:p"/>
         </div>
       </xsl:if>
     </div>
@@ -789,12 +812,43 @@ XSLT = '''\
     <div><xsl:apply-templates/></div>
   </xsl:template>
 
+  <!-- Generic safety net: any inline element carrying @rend="italic" that
+       isn't already handled by a dedicated template above (e.g. <name>,
+       <persName>, <date>) still renders italicized. Explicit low priority
+       so every element-specific rend="italic" template above wins first. -->
+  <xsl:template match="*[@rend='italic']" priority="-1">
+    <em><xsl:apply-templates/></em>
+  </xsl:template>
+
 </xsl:stylesheet>
 '''
 
 # ──────────────────────────────────────────────────────────────────────────────
 # HELPERS
 # ──────────────────────────────────────────────────────────────────────────────
+
+def _parse_tei_xml(xml_path: Path):
+    """Parse a TEI XML file, tolerating the literal HTML entity &nbsp;.
+
+    &nbsp; is not a predefined XML entity, so libxml2 treats it as a fatal
+    undeclared-entity error; XMLParser(recover=True) then recovers by
+    silently DROPPING the entity reference entirely (not just failing to
+    resolve it), which deletes the intended non-breaking space from the
+    text. Replacing the literal entity with its numeric equivalent
+    (&#160;, valid in any XML document) before parsing turns it into a
+    real U+00A0 character, which both output paths render correctly
+    without further help: browsers already treat U+00A0 as non-breaking,
+    and Typst's line breaker follows Unicode UAX #14, which classifies
+    U+00A0 as non-breaking too (verified via local typst compile).
+    """
+    raw = xml_path.read_text(encoding="utf-8")
+    raw = raw.replace("&nbsp;", "&#160;")
+    try:
+        return etree.fromstring(raw.encode("utf-8")).getroottree()
+    except etree.XMLSyntaxError:
+        parser = etree.XMLParser(recover=True, encoding="utf-8")
+        return etree.fromstring(raw.encode("utf-8"), parser).getroottree()
+
 
 def get_title(xml_path: Path) -> str:
     """Return the TEI <title> text, or a cleaned file stem as fallback."""
@@ -971,12 +1025,7 @@ def _normalize_bibl_whitespace(root) -> None:
 def apply_xslt(transform: etree.XSLT, xml_path: Path, html_path: Path) -> bool:
     """Transform an XML file to HTML via XSLT. Returns True on success."""
     try:
-        try:
-            xml_doc = etree.parse(str(xml_path))
-        except etree.XMLSyntaxError:
-            # Recover from malformed XML (mismatched tags, trailing garbage, etc.)
-            parser = etree.XMLParser(recover=True, encoding="utf-8")
-            xml_doc = etree.parse(str(xml_path), parser)
+        xml_doc = _parse_tei_xml(xml_path)
         _mark_lang_italics(xml_doc.getroot())
         _mark_term_styles(xml_doc.getroot())
         _mark_lexicon_lang_names(xml_doc.getroot())
@@ -1027,61 +1076,79 @@ def _inline(node):
         t = _local(child)
         inner = _inline(child)
         rend = child.get("rend", "")
+        rend_words = rend.split()
+        rend_italic = "italic" in rend_words
         lang_italic = _is_roman_foreign(child) and not _in_cit(child)
+        already_italic = False
 
         if t == "hi":
-            rend_words = rend.split()
             is_bold = "bold" in rend_words
-            is_italic = "italic" in rend_words or lang_italic
+            is_italic = rend_italic or lang_italic
             out = inner
             if is_italic:
-                out = f"_{out}_"
+                out = f"#emph[{out}]"
+                already_italic = True
             if is_bold:
-                out = f"*{out}*"
-            parts.append(out)
+                out = f"#strong[{out}]"
         elif t == "foreign":
             if lang_italic:
-                parts.append(f'#text(style: "italic", fill: rgb("#3a5f8a"))[{inner}]')
+                out = f'#text(style: "italic", fill: rgb("#3a5f8a"))[{inner}]'
+                already_italic = True
             else:
-                parts.append(inner)
+                out = inner
         elif t == "term":
+            # _term_style() already factors in @rend="italic" (with its own
+            # script-based exceptions), so it fully owns italic handling here.
             style = _term_style(child)
             if style == "smallcaps":
-                parts.append(f"#smallcaps[{inner}]")
+                out = f"#smallcaps[{inner}]"
             elif style == "italic":
-                parts.append(f"_{inner}_")
+                out = f"#emph[{inner}]"
             else:
-                parts.append(inner)
+                out = inner
+            already_italic = True
         elif t == "title":
             if child.get("level") == "a":
-                parts.append(f'"{inner}"')
+                out = f'"{inner}"'
             else:
-                parts.append(f"_{inner}_")
+                out = f"#emph[{inner}]"
+                already_italic = True
         elif t == "quote":
             q = inner
             if len(q) > 1 and q.startswith('"') and q.endswith('"'):
                 q = q[1:-1]
-            if lang_italic:
-                parts.append(f'#text(style: "italic")["{q}"]')
+            if lang_italic or rend_italic:
+                out = f'#text(style: "italic")["{q}"]'
+                already_italic = True
             else:
-                parts.append(f'"{q}"')
+                out = f'"{q}"'
         elif t == "q":
-            parts.append(f'"{inner}"')
+            out = f'"{inner}"'
         elif t == "span":
             if child.get("type") == "reason":
-                parts.append(f'#text(fill: muted, size: 0.9em, style: "italic")[{inner}]')
+                out = f'#text(fill: muted, size: 0.9em, style: "italic")[{inner}]'
+                already_italic = True
             elif lang_italic:
-                parts.append(f"_{inner}_")
+                out = f"#emph[{inner}]"
+                already_italic = True
             else:
-                parts.append(inner)
+                out = inner
         elif t == "note":
             if child.get("place") == "foot":
-                parts.append(f"#footnote[{inner}]")
+                out = f"#footnote[{inner}]"
+            else:
+                out = ""
+            already_italic = True
         elif t == "measure":
-            pass
+            out = ""
+            already_italic = True
         else:
-            parts.append(inner)
+            out = inner
 
+        if rend_italic and not already_italic:
+            out = f"#emph[{out}]"
+
+        parts.append(out)
         parts.append(_tescape(child.tail or ""))
     return "".join(parts)
 
@@ -1171,7 +1238,9 @@ def _typst_cit(node):
     When the <cit> holds only a <quote> (no transliteration/translation),
     it reads as a plain block quotation instead: no hanging indent, and
     the quote itself is italicized. The block never breaks across a page,
-    regardless of which case applies."""
+    regardless of which case applies. Any trailing <p> (commentary on the
+    quote) renders below everything else, in a smaller non-italicized font
+    with no hanging indent of its own."""
     quote_el = node.find(f"{_TEI_FMT}quote")
     if quote_el is None:
         return None
@@ -1207,10 +1276,26 @@ def _typst_cit(node):
     pars = "\n  ".join(f"#par[{line}]" for line in lines)
     hanging_indent = "0em" if quote_only else "1em"
 
+    note_pars = [
+        content for p_el in node.findall(f"{_TEI_FMT}p")
+        if (content := _inline(p_el).strip())
+    ]
+    note_block = ""
+    if note_pars:
+        note_content = "\n\n  ".join(note_pars)
+        note_block = (
+            "\n  #block(above: 0.6em, below: 0em)[\n"
+            '    #set text(size: 0.85em, style: "normal")\n'
+            '    #set par(hanging-indent: 0em)\n'
+            f"    {note_content}\n"
+            "  ]"
+        )
+
     return (
         "#block(inset: (left: 2em), above: 1.5em, below: 1.5em, breakable: false)[\n"
         f'  #set par(hanging-indent: {hanging_indent}, spacing: 0.3em, leading: 0.5em)\n'
         f"  {pars}\n"
+        f"{note_block}\n"
         "]"
     )
 
@@ -1545,11 +1630,7 @@ def _typst_lexicon(lexicon_node):
 def generate_typst_doc(xml_path):
     """Parse a TEI XML file and return a complete Typst document string."""
     try:
-        try:
-            doc = etree.parse(str(xml_path))
-        except etree.XMLSyntaxError:
-            parser = etree.XMLParser(recover=True, encoding="utf-8")
-            doc = etree.parse(str(xml_path), parser)
+        doc = _parse_tei_xml(xml_path)
     except Exception as e:
         return f"// ERROR: could not parse {xml_path.name}: {e}\n"
 

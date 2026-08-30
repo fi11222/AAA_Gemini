@@ -1,0 +1,168 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kullaba / E-Anna 18 — The Medieval Compromise</title>
+        <title type="sub">The Three Orders and the Archaic Regression of the West</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Generated as Sheet 18 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from medieval historiography, focusing on the intellectual milieu of the Carolingian renaissance, the Peace of God movement, and Dumézilian comparative mythology.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="18" xml:id="Sheet_18_Medieval_Compromise">
+        <head>18. The Medieval Compromise: The Three Orders and the Archaic Regression of the West</head>
+        
+        <div type="section" n="1">
+          <head>18.1 The Forgotten IE Roots of the Roman West</head>
+          <p>The emergence of a renewed trifunctional ideology in Western Europe during the Middle Ages was far from a given historical inevitability. For centuries, the Roman Empire had functioned much more like the highly centralized, bureaucratic Middle Eastern empires of <hi>Hammurabi</hi> and <hi>Ashurbanipal</hi> (see Sheets 3 and 6) than like the archaic, trifunctional <hi>Kuru-Panchala</hi> kingdom of Vedic India (see Sheet 14-15). The Proto-Indo-European roots of Rome were deeply buried in religious remnants that almost everyone had forgotten—such as the three major <hi rend="italic" xml:lang="la">flamines</hi> and the mythological accounts of the early kings of Rome.<note place="foot"><bibl><author key="DUMEZIL-Georges">Georges Dumézil</author>, <title level="m" rend="italic">Archaic Roman Religion</title>, trans. Philip Krapp (<pubPlace>Baltimore</pubPlace>: <publisher>Johns Hopkins University Press</publisher>, <date when="1996">1996</date>), pp. <citedRange unit="page">148-151</citedRange></bibl>. Dumézil meticulously excavated these fossilized Indo-European remnants from the bedrock of Roman antiquarianism. He demonstrated that the archaic triad of Jupiter, Mars, and Quirinus, served by the three <hi rend="italic" xml:lang="la">flamines maiores</hi>, perfectly preserved the original trifunctional ideology before it was functionally buried by later Roman syncretism and legalism.</note></p>
+
+          <p>For centuries after the fall of the Western Roman Empire, the intellectual elite of the West (primarily the bishops and abbots) continued to think along the strict clergy/laity dichotomy they shared with the Roman rump state in the East. The Byzantine Empire's E-Anna/Kullaba synthesis, operating in the covert sphere under <hi>Justinian</hi> (see Sheet 17), owed absolutely nothing to Indo-European trifunctional precedents. It was fundamentally a continuation of the Mesopotamian dual sovereignty model applied to a highly developed, bureaucratic Mediterranean state.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>18.2 The Bankruptcy of the Centralized Imperial Model</head>
+          <p>In the West, however, the material and demographic realities no longer supported such a massive administrative apparatus. Despite this, Western European clerics continued for four centuries to attempt the recreation of a central authority on the classical Imperial model, aggressively patronizing the Frankish state under the Merovingians and subsequently the Carolingians. They sought a singular, powerful monarch who could act as the secular arm of the Church's Kullaba.</p>
+
+          <p>By the middle of the 9th century, the thermodynamic bankruptcy of that strategy was painfully apparent. The Carolingian Empire had dissolved into brutal civil war. Worst of all, the central royal authority was proving structurally unable to protect the Church—not to mention the agrarian populace—against the highly decentralized, highly mobile, and constantly shifting menace of the <name key="Vikings" type="people">Vikings</name>.<note place="foot"><bibl><author key="BLOCH-Marc">Marc Bloch</author>, <title level="m" rend="italic">Feudal Society</title>, trans. L. A. Manyon (<pubPlace>London</pubPlace>: <publisher>Routledge</publisher>, <date when="1961">1961</date>), pp. <citedRange unit="page">15-38</citedRange></bibl>. Bloch details how the devastating psychological and institutional impact of the Viking raids exposed the utter inability of the Carolingian central authority to defend its territories, accelerating the fragmentation of power into localized hands.</note> The centralized state had failed, and the local populations were left entirely at the mercy of localized, heavily armed strongmen.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>18.3 The Monks of Auxerre and the Irish Transmission</head>
+          <p>This profound existential and institutional crisis prompted two Frankish monks from <name key="Auxerre" type="place">Auxerre</name>—<name key="HAIMO_OF_AUXERRE-Haimo" type="Prophet">Haimo</name> and his pupil <name key="HEIRIC_OF_AUXERRE-Heiric" type="Prophet">Heiric</name>—to conceptually re-invent the archaic Indo-European trifunctional structure. They articulated society not as a binary of clergy and laity, but as a functionally interdependent triplet: the <hi rend="italic" xml:lang="la">oratores</hi> (those who pray), the <hi rend="italic" xml:lang="la">bellatores</hi> (those who fight), and the <term xml:lang="la" key="Laboratores" rend="italic">laboratores</term> (those who work).<note place="foot"><bibl><author key="DUBY-Georges">Georges Duby</author>, <title level="m" rend="italic">The Three Orders: Feudal Society Imagined</title>, trans. Arthur Goldhammer (<pubPlace>Chicago</pubPlace>: <publisher>University of Chicago Press</publisher>, <date when="1980">1980</date>), pp. <citedRange unit="page">99-109</citedRange></bibl>. Duby definitively traces the earliest explicit medieval formulations of this trifunctional schema to the intellectual milieu of the Abbey of Saint-Germain d'Auxerre in the 9th century, well before its famous articulation by Adalbero of Laon and Gerard of Cambrai in the 11th century, who had long been thought of as the initiators of the three orders ideology.</note></p>
+
+          <p>As previously established, the Romans had lost all conscious awareness of Indo-European trifunctionality. The Frankish monks possessed only very diluted, textual echoes of it: primarily through a Latin translation of Plato's <name key="Timaeus" type="source">Timaeus</name> by the late antique philosopher <name key="CALCIDIUS-Calcidius" type="Prophet">Calcidius</name>, and the <name key="PLINY-Pliny" type="Prophet">Pliny</name> social triplet of <hi rend="italic" xml:lang="la">senatores</hi>, <hi rend="italic" xml:lang="la">equites</hi>, and <hi rend="italic" xml:lang="la">plebs</hi> transmitted through the encyclopedic works of <name key="ISIDORE_OF_SEVILLE-Isidore" type="Prophet">Isidore of Seville</name>. However, this sparse textual transmission has led historians to posit a much more direct, cultural return of trifunctional thinking to the continent via <name key="Irish" type="people">Irish</name> monastic networks.<note place="foot">Ireland, having never been conquered or administratively homogenized by the Roman Empire, retained its pristine, archaic Indo-European tripartite social structure (druid/filid, flaith, bóaire). See <bibl><author key="REES-Alwyn">Alwyn Rees</author> and <author key="REES-Brinley">Brinley Rees</author>, <title level="m" rend="italic">Celtic Heritage: Ancient Tradition in Ireland and Wales</title> (<pubPlace>London</pubPlace>: <publisher>Thames and Hudson</publisher>, <date when="1961">1961</date>), pp. <citedRange unit="page">112-118</citedRange></bibl>. Irish monastic foundations across the continent acted as vectors for this un-Romanized intellectual memory.</note> Irish monks had been highly active in the region of Auxerre since the 6th century, and they exerted a profound intellectual influence specifically at the Abbey of Saint-Germain d'Auxerre to which Haimo and Heiric belonged.<note place="foot"><bibl><author key="RICHE-Pierre">Pierre Riché</author>, <title level="m" rend="italic">Education and Culture in the Barbarian West, Sixth Through Eighth Centuries</title>, trans. John J. Contreni (<pubPlace>Columbia</pubPlace>: <publisher>University of South Carolina Press</publisher>, <date when="1976">1976</date>), pp. <citedRange unit="page">324-336</citedRange></bibl>. Riché details the extensive intellectual networks and cultural influence of Irish and insular monks on the Carolingian continent, establishing them as key vectors for archaic, non-Romanized conceptual frameworks.</note></p>
+
+          <p>Interestingly, this shows that the Irish influence on the continent had shifted from chastising the Merovingian court as a <q xml:lang="la" rend="italic">lupanarium</q> (<hi>St. Columbanus</hi> in the 6th century) to advising a return to a much more modest, functional equilibrium by the mid-9th century. During the earlier period, Irish missionaries operated as radical outsiders, launching blistering moral critiques against the overtly Ishtarian excesses of the ascendant Frankish warlords in an attempt to achieve a total moral purification of the BDMB archetype. However, three centuries later, the geopolitical landscape had catastrophically deteriorated. The grand strategy of resurrecting a centralized, Christianized Roman Empire—the Carolingian project—had ended in bankruptcy, dissolving into bitter civil wars and dynastic fracturing. Concurrently, the social positioning of the Irish intellectual diaspora had fundamentally changed; they were no longer wandering ascetics crying in the wilderness, but established masters operating within the prestigious monastic <hi rend="italic" xml:lang="la">scriptoria</hi> of the Carolingian heartland. As the central state evaporated under the relentless pressure of Viking raids and internal collapse, these monks recognized that moral perfectionism was a luxury they could no longer afford. Survival required a pragmatic, localized containment strategy. The trifunctional model was thus deployed not to purify the state, but to functionally harness and limit the violence of the localized <hi rend="italic" xml:lang="la">bellatores</hi>, ensuring the immediate physical survival of the Church and the peasantry.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>18.4 Archaic Regression and the Coalitions of the Meek</head>
+          <p>In adopting this trifunctional model, Western Europe effectively bypassed the Augustan, Diocletianic, and Constantinian syntheses, returning to a much more primitive, decentralized version of the dual sovereignty engine. In many ways, it was a profound historical regression—a return to the sociological landscape of the <hi>BMAC</hi> <hi>kavis</hi> introducing <hi>Varuna</hi> to sedate early Indo-Aryan warbands, or even further back to the ancient poet-seers who had originally invented Proto-Indo-European trifunctionality in the 4th millennium BCE somewhere north of <hi>Maykop</hi>.</p>
+
+          <p>This ideological regression, however, provided a brilliantly effective survival mechanism. By explicitly defining the <hi rend="italic" xml:lang="la">bellatores</hi> as a distinct, specialized caste with specific cosmic duties (protecting the Church and the poor), the Kullaba localized its containment strategy. This schema enabled the Western Church to mobilize local <q>coalitions of the meek</q> on the exact model of the old PIE village elders. When the localized E-Anna warlords (the castellans and rogue knights) overstepped their boundaries, the clergy federated the <hi rend="italic" xml:lang="la">laboratores</hi> (the peasantry) to collectively demand thermodynamic regulation. This was spectacularly actualized in the <name key="Peace_of_God" type="event">Peace of God</name> and <name key="Truce_of_God" type="event">Truce of God</name> movements of the High Middle Ages, where bishops literally marshaled massive crowds of commoners and holy relics to force warlords to swear oaths of non-violence.<note place="foot">For the Church's mobilization of the masses against the unchecked mimetic violence of the feudal warlords, see <bibl><author key="BISSON-Thomas_N">Thomas N. Bisson</author>, <title level="a">The 'Feudal Revolution'</title>, <title level="j" rend="italic">Past &amp; Present</title> <biblScope unit="volume">142</biblScope> (<date when="1994">1994</date>): <citedRange unit="page">6-42</citedRange></bibl>.</note></p>
+
+          <p>This return to a very archaic, but tried and true, trifunctional model of managing the BDMB archetype would play a huge role in shaping the specific, highly localized, and ultimately dynamic aspects of Western Christian culture, differentiating it permanently from the centralized, autocratic trajectories of both Byzantium, the Islamic Caliphates and the Russian Muscovite State.</p>
+        </div>
+
+        <div type="section" n="5">
+          <head>18.5 Possible Objections and answers (Simulated Debate)</head>
+          <p>The objections and responses below were synthesized from a simulated debate conducted by Google Gemini AI with three scholars: Early Medievalists <name key="DUMEZIL-Bruno" type="Prophet">Bruno Dumézil</name> and <name key="BISSON-Thomas_N" type="Prophet">Thomas N. Bisson</name>, alongside comparative Indo-European mythologist <name key="SERGENT-Bernard" type="Prophet">Bernard Sergent</name>. (3 Rounds of Q+A per participant).</p>
+
+          <div type="objection" n="1">
+            <head>Round 1: B. Dumézil (Early Medievalist)</head>
+            <sp who="#Dumezil_B">
+              <speaker>Bruno Dumézil</speaker>
+              <p>You characterize the shift to the Three Orders as an <q>archaic regression</q> following the bankruptcy of the Carolingian state. However, the Merovingian and Carolingian states were not just failed imitations of Byzantium; they utilized highly sophisticated, functioning Late Roman administrative, fiscal, and legal tools. Isn't portraying them as a brittle, centralized failure that inevitably collapsed into primitive trifunctionality a severe underestimation of early medieval statecraft&nbsp;?</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>I do not deny that the Frankish kings utilized leftover Roman administrative tools; the Kullaba always attempts to employ whatever bureaucratic technology is at hand. However, the core <hi rend="italic">legitimacy</hi> and thermodynamic engine of the Frankish state remained the martial prowess of the <hi rend="italic" xml:lang="la">bellatores</hi> and their ability to acquire and distribute plunder. When the external expansion halted under the later Carolingians, the martial-erotic energy of the aristocracy turned inward, shattering the state. The <q>regression</q> to the trifunctional schema was not an intellectual failure; it was a highly pragmatic, sociological adaptation by the clergy to formulate a localized containment strategy when the centralized imperial <q>glove</q> had irreparably torn.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="2">
+            <head>Round 1: Bisson (Early Medievalist)</head>
+            <sp who="#Bisson">
+              <speaker>Thomas N. Bisson</speaker>
+              <p>You describe the Peace of God movement as the Kullaba federating the <hi rend="italic" xml:lang="la">laboratores</hi> into a <q>coalition of the meek</q> to regulate the warlords. But my research on the <q>Feudal Revolution</q> demonstrates that the Peace councils were largely orchestrated by the higher nobility and powerful bishops to suppress lesser, rogue castellans and protect their own vast estates. It was elite damage control, not a genuine, grassroots populist uprising against the BDMBs.</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>There is no contradiction here. The Kullaba is <hi rend="italic">always</hi> an elite, top-down institution, even in its most primitive PIE form. The bishops and high nobility recognized that the unchecked, localized mimetic violence of the lesser castellans (thousands of micro-BDMBs operating without oversight) was destroying the agricultural base. To suppress this, the high Kullaba weaponized the demographic mass of the peasantry. By parading relics and orchestrating massive, emotionally charged public assemblies, the bishops deliberately generated a counter-mimetic contagion of religious awe and submission. They used the <q>meek</q> as a thermodynamic heat-sink to absorb and neutralize the kinetic violence of the rogue knights. In any case, the <q>Coalition of the Meek</q> is <hi rend="italic">never</hi> bottom-up. It is always triggered by elite priests prostrating to the Sky Father like <q>little children</q> (see Sheet 0).</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="3">
+            <head>Round 1: Sergent (IE Mythologist)</head>
+            <sp who="#Sergent">
+              <speaker>Bernard Sergent</speaker>
+              <p>As a comparatist, I appreciate the identification of the Three Orders as an Indo-European revival. However, in archaic PIE ideology, the three functions (Priests, Warriors, Producers) are cosmically co-equal and interdependent. In the medieval Christian model, the <hi rend="italic" xml:lang="la">oratores</hi> explicitly assert absolute moral and theological supremacy over the <hi rend="italic" xml:lang="la">bellatores</hi>. Doesn't this heavy-handed Christian subordination distort the original, balanced Indo-European structure&nbsp;?</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>It absolutely distorts it, and deliberately so. The ancient PIE model was formulated before the emergence of massive, sedentary empires, allowing the functions to operate in a more fluid, organic equilibrium. However the Brahmins of India had already effected a similar <q>distortion</q> when they catalyzed the emergence of the Kuru-Panchala kingdom; successfully so. Irish Druids may have done something similar before the arrival of Christianity. The medieval clerics were attempting to salvage civilization from the ashes of a collapsed, hyper-centralized state. The Christian Kullaba could not afford to treat the warband as a <q>co-equal</q> partner; they had just witnessed another kind of IE warband (the Vikings) burn Europe to the ground. The medieval trifunctional model is essentially the ancient IE schema weaponized as a strict containment protocol: the First Function claims absolute supremacy precisely to keep the Second Function on a tight theological leash. It was simple and it worked.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="4">
+            <head>Round 2: B. Dumézil (Early Medievalist)</head>
+            <sp who="#Dumezil_B">
+              <speaker>Bruno Dumézil</speaker>
+              <p>You attribute the re-emergence of the trifunctional model to Irish monastic influence at Auxerre. This is highly speculative. While the Irish were formidable scholars and exegists, there is no hard textual evidence that they were deliberately transmitting archaic, pre-Christian Celtic social structures to Frankish theologians. Isn't it more likely that Haimo and Heiric independently derived this from late antique Christian platonism&nbsp;?</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>I doubt it. IE trifunctionality is a very specific pattern which does not exist in any non-IE context. Of course there are priests and soldiers and farmers everywhere, but nowhere outside the IE sphere are they combined into a cosmic conceptual Swiss-army knife. This pattern is absent from Fertile Crescent cultures (Sumerian, Semitic, Egyptian) and also from the Chinese or Native American domains. Cultural transmission, especially of such deep cognitive frameworks, rarely requires an explicit, deliberate curriculum. The Irish monks, hailing from a society<note place="foot">For the endurance of archaic Indo-European mythological structures in insular Celtic literature, even after their monastic euhemerization, see <bibl><author key="REES-Alwyn">Alwyn Rees</author> and <author key="REES-Brinley">Brinley Rees</author>, <title level="m" rend="italic">Celtic Heritage: Ancient Tradition in Ireland and Wales</title> (<pubPlace>London</pubPlace>: <publisher>Thames and Hudson</publisher>, <date when="1961">1961</date>), pp. <citedRange unit="page">112-118</citedRange></bibl>. The preservation of this lore indicates that a pristine form of IE cultural framing remained highly active in Ireland during the first centuries of insular Christianity.</note> that had never been subjected to the homogenizing, binary (citizen/slave or clergy/laity) civic structures of the Roman Empire, instinctively viewed the world through an archaic, trifunctional lens. When they engaged with Frankish scholars seeking solutions to the collapse of central authority, this latent IE cognitive structure provided the perfect organizing principle. They didn't hand Haimo a druidic manual; they provided the epistemological architecture that allowed the Frankish monks to successfully re-read their fragmented Platonic and Patristic texts.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="5">
+            <head>Round 2: Bisson (Early Medievalist)</head>
+            <sp who="#Bisson">
+              <speaker>Thomas N. Bisson</speaker>
+              <p>You claim the trifunctional schema was a "survival mechanism." But the <hi rend="italic" xml:lang="la">bellatores</hi> were largely characterized by the violent extortion of the <hi rend="italic" xml:lang="la">laboratores</hi>. Defining them as <q>protectors</q> was just a thin ideological fiction that masked brutal economic exploitation. The model didn't contain their violence; it merely sanctified their right to plunder the peasantry.</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>The ideological fiction <hi rend="italic">is</hi> the containment mechanism. Before the formulation of the Three Orders, the castellans plundered simply because they had the swords. By legally and theologically designating them as <q>protectors of the Church and the poor</q>, the Kullaba legitimized their extractive practices, but also placed limits on them. This is the genesis of Chivalry. While reality often fell short of the ideal, this <q>software patch</q> forced the <hi rend="italic" xml:lang="la">bellatores</hi> to justify their violence within a Christian, legal framework. A knight who extorted peasants beyond his rights was no longer just a successful plunderer; under the new trifunctional ideology, he was a cosmic criminal violating the divine order (a very old IE concept). This allowed the Church to legitimize its pushback against them.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="6">
+            <head>Round 2: Sergent (IE Mythologist)</head>
+            <sp who="#Sergent">
+              <speaker>Bernard Sergent</speaker>
+              <p>Your <q>Dual Sovereignty</q> model focuses entirely on the First and Second Functions (Kullaba and E-Anna). But Indo-European ideology is defined by three functions, including the Third Function of fertility, agriculture, and the masses. Your model treats the <hi rend="italic" xml:lang="la">laboratores</hi> merely as passive demographic weight. Does your binary framework inherently fail to capture the full, tripartite nature of human society&nbsp;?</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>You are forgetting the <q>Coalition of the Meek</q>, which is the real moderating mechanism of the whole system. The IE genius was to make it explicit as the third function. This is why IE trifunctionality proved so effective and enduring. Also, of course, the Third Function (the producers) is the essential foundation of any society; without them, there is no surplus to fight over. However, in the high-stakes thermodynamics of <hi rend="italic">statecraft</hi> and sovereignty justification, the active, systemic tension is almost exclusively between the First Function (those who write the laws) and the Second Function (those who hold the spears). The Third Function is the prize, but also the regulating mechanism. The Kullaba's ultimate political genius is its ability to organize and articulate the grievances of the Third Function, wielding their massive demographic weight as a geopolitical weapon to neutralize the volatile, kinetic threats generated by the Second Function.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="7">
+            <head>Round 3: B. Dumézil (Early Medievalist)</head>
+            <sp who="#Dumezil_B">
+              <speaker>Bruno Dumézil</speaker>
+              <p>If this <q>archaic regression</q> to the Three Orders was a localized containment strategy, how did it eventually give rise to the highly centralized, modern European nation-states&nbsp;? Didn't the West eventually have to abandon this primitive trifunctionality to build modern administrative bureaucracies&nbsp;?</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>Biological and social evolution often relies on regression (like neoteny) to unlock new pathways. The rigid, hyper-centralized Roman/Byzantine model had hit an evolutionary dead end. By regressing to a decentralized, trifunctional schema, the West fostered intense local experimentation and competition. The <name key="Papacy" type="ruler">Papacy</name> (the ultimate Kullaba) developed an incredibly sophisticated, transnational legal architecture (Canon Law) to manage this fragmented landscape. When kings eventually began to re-centralize power in the late Middle Ages, i.e. reverting to a more advanced "Ishtarian fist in a Kullaba glove" (see Sheets 22 to 24), they utilized this advanced legal and bureaucratic scaffolding, rather than falling back on raw, Ishtarian autocracy. The <q>regression</q> allowed the West to build a much more resilient, legally bound state.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="8">
+            <head>Round 3: Bisson (Early Medievalist)</head>
+            <sp who="#Bisson">
+              <speaker>Thomas N. Bisson</speaker>
+              <p>The Three Orders model deliberately ignores the rise of the urban communes and the merchant class, which were becoming powerful economic forces by the 11th century. If this schema was a brilliant structural adaptation, why did it immediately render itself obsolete by failing to account for the actual economic drivers of the High Middle Ages&nbsp;?</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>Medieval Bishops were the guardians of the city, which they had inherited from the ancient <hi rend="italic" xml:lang="la">civitas</hi> model. They did not forget the merchants, who were some of their most immediate and reliable supporters, even in the high middle ages, but they knew that this social category was not numerous enough to provide the grand <q>Coalitions of the Meek</q> they needed. The model ignored the merchants because including them would have made it more complex than it needed to be. In ideology and propaganda, simpler is always better. The Three Orders was not a socio-economic census; it was a prescriptive tool of crisis management aimed directly at taming the <hi rend="italic" xml:lang="la">bellatores</hi>. When the merchants and urban communes eventually accumulated sufficient wealth, they essentially formed their own, localized Kullabas (the merchant republics and city councils). They bypassed the <hi rend="italic" xml:lang="la">bellatores</hi> entirely by simply hiring their own E-Anna (mercenary <hi rend="italic">condottieri</hi>), ultimately rendering the archaic feudal nobility structurally obsolete. Eventually, they even bypassed the Bishops and created Protestantism, and then the modern liberal nation-state.</p>
+            </sp>
+          </div>
+
+          <div type="objection" n="9">
+            <head>Round 3: Sergent (IE Mythologist)</head>
+            <sp who="#Sergent">
+              <speaker>Bernard Sergent</speaker>
+              <p>A final point: the core of your <q>Dual Sovereignty</q> model is the tension between the Kullaba's sky-father and the E-Anna's martial-erotic goddess. Yet, in this medieval Christian trifunctional revival, the E-Anna goddess is completely absent. The Church is strictly patriarchal. How can the dual sovereignty engine operate without its central, charismatic female avatar&nbsp;?</p>
+            </sp>
+            <sp who="#Author">
+              <speaker>Author</speaker>
+              <p>Because Christendom operated in <hi rend="italic">the black</hi> (covert mode), the goddess was forced into the unofficial sphere, but she never disappeared and regularly re-emerged in full view (sometimes violently), as we shall see in all the next Sheets. The <hi rend="italic" xml:lang="la">bellatores</hi>, recognizing their need for an autonomous, charismatic justification outside the Church's strict control, organically generated the ideology of <hi>Courtly Love</hi> (<term xml:lang="pro" key="Fin_amor" rend="italic">fin'amor</term>). The inaccessible <q>Lady</q> of the <term key="Troubadour">Troubadours</term> functioned precisely as the covert, sublimated E-Anna goddess, granting erotic and martial prestige to the knight. The Church, recognizing the thermodynamic threat of this rival mimetic center, desperately attempted to co-opt and sanitize this energy by massively expanding the cult of the <name key="Virgin_Mary" type="deity">Virgin Mary</name>, transforming her into the ultimate, chaste patroness of Chivalry. The goddess never vanished; she simply changed her garments.</p>
+            </sp>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
