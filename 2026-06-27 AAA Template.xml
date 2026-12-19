@@ -19,10 +19,6 @@
   <text>
     <body>
       <div type="cycle" n="1">
-        <div type="metadata">
-          <measure type="timeTaken" unit="seconds" quantity="3.8"/>
-          <measure type="timeTaken" unit="s" quantity="5"/>
-        </div>
         <div type="question">
           <p>What is the best way to find an internship or "sandwich" year offer with IT companies in Bengaluru.</p>
         </div>
@@ -92,10 +88,6 @@
         </div>
       </div>      
       <div type="cycle" n="2">
-        <note type="metadata">
-          <measure type="timeTaken" unit="seconds" quantity="3.8"/>
-          <measure type="wordCount" quantity="457"/>
-        </note>
         <div type="question">
           <p>What are the best job fairs for young IT graduates in Bengaluru</p>
         </div>

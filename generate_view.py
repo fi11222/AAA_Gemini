@@ -840,13 +840,17 @@ def _parse_tei_xml(xml_path: Path):
     without further help: browsers already treat U+00A0 as non-breaking,
     and Typst's line breaker follows Unicode UAX #14, which classifies
     U+00A0 as non-breaking too (verified via local typst compile).
+
+    XML comments are dropped at parse time (remove_comments=True) so they
+    never leak into either the HTML or the Typst output.
     """
     raw = xml_path.read_text(encoding="utf-8")
     raw = raw.replace("&nbsp;", "&#160;")
     try:
-        return etree.fromstring(raw.encode("utf-8")).getroottree()
+        parser = etree.XMLParser(remove_comments=True)
+        return etree.fromstring(raw.encode("utf-8"), parser).getroottree()
     except etree.XMLSyntaxError:
-        parser = etree.XMLParser(recover=True, encoding="utf-8")
+        parser = etree.XMLParser(recover=True, encoding="utf-8", remove_comments=True)
         return etree.fromstring(raw.encode("utf-8"), parser).getroottree()
 
 
@@ -1071,8 +1075,14 @@ _TEI_FMT = f"{{{TEI_NS}}}"
 
 def _inline(node):
     """Render element and its descendants as Typst inline content."""
-    parts = [_tescape(node.text or "")]
-    for child in node:
+    return _inline_run(node.text, list(node))
+
+
+def _inline_run(lead_text, children):
+    """Render a run of mixed content (leading text, then inline elements
+    each followed by its tail) as Typst inline content."""
+    parts = [_tescape(lead_text or "")]
+    for child in children:
         t = _local(child)
         inner = _inline(child)
         rend = child.get("rend", "")
@@ -1311,8 +1321,24 @@ def _typst_list_item(item, heading_level):
     item instead of leaking the source XML's raw whitespace/newlines into
     the item text (which read as stray indentation in the .typ output)."""
     parts = []
+    # Mixed content: plain text and inline elements (hi/term/formula/...)
+    # between block children are gathered into a single paragraph run, so
+    # an item like "<hi>Lead:</hi> text ... <list>...</list>" keeps its
+    # text instead of dropping it or splitting each inline element apart.
+    run_text, run_children = item.text, []
+
+    def flush():
+        content = _inline_run(run_text, run_children).strip()
+        if content:
+            parts.append(content)
+
     for child in item:
         ct = _local(child)
+        if ct not in _ITEM_BLOCK_TAGS:
+            run_children.append(child)
+            continue
+        flush()
+        run_text, run_children = child.tail, []
         if ct == "head":
             content = _inline(child)
             if content.strip():
@@ -1325,6 +1351,7 @@ def _typst_list_item(item, heading_level):
             chunk = _block_el(child, heading_level)
             if chunk:
                 parts.append(chunk)
+    flush()
     if not parts:
         return None
 
@@ -1682,8 +1709,8 @@ def generate_typst_doc(xml_path):
             if q_div is not None:
                 q_content = _blocks(q_div, heading_level=3)
                 body_parts.append(
-                    '#rect(fill: q-bg, stroke: 0.5pt + q-border, radius: 7pt,'
-                    ' width: 100%, inset: (x: 1em, y: 0.7em))[\n'
+                    '#block(fill: q-bg, stroke: 0.5pt + q-border, radius: 7pt,'
+                    ' width: 100%, inset: (x: 1em, y: 0.7em), breakable: true)[\n'
                     '  #set text(style: "italic")\n'
                     f'  {q_content}\n'
                     ']'
@@ -1783,18 +1810,44 @@ def display_title(raw_title: str) -> str:
     return _TITLE_PREFIX.sub("", raw_title)
 
 
+_PDF_ICON = (
+    '<svg class="pdf-icon" viewBox="0 0 16 16" width="14" height="14" aria-label="PDF">'
+    '<path d="M3 1h7l3 3v11H3z" fill="#fff" stroke="#c0392b" stroke-width="1.2"/>'
+    '<path d="M10 1v3h3" fill="none" stroke="#c0392b" stroke-width="1.2"/>'
+    '<rect x="1" y="8" width="11" height="5" rx="1" fill="#c0392b"/>'
+    '<text x="6.5" y="12" font-size="4.2" font-family="sans-serif" font-weight="bold" '
+    'fill="#fff" text-anchor="middle">PDF</text>'
+    '</svg>'
+)
+
+
 def generate_menu(entries: list, menu_path: Path) -> None:
-    """Write the HTML navigation menu. entries = [(html_name, title), ...]"""
+    """Write the HTML navigation menu. entries = [(href, title), ...]
+
+    A title of None marks a standalone PDF entry (no XML source): it gets a
+    PDF icon and no title part.
+    """
     count = len(entries)
-    items_html = "\n".join(
-        f'    <li>'
-        f'<a href="{quote(html_name)}" class="entry">'
-        f'<strong class="entry-name">{html_mod.escape(display_name(html_name))}</strong>'
-        f'<span class="entry-sep"> &mdash; </span>'
-        f'<span class="entry-title">{html_mod.escape(display_title(title))}</span>'
-        f'</a></li>'
-        for html_name, title in entries
-    )
+
+    def _item(href, title):
+        if title is None:
+            return (
+                f'    <li>'
+                f'<a href="{quote(href)}" class="entry">'
+                f'{_PDF_ICON}'
+                f'<strong class="entry-name">{html_mod.escape(display_name(href))}</strong>'
+                f'</a></li>'
+            )
+        return (
+            f'    <li>'
+            f'<a href="{quote(href)}" class="entry">'
+            f'<strong class="entry-name">{html_mod.escape(display_name(href))}</strong>'
+            f'<span class="entry-sep"> &mdash; </span>'
+            f'<span class="entry-title">{html_mod.escape(display_title(title))}</span>'
+            f'</a></li>'
+        )
+
+    items_html = "\n".join(_item(href, title) for href, title in entries)
 
     page = f"""\
 <!DOCTYPE html>
@@ -1855,6 +1908,10 @@ def generate_menu(entries: list, menu_path: Path) -> None:
       color: #c0c8d8;
       font-size: 0.85rem;
     }}
+    .pdf-icon {{
+      vertical-align: -2px;
+      margin-right: 0.4rem;
+    }}
     .entry-title {{
       font-size: 0.78rem;
       color: var(--muted);
@@ -1912,7 +1969,14 @@ def main():
         if ok:
             menu_entries.append(("html_files/" + html_name, title))
 
-    menu_entries.sort(key=lambda x: x[0])
+    # Standalone PDFs (YYYY-MM-DD xxx.pdf with no matching .xml) link directly
+    xml_stems = {f.stem for f in xml_files}
+    for pdf_path in sorted(DIR.glob("*.pdf")):
+        if _DATE_PREFIX.match(pdf_path.name) and pdf_path.stem not in xml_stems:
+            menu_entries.append((pdf_path.name, None))
+            print(f"  [PDF]  {pdf_path.name}")
+
+    menu_entries.sort(key=lambda x: Path(x[0]).name)
 
     # 4. Write navigation menu
     menu_path = DIR / MENU_NAME

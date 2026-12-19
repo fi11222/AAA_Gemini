@@ -1,0 +1,181 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kullaba / E-Anna 99 — Lexicon</title>
+        <title type="sub">Names (Sources)</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Generated as a reference glossary of proper names for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Compiled from the terminology introduced across the Kullaba/E-Anna sheets and objections.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="lexicon">
+        <div type="category" n="names_source">
+          <head>Names: Sources</head>
+          
+          <entry xml:id="Aban_Yasht" xml:lang="en">
+            <form type="lemma"><orth>Aban Yasht</orth></form>
+            <sense n="1"><def>A hymn in the Younger Avesta dedicated to Anahita, demonstrating the structural return of the martial-water goddess to the Zoroastrian pantheon.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Avesta" xml:lang="en">
+            <form type="lemma"><orth>Avesta</orth></form>
+            <sense n="1"><def>The primary collection of religious texts of Zoroastrianism, whose diachronic layers reflect the initial purge and subsequent return of E-Anna deities.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+
+          <entry xml:id="Book_of_Revelation" xml:lang="en">
+            <form type="lemma"><orth>Book of Revelation</orth></form>
+            <sense n="1"><def>The prophetic biblical text that unmasks the covert, demonic ideology of Rome, explicitly identifying the Ishtarian engine as the Whore of Babylon.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Code_of_Hammurabi" xml:lang="en">
+            <form type="lemma"><orth>Code of Hammurabi</orth></form>
+            <sense n="1"><def>The Babylonian law code containing provisions protecting women from rape, demonstrating the Kullaba's suppression of sexual chaos.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Code_of_Ur-Nammu" xml:lang="en">
+            <form type="lemma"><orth>Code of Ur-Nammu</orth></form>
+            <sense n="1"><def>An early Mesopotamian law code demonstrating the patriarchal state apparatus seeking to suppress sexual violence.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Corpus_Juris_Civilis" xml:lang="en">
+            <form type="lemma"><orth>Corpus Juris Civilis</orth></form>
+            <sense n="1"><def>The ultimate Byzantine codification of Roman law representing the pure Apollonian order of Justinian's state.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Curse_of_Agade" xml:lang="en">
+            <form type="lemma"><orth>Curse of Agade</orth></form>
+            <sense n="1"><def>A theological composition and Ur III historiographical fiction that diagnoses the structural vulnerabilities and thermodynamic collapse of the pure Akkadian model.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="Daniel" xml:lang="en">
+            <form type="lemma"><orth>Daniel</orth></form>
+            <sense n="1"><def>A Hellenistic Jewish apocalyptic text that influenced John of Patmos.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Devimahatmya" xml:lang="en">
+            <form type="lemma"><orth>Devimahatmya</orth></form>
+            <sense n="1"><def>A Shakta text depicting the Goddess as the ultimate, supreme reality, representing the unmediated, mythological extreme of the E-Anna.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Enoch" xml:lang="en">
+            <form type="lemma"><orth>Enoch</orth></form>
+            <sense n="1"><def>An ancient Jewish apocalyptic text.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Epic_of_Gilgamesh" xml:lang="en">
+            <form type="lemma"><orth>Epic of Gilgamesh</orth></form>
+            <sense n="1"><def>The definitive Mesopotamian mythological epic that structurally critiques the unchecked martial-erotic engine and affirms the Kullaba paradigm.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 07 - Gilgamesh.xml">Kullaba / E-Anna 07 — The Epic of Gilgamesh</ref></xr>
+          </entry>
+
+          <entry xml:id="Fifty_Shades_of_Grey" xml:lang="en">
+            <form type="lemma"><orth>Fifty Shades of Grey</orth></form>
+            <sense n="1"><def>A modern mass-market phenomenon analyzed as a decentralized mimetic pilgrimage honoring the FCNSW religion and its fantasy BDMB.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 16 - WoB.xml">Kullaba / E-Anna 16 — The Book of Revelation</ref></xr>
+          </entry>
+
+          <entry xml:id="Gathas" xml:lang="en">
+            <form type="lemma"><orth>Gathas</orth></form>
+            <sense n="1"><def>The foundational sacred texts of Zoroastrianism birthed by Zarathustra, establishing Ahura Mazda as the supreme singularity.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
+          </entry>
+
+          <entry xml:id="Gilgames_and_the_Bull_of_Heaven" xml:lang="en">
+            <form type="lemma"><orth>Gilgameš and the Bull of Heaven</orth></form>
+            <sense n="1"><def>A poem in which Inanna extorts the Bull of Heaven from Anu, reflecting intense cultic friction between the E-Anna and Kullaba.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
+          </entry>
+
+          <entry xml:id="Il_Gattopardo" xml:lang="en">
+            <form type="lemma"><orth>Il Gattopardo</orth></form>
+            <sense n="1"><def>The seminal novel by Giuseppe Tomasi di Lampedusa containing the axiom that describes the superficial iconographic changes masking the structural continuity of the Caliphate.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Inanna_and_Enki" xml:lang="en">
+            <form type="lemma"><orth>Inanna and Enki</orth></form>
+            <sense n="1"><def>A Sumerian myth recounting Inanna's appropriation of the divine decrees of civilization from Enki, validating Uruk's religious supremacy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 01 - Uruk + style.xml">Kullaba / E-Anna 01 — Late Chalcolithic Uruk</ref></xr>
+          </entry>
+
+          <entry xml:id="Mahabharata" xml:lang="en">
+            <form type="lemma"><orth>Mahabharata</orth></form>
+            <sense n="1"><def>The classical Hindu epic redacted by orthodox Brahmins to culturally domesticate the martial Männerbund and synthesize their violence into dharma.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Old_Testament" xml:lang="en">
+            <form type="lemma"><orth>Old Testament</orth></form>
+            <sense n="1"><def>The foundational scriptures of the Abrahamic faiths containing the prophecies of the Messiah which were fulfilled by Jesus as a structural decoy.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Puranas" xml:lang="en">
+            <form type="lemma"><orth>Puranas</orth></form>
+            <sense n="1"><def>A vast body of Indian literature containing the mythology of Parashurama and the orthodox fantasy of a Kshatriya-free Kullaba state.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 14-15 - Hinduism.xml">Kullaba / E-Anna 14-15 — Orthodox and Tantric Hindu Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Rigveda" xml:lang="en">
+            <form type="lemma"><orth>Rigveda</orth></form>
+            <sense n="1"><def>The ancient Indian collection of Vedic Sanskrit hymns containing accounts of early Indo-Aryan martial conflicts like the Battle of the Ten Kings.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 04 - IE dynamics.xml">Kullaba / E-Anna 04 — Proto-Indo-European Dynamics</ref></xr>
+          </entry>
+
+          <entry xml:id="Sargon_Legend" xml:lang="en">
+            <form type="lemma"><orth>Sargon Legend</orth></form>
+            <sense n="1"><def>A late folkloric text distilling the core ideological mythos of Sargon's reign, grounding his invincibility in Ishtar's erotic favor.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 02 - Sargon + debate.xml">Kullaba / E-Anna 02 — Sargon of Akkad</ref></xr>
+          </entry>
+
+          <entry xml:id="Secret_History" xml:lang="en">
+            <form type="lemma"><orth>Secret History</orth></form>
+            <sense n="1"><def>Procopius's hostile account that inadvertently reveals the covert E-Anna intelligence and patronage network of Theodora.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 17 - Justinian.xml">Kullaba / E-Anna 17 — The Reign of Justinian</ref></xr>
+          </entry>
+
+          <entry xml:id="Talmud" xml:lang="en">
+            <form type="lemma"><orth>Talmud</orth></form>
+            <sense n="1"><def>The central text of Rabbinic Judaism, exemplifying a Pharisaic structural approach to containing mimetic friction through external, behavioral boundaries.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 13 - Islam.xml">Kullaba / E-Anna 13 — Islamic Kingship</ref></xr>
+          </entry>
+
+          <entry xml:id="Timaeus" xml:lang="en">
+            <form type="lemma"><orth>Timaeus</orth></form>
+            <sense n="1"><def>A dialogue by Plato translated into Latin by Calcidius, providing sparse textual echoes of trifunctionality to Frankish monks.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 18 - 3 orders.xml">Kullaba / E-Anna 18 — The Medieval Compromise</ref></xr>
+          </entry>
+
+          <entry xml:id="Vedas" xml:lang="en">
+            <form type="lemma"><orth>Vedas</orth></form>
+            <sense n="1"><def>The ancient Hindu scriptures containing the mathematical rituals and purity laws managed by the orthodox Brahminical priesthood.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 00 - Model + style.xml">Kullaba / E-Anna 00 — The Paradigm of Dual Sovereignty Justification</ref></xr>
+          </entry>
+
+          <entry xml:id="Vendidad" xml:lang="en">
+            <form type="lemma"><orth>Vendidad</orth></form>
+            <sense n="1"><def>A Zoroastrian ecclesiastical text that explicitly demotes ancient martial deities, such as Indra, to malignant demons.</def></sense>
+            <xr type="first-occurrence"><ref target="Kullaba - E-Anna Sheet 12 - Sassanians.xml">Kullaba / E-Anna 12 — Sassanid Persia</ref></xr>
+          </entry>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
